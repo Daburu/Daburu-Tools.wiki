@@ -12,7 +12,7 @@ The main advantage of using the Animate animations is that animations need only 
 
 **How To Use**
 
-1. Drag the AnimateHandler prefab from /DaburuTools/Animate into the scene.
+1. Drag the DaburuTools_AnimateHandler prefab from /DaburuTools/Animate into the scene.
 2. In your script, declare an Animate object.
 3. In Awake (or if needed, Start) create the Animate object, passing in as parameter the transform you wish to Animate.
 4. Whenever you want to start an Animate animation simply invoke the animation method on the Animate instance.
