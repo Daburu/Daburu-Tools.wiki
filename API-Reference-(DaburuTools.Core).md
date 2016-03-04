@@ -25,7 +25,7 @@ Below is a list of static initializers that comes with `Graph.cs`
 
 To define a graph, simply do `Graph foo = Graph.Linear;`
 
-### Reading Graphs
+###Reading Graphs
 
 Reading your graph is fairly simple, use `Read()` to read the f(x) of the graph at x. However, do take note that x will be keep in range within 0.0f to 1.0f.
 * `Read(float x)` - Returns the f(x) value of the current graph
@@ -38,3 +38,9 @@ Of course, there is a way to read outside the graph range, but do take note that
 You can also read the gradient of the graph with:
 * `ReadGradient(float x)` - Returns the gradient of the current graph
     * `x` - The x value of the graph
+
+###Keeping in Range
+
+Certain parts within `Graph.cs` will be clamped to values between 0.0f and 1.0f. However, the clamping of values is different than 'traditional' clamping. Instead, the following will happen to a value when clamped:
+1. Positivize all negative numbers
+2. Mod all numbers that is more than 1
