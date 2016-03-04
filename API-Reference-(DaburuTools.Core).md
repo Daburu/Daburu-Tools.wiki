@@ -22,3 +22,17 @@ Below is a list of static initializers that comes with `Graph.cs`
 * `Graph.InverseQuadratic` { f(x) = 4x - 4x^2 } Creates an over-arch; a N-shaped curve
 * `Graph.Dipper` { f(x) = (3x^3 - x) / 2 } Similar to an exponential graph, but with a dip (below positive) at the start of the graph
 * `Graph.Bobber` { f(x) = (1 - (3(1 - x)^3 + x - 2)) / 2 } Similar to an inverse-exponential graph, but bobs up (above f(x) = 1) at the end of the graph
+
+To define a graph, simply do `Graph foo = Graph.Linear;`
+
+### Reading Graphs
+
+Reading your graph is fairly simple, use `Read()` to read the f(x) of the graph at x. However, do take note that x will be keep in range within 0.0f to 1.0f.
+* `Read(float x)` - Returns the f(x) value of the current graph
+    * `x` - The x value of the graph
+Of course, there is a way to read outside the graph range, but do take note that `Graph.cs` is design to read x values within the range 0.0f to 1.0f, so use at your own risk!
+* `ReadUnclamped(float x)` - Returns the f(x) value of the current graph
+    * `x` - The x value of the graph
+You can also read the gradient of the graph with:
+* `ReadGradient(float x)` - Returns the gradient of the current graph
+    * `x` - The x value of the graph
