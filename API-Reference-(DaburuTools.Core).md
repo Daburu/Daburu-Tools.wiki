@@ -17,3 +17,8 @@ Below is a list of static initializers that comes with `Graph.cs`
 * `Graph.InverseLinear` { f(x) = 1 - x } Perpendicular to linear - As x gets bigger, f(x) gets smaller
 * `Graph.Exponential` { f(x) = x^2 } Creates an exponential graph. Smooth start, steep end
 * `Graph.InverseExponential` { f(x) = 1 - ((1 - x)^2) } Creates an inverse-exponential graph. Steep start, smooth end
+* `Graph.SmoothStep` { f(x) = 2x^3 - 2x^3 } Creates a graph in which have both a smooth start and a smooth end, with a steep body.
+* `Graph.Quadratic` { f(x) = 4x^2 - 4x } Creates an under-arch; a U-shaped curve
+* `Graph.InverseQuadratic` { f(x) = 4x - 4x^2 } Creates an over-arch; a N-shaped curve
+* `Graph.Dipper` { f(x) = (3x^3 - x) / 2 } Similar to an exponential graph, but with a dip (below positive) at the start of the graph
+* `Graph.Bobber` { f(x) = (1 - (3(1 - x)^3 + x - 2)) / 2 } Similar to an inverse-exponential graph, but bobs up (above f(x) = 1) at the end of the graph
