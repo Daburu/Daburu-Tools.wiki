@@ -27,7 +27,7 @@ To define a graph, simply do `Graph foo = Graph.Linear;`
 
 ###Reading Graphs
 
-Reading your graph is fairly simple, use `Read()` to read the f(x) of the graph at x. However, do take note that x will be keep in range within 0.0f to 1.0f.
+Reading your graph is fairly simple, use `Read()` to read the f(x) of the graph at x. However, do take note that x will be [keep in range](https://github.com/Daburu/Daburu-Tools/wiki/API-Reference-%28DaburuTools.Core%29/_edit#keeping-in-range) within 0.0f to 1.0f.
 * `Read(float x)` - Returns the f(x) value of the current graph
     * `x` - The x value of the graph
 
@@ -39,8 +39,25 @@ You can also read the gradient of the graph with:
 * `ReadGradient(float x)` - Returns the gradient of the current graph
     * `x` - The x value of the graph
 
+###Static Functions
+
+There are a few static functions that comes with `Graph.cs` that may help with plotting graphs. Do note that these static functions at treated as a graph and will return a `float`.
+
+Well the most basic you can do with two graphs is that you can get the average f(x) between the two graphs.
+* `Average(Graph graphA, Graph graphB, float x)` - Returns the average of two graphs at point x
+    * `graphA` - The first graph
+    * `graphB` - The second graph
+    * `x` - The x value of the graph
+
+However, say you want to control this mixture of two graph, well now you can with the `Mix()` function! With this function, you can control the output f(x) by how much it is influenced by either graphs. Of course if you choose to have 30% influence from graph A, you would have another 70% influence from graph B.
+* `Mix(Graph graphA, Graph graphB, float bInfluence, float x)` - Returns the mixture of two graphs based on a certain percentage
+    * `graphA` - The initial graph
+    * `graphB` - The new graph that is going to affect the initial graph by a certain percentage
+    * `bInfluence` - The floating point percentage that graph B is going to influence on graph A
+    * `x` - The x value of the graph
+
 ###Keeping in Range
 
 Certain parts within `Graph.cs` will be clamped to values between 0.0f and 1.0f. However, the clamping of values is different than 'traditional' clamping. Instead, the following will happen to a value when clamped:
-1. Positivize all negative numbers
-2. Mod all numbers that is more than 1
+* 1. Positivize all negative numbers
+* 2. Mod all numbers that is more than 1
