@@ -1,6 +1,6 @@
 [//]: # (Reference Links)
 [Link to How To Use Guide]: https://github.com/Daburu/Daburu-Tools/wiki/How-To-Use-Guide
-
+[//]: # (<a name="anchor"></a>)
 
 
 #DaburuTools.Action
@@ -23,10 +23,10 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
   * For example, imagine there are multiple `ActionSequence`s that need to start animating simultaneously. All these `ActionSequence`s can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence`s that it contains.
  * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
 
-## List of Actions
+##List of Actions
 Here is a list of Actions that we have implemented. Click on the links for more details.
 ####Composite Actions
- * ActionParallel
+ * [ActionParallel](#actionparallel)
  * ActionSequence
  * ActionAfterDelay
  * ActionRepeat
@@ -50,3 +50,31 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 
 ####Miscellaneous Actions
  * DelayAction
+
+
+
+
+
+
+
+
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+##Action Details
+####Composite Actions
+#####ActionParallel<a name="actionparallel"></a>
+#####ActionSequence<a name="anchor"></a>
+#####ActionAfterDelay
+#####ActionRepeat
+#####ActionRepeatForever
+<br/>
+####Linear Actions
+<br/>
+####Miscellaneous Actions
+<br/>
