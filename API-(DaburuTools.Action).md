@@ -55,7 +55,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [LocalRotateByAction2D](#localrotatebyaction2d)
 
 ####Miscellaneous Actions
- * DelayAction
+ * [DelayAction](#delayaction)
 
 
 
@@ -97,32 +97,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 #####<a name="localrotatebyaction2d>LocalRotateByAction2D</a>
 <br/>
 ####Miscellaneous Actions
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+#####<a name="delayaction">DelayAction</a>
 <br/>
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam molestie, diam tincidunt hendrerit viverra, lorem libero scelerisque ligula, ut elementum leo velit eu justo. In egestas ac ex non euismod. Vestibulum vulputate, arcu ac hendrerit ultricies, leo massa auctor lacus, a blandit justo metus eget tortor. Fusce faucibus facilisis sodales. Vestibulum dignissim lacus quis tristique aliquet. Quisque ipsum nulla, dignissim non eros vitae, gravida consequat sapien. Praesent porttitor ligula vel rhoncus ullamcorper. Ut cursus cursus quam eget fringilla. Phasellus purus dui, faucibus vitae porta nec, tristique non enim. Praesent bibendum diam vel libero luctus blandit ac sit amet diam. Pellentesque justo leo, iaculis a augue ornare, rutrum hendrerit mi. Suspendisse et sodales arcu, id posuere mauris. Phasellus diam felis, volutpat non quam quis, scelerisque lacinia massa. Fusce a malesuada tortor, aliquet auctor elit. Vestibulum tincidunt tristique mollis. Integer efficitur ut nisl at vestibulum.
