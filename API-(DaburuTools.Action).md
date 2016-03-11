@@ -1,19 +1,52 @@
-Everything in Daburu Tools uses the DaburuTools namespace.
+[//]: # (Reference Links)
+[Link to How To Use Guide]: https://github.com/Daburu/Daburu-Tools/wiki/How-To-Use-Guide
 
-##DaburuTools.Action
+
+
+#DaburuTools.Action
 (UNDER DEVELOPMENT)
+DaburuTools.Action is an Animation Handler toolset that helps make it easier to implement simple animations. The main goal of this feature is to de-clutter your Update loops without creating endless amounts of coroutines. Actions need only be passed once (in Start or a function) to a static ActionHandler instance and the Action is completely taken care of. You will find that your Update loops will be freed up from messy code that scale, rotate, or move your objects. This helps to keep code focused on logic and not be filled up with a bunch of simple animations..
 
-Use the DaburuTools.Action namespace when using the Action functions.
+**To not be confused with Unity's Animation and Animator component, we will refer to these animations as Actions.** Use the DaburuTools.Action namespace when dealing with Actions.
 
-This feature was based off an animation system that was created by Chong Nian Kai, a partner that I (Rayner) worked with in school. I have since received permission from him to take the code and further improve it for my own uses and needs.
+##How To Use
+ 1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
+ 2. In the scene that you plan to use Actions, drag in the `DaburuTools_ActionHandler` prefab into your scene hierarchy.  
+ The prefab is found in the `DaburuTools/Action` folder.
+ 3. First, create an Action instance, pass in the transform of the `GameObject` that you want to want to animate, and pass in the required specifications for that Action.
+ 4. Once the Action is created, you can run the Action to start its animation. To do so, simply pass in the Action instance as a parameter into the static `RunAction()` method of `ActionHandler`.
 
-The main advantage of using the Animate animations is that animations need only be called once via an Animate instance reference and the animation is completely taken care of by a single AnimateHandler instance in the scene. This helps to keep code focused on logic and not the aesthetics for the simpler objects.
+##Actions and Composite Actions.
+ * Understand that there are two types of Actions. Normal Actions and Composite Actions. Normal Actions are the ones executing the actual logic and manipulating the transform. Composite Actions are special Actions that contain other Actions.
+  * For example, the Composite Action `ActionSequence` will run a series of Actions in the sequence that was added to it.
+ * Composite Actions can also contain other Composite Actions.
+  * For example, imagine there are multiple `ActionSequence`s that need to start animating simultaneously. All these `ActionSequence`s can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence`s that it contains.
+ * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
 
-**How To Use**
- 1. 
+## List of Actions
+Here is a list of Actions that we have implemented. Click on the links for more details.
+####Composite Actions
+ * ActionParallel
+ * ActionSequence
+ * ActionAfterDelay
+ * ActionRepeat
+ * ActionRepeatForver
 
-**Current Composite Actions**
- * 
+####Linear Actions
+ * ScaleToAction
+ * ScaleByAction
+ * MoveToAction
+ * LocalMoveToAction
+ * MoveByAction
+ * LocalMoveByAction
+ * RotateToAction
+ * LocalRotateToAction
+ * RotateByAction
+ * LocalRotateByAction
+ * RotateToAction2D
+ * LocalRotateToAction2D
+ * RotateByAction2D
+ * LocalRotateByAction2D
 
-**Current Actions**
- * 
+####Miscellaneous Actions
+ * DelayAction
