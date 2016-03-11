@@ -1,5 +1,6 @@
 [//]: # (Reference Links)
 [Link to How To Use Guide]: https://github.com/Daburu/Daburu-Tools/wiki/How-To-Use-Guide
+[Link to DaburuTools Core]: https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools-Core)
 
 
 #DaburuTools.Action
@@ -21,6 +22,12 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
  * Composite Actions can also contain other Composite Actions.
   * For example, imagine there are multiple `ActionSequence`s that need to start animating simultaneously. All these `ActionSequence`s can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence`s that it contains.
  * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
+
+##'To' Actions vs 'By' Actions
+Under Linear Actions and Graph Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend using 'To' Actions only in `ActionSequence`.
+
+##Linear Actions vs Graph Actions
+(GRAPH ACTIONS UNDER DEVELOPMENT) Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action, forming Actions that can smoothly begin and end (using SmoothStep Graph).
 
 ##List of Actions
 Here is a list of Actions that we have implemented. Click on the links for more details.
