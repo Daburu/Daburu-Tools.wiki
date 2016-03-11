@@ -1,6 +1,5 @@
 [//]: # (Reference Links)
 [Link to How To Use Guide]: https://github.com/Daburu/Daburu-Tools/wiki/How-To-Use-Guide
-[//]: # (<a name="anchor"></a>)
 
 
 #DaburuTools.Action
@@ -68,7 +67,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 <br/>
 ##Action Details
 ####Composite Actions
-#####ActionParallel<a name="actionparallel"></a>
+#####<a name="actionparallel">ActionParallel</a>
 #####ActionSequence<a name="anchor"></a>
 #####ActionAfterDelay
 #####ActionRepeat
