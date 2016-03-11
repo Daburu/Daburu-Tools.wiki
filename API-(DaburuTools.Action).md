@@ -96,17 +96,5 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 #####<a name="rotatebyaction2d">RotateByAction2D</a>
 #####<a name="localrotatebyaction2d>LocalRotateByAction2D</a>
 <br/>
-####Miscellaneous Actions
-#####<a name="delayaction">DelayAction</a>
-<br/>
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam molestie, diam tincidunt hendrerit viverra, lorem libero scelerisque ligula, ut elementum leo velit eu justo. In egestas ac ex non euismod. Vestibulum vulputate, arcu ac hendrerit ultricies, leo massa auctor lacus, a blandit justo metus eget tortor. Fusce faucibus facilisis sodales. Vestibulum dignissim lacus quis tristique aliquet. Quisque ipsum nulla, dignissim non eros vitae, gravida consequat sapien. Praesent porttitor ligula vel rhoncus ullamcorper. Ut cursus cursus quam eget fringilla. Phasellus purus dui, faucibus vitae porta nec, tristique non enim. Praesent bibendum diam vel libero luctus blandit ac sit amet diam. Pellentesque justo leo, iaculis a augue ornare, rutrum hendrerit mi. Suspendisse et sodales arcu, id posuere mauris. Phasellus diam felis, volutpat non quam quis, scelerisque lacinia massa. Fusce a malesuada tortor, aliquet auctor elit. Vestibulum tincidunt tristique mollis. Integer efficitur ut nisl at vestibulum.
-
-Aenean commodo quam ac lobortis vulputate. Suspendisse blandit imperdiet porttitor. Quisque ante ex, lobortis sed mattis sagittis, bibendum ac nulla. Praesent volutpat tempor sem, sed ultricies purus rutrum vitae. Morbi sed turpis aliquet lectus lobortis condimentum. Fusce porta augue felis, et bibendum eros rhoncus id. Etiam gravida laoreet porttitor. Nunc eget tempus justo. Nam at nisi eros. Proin iaculis luctus eleifend. Curabitur lectus tortor, vestibulum quis nulla vitae, molestie euismod ipsum.
-
-Donec molestie posuere lobortis. Nunc eu libero vel odio laoreet sodales. Sed finibus urna vitae magna luctus sagittis. Donec venenatis ante turpis, ac fermentum ante posuere quis. Nulla porta justo sodales diam malesuada laoreet. Nam id congue sapien, in ultricies metus. Nam egestas at diam fringilla aliquet. Integer placerat justo vitae massa mollis cursus. Vivamus quis faucibus risus. Donec nisi odio, porttitor eget metus ut, interdum molestie odio. Duis lacinia feugiat mauris, vel pharetra velit porta quis. Sed justo velit, porttitor sit amet rhoncus in, sollicitudin a quam.
-
-Morbi vulputate eros ut nibh elementum, non sollicitudin metus maximus. Etiam gravida venenatis est, a gravida libero. Donec vitae urna vitae justo vehicula sagittis tincidunt vel augue. Quisque est eros, ornare sit amet est in, malesuada blandit augue. Fusce interdum leo quis faucibus ultricies. Mauris vel risus velit. Fusce placerat nisl eu ipsum cursus, sit amet blandit felis ornare. Pellentesque viverra aliquet odio, volutpat facilisis tortor mattis at. Aenean pulvinar nisl quis bibendum tincidunt. Suspendisse quis interdum enim. Suspendisse imperdiet sodales mattis. Aliquam erat volutpat.
-
-Quisque blandit congue eros, id ultricies nisl accumsan a. In hac habitasse platea dictumst. Duis id massa purus. Duis maximus pellentesque libero, non sagittis dolor pharetra eget. Suspendisse sed tincidunt felis, in lobortis tortor. Vestibulum diam elit, lobortis ac posuere nec, euismod non leo. Aenean quis elit eleifend, efficitur massa in, rutrum libero. Aenean eget lectus nec leo lobortis interdum. Nullam non scelerisque augue, a accumsan magna. Curabitur tincidunt fermentum interdum. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum aliquet diam vel libero varius blandit.
-#TEMP
+####Miscellanous Actions
+######<a name="delayaction">DelayAction</a>
