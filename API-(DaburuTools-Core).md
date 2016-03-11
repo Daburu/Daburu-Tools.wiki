@@ -1,5 +1,5 @@
 [//]: # (Reference links)
-[Link to DaburuTools.Action]: https://github.com/Daburu/Daburu-Tools/wiki/API-Reference-(DaburuTools.Action)
+[Link to DaburuTools.Action]: https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)
 
 
 
