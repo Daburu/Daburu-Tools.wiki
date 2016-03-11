@@ -1,6 +1,7 @@
-##DaburuTools.Core
+#DaburuTools Core
 
 (UNDER DEVELOPMENT)
+DaburuTools Core contains high level classes/structs such as Graph.cs than can be used anywhere. Some of which are literally the core to the logic of other features. Things as high level and usable as Unity's Vector3 and Mathf classes/structs.
 
 ##Graph.cs
 
