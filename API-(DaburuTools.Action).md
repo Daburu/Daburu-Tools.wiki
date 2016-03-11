@@ -26,10 +26,10 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
 Here is a list of Actions that we have implemented. Click on the links for more details.
 ####Composite Actions
  * [ActionParallel](#actionparallel)
- * ActionSequence
- * ActionAfterDelay
- * ActionRepeat
- * ActionRepeatForver
+ * [ActionSequence](#actionsequence)
+ * [ActionAfterDelay](#actionafterdelay)
+ * [ActionRepeat](#actionrepeat)
+ * [ActionRepeatForver](#actionrepeatforever)
 
 ####Linear Actions
  * ScaleToAction
@@ -68,10 +68,10 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 ##Action Details
 ####Composite Actions
 #####<a name="actionparallel">ActionParallel</a>
-#####ActionSequence<a name="anchor"></a>
-#####ActionAfterDelay
-#####ActionRepeat
-#####ActionRepeatForever
+#####<a name="actionsequence">ActionSequence</a>
+#####<a name="actionafterdelay">ActionAfterDelay</a>
+#####<a name="actionrepeat">ActionRepeat</a>
+#####<a name="actionrepeatforever">ActionRepeatForever</a>
 <br/>
 ####Linear Actions
 <br/>
