@@ -23,6 +23,9 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
   * For example, imagine there are multiple `ActionSequence`s that need to start animating simultaneously. All these `ActionSequence`s can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence`s that it contains.
  * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
 
+##Running Functions When Actions Start and Finish
+You can attach functions or function blocks (lambda) to Actions that you create. Attaching functions to `OnActionStart` will cause them to be executed when an Action starts running. Attaching functions to `OnActionFinish` will cause them to be executed when an Action finishes.
+
 ##'To' Actions vs 'By' Actions
 Under Linear Actions and Graph Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend using 'To' Actions only in `ActionSequence`.
 
