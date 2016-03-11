@@ -1,5 +1,21 @@
+[//]: # (Reference Links)
+[Link to Home]: https://github.com/Daburu/Daburu-Tools/wiki
+
+
+
 ##Importing Asset For Use
+1. Download this GitHub repository.
+2. Find the Unity Asset Package version that you want to use.
+3. Import the chosen Unity Asset Package in your Unity project.  
+ Everything will be in a `DaburuTools` Folder. Should there be any Editor Scripts or Resources, it will also be encapsulated in `DaburuTools Editor` or `DaburuTools Resources` folder so you need no worry about messy file structures in your project.
 
 ##How To Use
+1. Everything will be using the `DaburuTools` namespace. Other than the core, specific features will use an additional namespace. For example, our Animation Handler tools use the `DaburuTools.Action` namespace.
+2. Read the [Home][Link to Home] page for an overview of the whole toolset.
+3. When you have an idea of what DaburuTools can do, you can zoom in to a specific feature and refer to the respective API references.  
+ The [Home][Link to Home] page has links to all the API references, or you can search for the specific API reference from the sidebar on the right.
 
 ##Where To Go From Here?
+Well, simply enjoy the conveniences that come from using DaburuTools! If you have anything that you want to suggest or report a bug, feel free to contact us. You can reach us via my (Rayner) twitter handle: @raynertanxw
+
+We would also love to hear stories of how this toolset has benefited you and what particular features are your favourites!
