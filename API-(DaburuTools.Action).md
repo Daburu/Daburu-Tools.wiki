@@ -32,20 +32,20 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [ActionRepeatForver](#actionrepeatforever)
 
 ####Linear Actions
- * ScaleToAction
- * ScaleByAction
- * MoveToAction
- * LocalMoveToAction
- * MoveByAction
- * LocalMoveByAction
- * RotateToAction
- * LocalRotateToAction
- * RotateByAction
- * LocalRotateByAction
- * RotateToAction2D
- * LocalRotateToAction2D
- * RotateByAction2D
- * LocalRotateByAction2D
+ * [ScaleToAction](#scaletoaction)
+ * [ScaleByAction](#scalebyaction)
+ * [MoveToAction](#movetoaction)
+ * [LocalMoveToAction](#localmovetoaction)
+ * [MoveByAction](#movebyaction)
+ * [LocalMoveByAction](#localmovebyaction)
+ * [RotateToAction](#rotatetoaction)
+ * [LocalRotateToAction](#localrotatetoaction)
+ * [RotateByAction](#rotatebyaction)
+ * [LocalRotateByAction](#localrotatebyaction)
+ * [RotateToAction2D](#rotatetoaction2d)
+ * [LocalRotateToAction2D](#localrotatetoaction2d)
+ * [RotateByAction2D](#rotatebyaction2d)
+ * [LocalRotateByAction2D](#localrotatebyaction2d)
 
 ####Miscellaneous Actions
  * DelayAction
@@ -74,6 +74,45 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 #####<a name="actionrepeatforever">ActionRepeatForever</a>
 <br/>
 ####Linear Actions
+#####<a name="scaletoaction">ScaleToAction</a>
+#####<a name="scalebyaction">ScaleByAction</a>
+#####<a name="movetoaction">MoveToAction</a>
+#####<a name="localmovetoaction">LocalMoveToAction</a>
+#####<a name="movebyaction">MoveByAction</a>
+#####<a name="localmovebyaction">LocalMoveByAction</a>
+#####<a name="rotatetoaction">RotateToAction</a>
+#####<a name="localrotatetoaction">LocalRotateToAction</a>
+#####<a name="rotateByaction">RotateByAction</a>
+#####<a name="localrotatebyaction">LocalRotateByAction</a>
+#####<a name="rotatetoaction2d">RotateToAction2D<a/>
+#####<a name="localrotatetoaction2d">LocalRotateToAction2D</a>
+#####<a name="rotatebyaction2d">RotateByAction2D</a>
+#####<a name="localrotatebyaction2d>LocalRotateByAction2D</a>
 <br/>
 ####Miscellaneous Actions
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 <br/>
