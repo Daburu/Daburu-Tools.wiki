@@ -104,7 +104,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 ---
 ####<a name="actionparallel">ActionParallel</a>
 
-**_Description_**
+**_Description_**  
 ActionParallel is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions simultaneously; in parallel. When an Action in the list has finished executing, it will be removed from the list. ActionParallel finishes when the last Action in the list is finished and removed from the list.
 
 **_Example_**  
@@ -131,6 +131,7 @@ Adds the given Actions to be run in parallel with the rest of the Actions.
 
 `public bool Remove(Action _Action)`  
 Removes the specified Action from the `ActionParallel`
+
 ---
 
 ####<a name="actionsequence">ActionSequence</a>
