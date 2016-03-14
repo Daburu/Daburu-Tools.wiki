@@ -20,7 +20,7 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
  * Understand that there are two types of Actions. Normal Actions and Composite Actions. Normal Actions are the ones executing the actual logic and manipulating the transform. Composite Actions are special Actions that contain other Actions.
   * For example, the Composite Action `ActionSequence` will run a series of Actions in the sequence that was added to it.
  * Composite Actions can also contain other Composite Actions.
-  * For example, imagine there are multiple `ActionSequence`s that need to start animating simultaneously. All these `ActionSequence`s can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence`s that it contains.
+  * For example, imagine there are multiple `ActionSequence` that need to start animating simultaneously. All these `ActionSequence` can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence` that it contains.
  * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
 
 ##Running Functions When Actions Start and Finish
@@ -100,10 +100,14 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 <br/>
 <br/>
 ##Action Details
-####Composite Actions
-#####<a name="actionparallel">ActionParallel</a>
+###Composite Actions
+---
+####<a name="actionparallel">ActionParallel</a>
+
+**_Description_**
 ActionParallel is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions simultaneously; in parallel. When an Action in the list has finished executing, it will be removed from the list. ActionParallel finishes when the last Action in the list is finished and removed from the list.
 
+**_Example_**  
 ```csharp
 MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
 MoveByAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
@@ -111,32 +115,49 @@ ActionParallel CombinedAction = new ActionParallel(Action1, Action2);
 ActionHandler.RunAction(CombinedAction);
 ```
 
-You can add Actions via an array of type `Action` or as multiple parameters. You can also add more Actions after the constructor using the `ActionParallel.Add(Action)` function.
-#####<a name="actionsequence">ActionSequence</a>
-#####<a name="actionafterdelay">ActionAfterDelay</a>
-#####<a name="actionrepeat">ActionRepeat</a>
-#####<a name="actionrepeatforever">ActionRepeatForever</a>
+**_Constructors_**  
+`public ActionParallel(params Action[] _Actions)`  
+Creates an `ActionParallel` with the specified Actions passed in the parameters.
+
+`public ActionParallel()`  
+Creates an empty `ActionParallel` with no Actions.
+
+**_Public Functions_**  
+`public bool Add(Action _Action)`  
+Adds a single Action to be run in parallel with the rest of the Actions.
+
+`public bool Add(params Action[] _Actions)`  
+Adds the given Actions to be run in parallel with the rest of the Actions.
+
+`public bool Remove(Action _Action)`  
+Removes the specified Action from the `ActionParallel`
+---
+
+####<a name="actionsequence">ActionSequence</a>
+####<a name="actionafterdelay">ActionAfterDelay</a>
+####<a name="actionrepeat">ActionRepeat</a>
+####<a name="actionrepeatforever">ActionRepeatForever</a>
 <br/>
 ---
-####Linear Actions
-#####<a name="scaletoaction">ScaleToAction</a>
-#####<a name="scalebyaction">ScaleByAction</a>
-#####<a name="movetoaction">MoveToAction</a>
-#####<a name="localmovetoaction">LocalMoveToAction</a>
-#####<a name="movebyaction">MoveByAction</a>
-#####<a name="localmovebyaction">LocalMoveByAction</a>
-#####<a name="rotatetoaction">RotateToAction</a>
-#####<a name="localrotatetoaction">LocalRotateToAction</a>
-#####<a name="rotateByaction">RotateByAction</a>
-#####<a name="localrotatebyaction">LocalRotateByAction</a>
-#####<a name="rotatetoaction2d">RotateToAction2D<a/>
-#####<a name="localrotatetoaction2d">LocalRotateToAction2D</a>
-#####<a name="rotatebyaction2d">RotateByAction2D</a>
-#####<a name="localrotatebyaction2d">LocalRotateByAction2D</a>
+###Linear Actions
+####<a name="scaletoaction">ScaleToAction</a>
+####<a name="scalebyaction">ScaleByAction</a>
+####<a name="movetoaction">MoveToAction</a>
+####<a name="localmovetoaction">LocalMoveToAction</a>
+####<a name="movebyaction">MoveByAction</a>
+####<a name="localmovebyaction">LocalMoveByAction</a>
+####<a name="rotatetoaction">RotateToAction</a>
+####<a name="localrotatetoaction">LocalRotateToAction</a>
+####<a name="rotateByaction">RotateByAction</a>
+####<a name="localrotatebyaction">LocalRotateByAction</a>
+####<a name="rotatetoaction2d">RotateToAction2D<a/>
+####<a name="localrotatetoaction2d">LocalRotateToAction2D</a>
+####<a name="rotatebyaction2d">RotateByAction2D</a>
+####<a name="localrotatebyaction2d">LocalRotateByAction2D</a>
 <br/>
 ---
-####Miscellanous Actions
-#####<a name="delayaction">DelayAction</a>
+###Miscellanous Actions
+####<a name="delayaction">DelayAction</a>
 
 <br/>
 <br/>
