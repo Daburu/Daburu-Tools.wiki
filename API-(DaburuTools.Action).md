@@ -80,10 +80,12 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 #####<a name="actionparallel">ActionParallel</a>
 ActionParallel is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions simultaneously; in parallel. When an Action in the list has finished executing, it will be removed from the list. ActionParallel finishes when the last Action in the list is finished and removed from the list.
 
-    MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
-    MoveByAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
-    ActionParallel CombinedAction = new ActionParallel(Action1, Action2);
-    ActionHandler.RunAction(CombinedAction);
+```csharp
+MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+MoveByAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
+ActionParallel CombinedAction = new ActionParallel(Action1, Action2);
+ActionHandler.RunAction(CombinedAction);
+```
 
 You can add Actions via an array of type `Action` or as multiple parameters. You can also add more Actions after the constructor using the `ActionParallel.Add(Action)` function.
 #####<a name="actionsequence">ActionSequence</a>
