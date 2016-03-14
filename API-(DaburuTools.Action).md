@@ -102,6 +102,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 ##Action Details
 ###Composite Actions
 ---
+<br/>
 ####<a name="actionparallel">ActionParallel</a>
 
 **_Description_**  
@@ -133,6 +134,7 @@ Adds the given Actions to be run in parallel with the rest of the Actions.
 Removes the specified Action from the `ActionParallel`
 
 ---
+<br/>
 
 ####<a name="actionsequence">ActionSequence</a>
 ####<a name="actionafterdelay">ActionAfterDelay</a>
