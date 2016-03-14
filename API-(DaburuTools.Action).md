@@ -26,6 +26,30 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
 ##Running Functions When Actions Start and Finish
 You can attach functions or function blocks (lambda) to Actions that you create. Attaching functions to `OnActionStart` will cause them to be executed when an Action starts running. Attaching functions to `OnActionFinish` will cause them to be executed when an Action finishes.
 
+Examples:
+```csharp
+void Start() {
+    MoveToAction myAction = new MoveToAction(this.transform, new Vector3(1.0f, 1.0f, 1.0f), 2.0f);
+    
+    // Assign foo() to run when the action starts.
+    myAction.OnActionStart = foo;
+
+    // Assign a lambda to run when the action finishes.
+    myAction.OnActionFinish = () => {
+        // Do some other thing
+    }
+}
+
+void foo() {
+    // Do some things here.
+}
+```
+For those familiar with delegates, `OnActionStart` and `OnActionFinish` are delegates, so you can add multiple functions to these delegates to be run when the Action starts and finishes respectively.
+```csharp
+myAction.OnActionFinish += () = { /*Do stuff number 1*/ }
+myAction.OnActionFinish += () = { /*Do stuff number 2*/ }
+```
+
 ##'To' Actions vs 'By' Actions
 Under Linear Actions and Graph Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend using 'To' Actions only in `ActionSequence`.
 
