@@ -247,19 +247,28 @@ Creates an `ActionRepeatForever` with the specified Action to be repeated foreve
 ####<a name="scaletoaction">ScaleToAction</a>
 
 **_Description_**  
-
+ScaleToAction takes in a Vector3 and interpolates from the transform's scale at the start of the Action to the specified Vector3 over the specified time. ScaleToAction is not stackable and should **NOT** run in parallel.
 
 **_Example_**  
 ```csharp
+ScaleToAction scaleToAction1 = new ScaleToAction(this.transform, new Vector3(2.0f, 0.5f, 1.0f), 2.0f);
+ActionHandler.RunAction(scaleToAction1);
 
+ScaleToAction scaleToAction2 = new ScaleToAction(this.transform);
+scaleToAction2.SetAction(new Vector3(1.0f, 0.5f, 2.0f), 3.0f);
+ActionHandler.RunAction(scaleToAction2);
 ```
 
 **_Constructors_**  
-``  
+`public ScaleToAction(Transform _transform, Vector3 _desiredScale, float _actionDuration)`  
+Creates a `ScaleToAction` with the transform to manipulate, the desired scale to interpolate to, and the duration of the Action.
 
+`public ScaleToAction(Transform _transform)`  
+Creates an empty `ScaleToAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-**_NIL_**
+`public void SetAction(Vector3 _desiredScale, float _actionDuration)`  
+Can re-define the desired Vector3 scale and the duration of the `ScaleToAction`.
 
 ---
 <br/>
@@ -283,18 +292,3 @@ Creates an `ActionRepeatForever` with the specified Action to be repeated foreve
 ####<a name="delayaction">DelayAction</a>
 
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas rhoncus est purus, at fermentum sem tincidunt eget. Nulla enim metus, venenatis auctor mattis eu, suscipit sit amet arcu. Integer vulputate efficitur enim nec pharetra. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam non justo eu leo imperdiet interdum. Vivamus ut diam volutpat nunc facilisis consectetur vitae et velit. Morbi sit amet congue purus. Quisque quis posuere tellus. Nullam ultrices porttitor turpis vel dignissim. Quisque id volutpat leo. Nullam vehicula lectus id nisi vulputate euismod. Sed ornare augue libero, bibendum bibendum orci placerat id. Etiam ac accumsan tortor, consequat elementum tellus. Nam ullamcorper libero vitae molestie rhoncus.
-
-Vivamus id pretium justo. In hac habitasse platea dictumst. Mauris suscipit risus urna, in ornare justo aliquet in. Integer tincidunt dui non sem ultrices molestie. Etiam rhoncus magna in bibendum aliquet. Suspendisse blandit lectus metus, in hendrerit nisi scelerisque sagittis. Praesent vitae justo at libero tempus tempus ac non metus. Nunc feugiat nec mi ac lacinia. Integer accumsan posuere leo malesuada interdum. Vestibulum elit eros, commodo at metus eget, varius iaculis eros. Etiam purus turpis, pretium quis tortor vel, venenatis maximus turpis. Curabitur auctor dolor et mauris auctor efficitur. Maecenas fermentum nibh sed interdum iaculis. Vestibulum sed lacus vitae ipsum pulvinar mollis.
-
-Fusce at libero et odio consectetur commodo. Nullam sodales ligula eu quam tincidunt, nec placerat quam pulvinar. Quisque elit felis, rhoncus et mi id, hendrerit condimentum magna. Curabitur convallis ac arcu in suscipit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Integer eget diam nec elit pretium iaculis. Nulla ac diam in erat ultricies tincidunt a in dui. Curabitur ac scelerisque ex, vitae pulvinar odio. Pellentesque felis magna, hendrerit eget justo vel, efficitur fringilla nunc. Praesent id leo orci.
-
-Aenean ut mattis quam. Aenean mattis finibus ex, ut luctus magna placerat et. Donec vel pellentesque augue. Proin maximus erat placerat egestas egestas. Quisque vulputate nibh finibus, molestie leo et, iaculis augue. Mauris finibus tempus varius. Sed tristique mi ex, at ornare ligula pharetra sit amet. In ut hendrerit odio. Donec pretium augue ac pulvinar viverra. Vestibulum felis velit, consectetur non velit quis, pulvinar rutrum velit. Sed nec metus eros. Vestibulum ac neque at felis rhoncus elementum. Sed ac scelerisque mi. Donec eget urna diam. Maecenas eros turpis, eleifend sed vestibulum at, volutpat at lacus.
-
-Donec congue libero purus, a ullamcorper turpis semper non. Vivamus interdum augue a dolor facilisis, sit amet elementum ante auctor. Donec et tellus pellentesque, ultrices turpis ac, interdum ex. Donec feugiat urna in purus vestibulum, ac rhoncus massa congue. Aenean mattis ultricies luctus. Nunc sodales congue sem et eleifend. Proin vitae eros eget nibh condimentum consectetur. Etiam luctus ante ac neque porttitor faucibus. Sed efficitur pharetra nulla, ultricies volutpat felis eleifend a. Ut fermentum nec est sed efficitur. Mauris aliquet dolor in diam tristique sollicitudin. Ut egestas, lectus ultricies pellentesque pulvinar, augue elit convallis est, nec placerat sem erat quis ante. Integer a accumsan ligula.
