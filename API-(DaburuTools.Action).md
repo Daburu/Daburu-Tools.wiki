@@ -217,10 +217,53 @@ Creates an `ActionRepeat` with the specified Action and number of desired repeat
 <br/>
 
 ####<a name="actionrepeatforever">ActionRepeatForever</a>
-<br/>
+
+**_Description_**  
+ActionRepeatForever is a composite action that contains a single Action. When passed to ActionHandler to be executed, the Action will run and repeat forever.
+
+**_Example_**  
+```csharp
+MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+ActionDelay delayedAction = new ActionDelay(Action1, 2.0f);
+ActionRepeat repeatedActionForever = new ActionRepeat(delayedAction);
+ActionHandler.RunAction(repeatedAction);
+```
+
+**_Constructors_**  
+`public ActionRepeatForever(Action _Action)`  
+Creates an `ActionRepeatForever` with the specified Action to be repeated forever.
+
+**_Public Functions_**  
+**_NIL_**
+
 ---
+<br/>
+<br/>
+<br/>
+
 ###Linear Actions
+---
+<br/>
 ####<a name="scaletoaction">ScaleToAction</a>
+
+**_Description_**  
+
+
+**_Example_**  
+```csharp
+
+```
+
+**_Constructors_**  
+``  
+
+
+**_Public Functions_**  
+**_NIL_**
+
+---
+<br/>
+
 ####<a name="scalebyaction">ScaleByAction</a>
 ####<a name="movetoaction">MoveToAction</a>
 ####<a name="localmovetoaction">LocalMoveToAction</a>
