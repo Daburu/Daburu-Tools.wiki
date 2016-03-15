@@ -51,7 +51,9 @@ myAction.OnActionFinish += () = { /*Do stuff number 2*/ }
 ```
 
 ##'To' Actions vs 'By' Actions
-Under Linear Actions and Graph Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend using 'To' Actions only in `ActionSequence`.
+Under Linear Actions and Graph Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend **NOT** using 'To' Actions in `ActionParallel`.
+
+If you are worried about performance, stick with 'To' Actions when possible as they utilise simple lerps and have less calculations compared to 'By' Actions. Just be cautious that 'To' Actions do not work well simultaneously as they override transforms.
 
 ##Linear Actions vs Graph Actions
 (GRAPH ACTIONS UNDER DEVELOPMENT) Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action, forming Actions that can smoothly begin and end (using SmoothStep Graph).
@@ -137,6 +139,38 @@ Removes the specified Action from the `ActionParallel`
 <br/>
 
 ####<a name="actionsequence">ActionSequence</a>
+
+**_Description_**  
+ActionSequence is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions one at a time in sequence. The order of execution is determined by FIFO, i.e. the first added Action will be run first. When an Action has finished executing, it will be removed from the list and the next Action in the sequence will start running. ActionSequence finishes when the last Action in the list is finished and removed from the list.
+
+**_Example_**  
+```csharp
+MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+MoveToAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
+ActionSequence SequenceOfActions = new ActionSequence(Action1, Action2);
+ActionHandler.RunAction(SequenceOfActions);
+```
+
+**_Constructors_**  
+`public ActionSequence(params Action[] _Actions)`  
+Creates an `ActionSequence` with the specified Actions passed in the parameters. The sequence of Action executing is in the order of the first to last param, or the first index to last index if an array is passed in.
+
+`public ActionSequence()`  
+Creates an empty `ActionSequence` with no Actions.
+
+**_Public Functions_**  
+`public bool Add(Action _Action)`  
+Adds a single Action to the last position of the sequence of Actions.
+
+`public bool Add(params Action[] _Actions)`  
+Adds the given Actions to the last position of the sequence of Actions.
+
+`public bool Remove(Action _Action)`  
+Removes the specified Action from the `ActionSequence`
+
+---
+<br/>
+
 ####<a name="actionafterdelay">ActionAfterDelay</a>
 ####<a name="actionrepeat">ActionRepeat</a>
 ####<a name="actionrepeatforever">ActionRepeatForever</a>
