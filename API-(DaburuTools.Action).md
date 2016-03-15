@@ -172,7 +172,50 @@ Removes the specified Action from the `ActionSequence`
 <br/>
 
 ####<a name="actionafterdelay">ActionAfterDelay</a>
+
+**_Description_**  
+ActionAfterDelay is a composite action that contains a single Action and a delay duration. When passed to ActionHandler to be executed, the Action will run after the specified time delay.
+
+**_Example_**  
+```csharp
+MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+ActionAfterDelay delayedAction = new ActionAfterDelay(Action1, 3.0f);
+ActionHandler.RunAction(delayedAction);
+```
+
+**_Constructors_**  
+`public ActionAfterDelay(Action _Action, float _fTimeDelay)`  
+Creates an `ActionAfterDelay` with the specified Action and time delay passed in the parameters.
+
+**_Public Functions_**  
+**_NIL_**
+
+---
+<br/>
+
 ####<a name="actionrepeat">ActionRepeat</a>
+
+**_Description_**  
+ActionRepeat is a composite action that contains a single Action and a specified number of cycles. When passed to ActionHandler to be executed, the Action will run and repeat for the specified number of times.
+
+**_Example_**  
+```csharp
+MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+ActionDelay delayedAction = new ActionDelay(Action1, 2.0f);
+ActionRepeat repeatedAction = new ActionRepeat(delayedAction, 3);
+ActionHandler.RunAction(repeatedAction);
+```
+
+**_Constructors_**  
+`public ActionRepeat(Action _Action, int _numRepeats)`  
+Creates an `ActionRepeat` with the specified Action and number of desired repeats passed in the parameters.
+
+**_Public Functions_**  
+**_NIL_**
+
+---
+<br/>
+
 ####<a name="actionrepeatforever">ActionRepeatForever</a>
 <br/>
 ---
