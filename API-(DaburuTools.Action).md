@@ -535,6 +535,36 @@ Can re-define the desired Vector3 local rotation delta in euler angles and the d
 <br/>
 
 ####<a name="rotatetoaction2d">RotateToAction2D<a/>
+
+**_Description_**  
+RotateToAction2D takes in a single z-axis euler angler rotation and interpolates from the transform's z rotation at the start of the Action to the specified Vector3 over the specified time. It is a specialised version to be used specifically for 2D. RotateToAction2D is not stackable and should **NOT** run in parallel.
+
+**_Example_**  
+```csharp
+RotateToAction2D rotateToAction1 = new RotateToAction2D(this.transform, 45.0f, 2.0f);
+ActionHandler.RunAction(rotateToAction1);
+```
+OR
+```csharp
+RotateToAction2D rotateToAction2 = new RotateToAction2D(this.transform);
+rotateToAction2.SetAction(55.0f, 3.0f);
+ActionHandler.RunAction(rotateToAction2);
+```
+
+**_Constructors_**  
+`public RotateToAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`  
+Creates a `RotateToAction2D` with the transform to manipulate, the desired z rotation in euler angles to interpolate to, and the duration of the Action.
+
+`public RotateToAction2D(Transform _transform)`  
+Creates an empty `RotateToAction2D` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
+Can re-define the desired z rotation in euler angles and the duration of the `RotateToAction2D`.
+
+---
+<br/>
+
 ####<a name="localrotatetoaction2d">LocalRotateToAction2D</a>
 ####<a name="rotatebyaction2d">RotateByAction2D</a>
 ####<a name="localrotatebyaction2d">LocalRotateByAction2D</a>
