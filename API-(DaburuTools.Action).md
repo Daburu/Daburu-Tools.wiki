@@ -419,6 +419,36 @@ Can re-define the desired Vector3 local position delta and the duration of the `
 <br/>
 
 ####<a name="rotatetoaction">RotateToAction</a>
+
+**_Description_**  
+RotateToAction takes in a Vector3 of euler anglers and interpolates from the transform's rotation at the start of the Action to the specified Vector3 over the specified time. RotateToAction is not stackable and should **NOT** run in parallel.
+
+**_Example_**  
+```csharp
+RotateToAction rotateToAction1 = new RotateToAction(this.transform, new Vector3(-20.0f, 0.5f, 300.0f), 2.0f);
+ActionHandler.RunAction(rotateToAction1);
+```
+OR
+```csharp
+RotateToAction rotateToAction2 = new RotateToAction(this.transform);
+rotateToAction2.SetAction(new Vector3(-180.0f, 0.5f, 270.0f), 3.0f);
+ActionHandler.RunAction(rotateToAction2);
+```
+
+**_Constructors_**  
+`public RotateToAction(Transform _transform, Vector3 _desiredRotation, float _actionDuration) `  
+Creates a `RotateToAction` with the transform to manipulate, the desired rotation in euler angles to interpolate to, and the duration of the Action.
+
+`public RotateToAction(Transform _transform)`  
+Creates an empty `RotateToAction` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(Vector3 _desiredRotation, float _actionDuration)`  
+Can re-define the desired Vector3 rotation euler angles and the duration of the `RotateToAction`.
+
+---
+<br/>
+
 ####<a name="localrotatetoaction">LocalRotateToAction</a>
 ####<a name="rotateByaction">RotateByAction</a>
 ####<a name="localrotatebyaction">LocalRotateByAction</a>
