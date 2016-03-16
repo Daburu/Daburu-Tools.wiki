@@ -444,12 +444,42 @@ Creates an empty `RotateToAction` with only a reference to a transform that can 
 
 **_Public Functions_**  
 `public void SetAction(Vector3 _desiredRotation, float _actionDuration)`  
-Can re-define the desired Vector3 rotation euler angles and the duration of the `RotateToAction`.
+Can re-define the desired Vector3 rotation in euler angles and the duration of the `RotateToAction`.
 
 ---
 <br/>
 
 ####<a name="localrotatetoaction">LocalRotateToAction</a>
+
+**_Description_**  
+LocalRotateToAction takes in a Vector3 of euler anglers and interpolates from the transform's local rotation at the start of the Action to the specified Vector3 over the specified time. LocalRotateToAction is not stackable and should **NOT** run in parallel.
+
+**_Example_**  
+```csharp
+LocalRotateToAction localRotateToAction1 = new LocalRotateToAction(this.transform, new Vector3(-20.0f, 0.5f, 300.0f), 2.0f);
+ActionHandler.RunAction(localRotateToAction1);
+```
+OR
+```csharp
+LocalRotateToAction localRotateToAction2 = new LocalRotateToAction(this.transform);
+localRotateToAction2.SetAction(new Vector3(-180.0f, 0.5f, 270.0f), 3.0f);
+ActionHandler.RunAction(localRotateToAction2);
+```
+
+**_Constructors_**  
+`public LocalRotateToAction(Transform _transform, Vector3 _desiredLocalRotation, float _actionDuration)`  
+Creates a `LocalRotateToAction` with the transform to manipulate, the desired local rotation in euler angles to interpolate to, and the duration of the Action.
+
+`public LocalRotateToAction(Transform _transform)`  
+Creates an empty `RotateToAction` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(Vector3 _desiredLocalRotation, float _actionDuration)`  
+Can re-define the desired Vector3 local rotation in euler angles and the duration of the `LocalRotateToAction`.
+
+---
+<br/>
+
 ####<a name="rotateByaction">RotateByAction</a>
 ####<a name="localrotatebyaction">LocalRotateByAction</a>
 ####<a name="rotatetoaction2d">RotateToAction2D<a/>
