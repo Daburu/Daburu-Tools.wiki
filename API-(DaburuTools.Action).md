@@ -648,12 +648,36 @@ Creates an empty `LocalRotateByAction2D` with only a reference to a transform th
 Can re-define the desired change in z local rotation in euler angles and the duration of the `LocalRotateByAction2D`.
 
 ---
-
 <br/>
 <br/>
 <br/>
 
 ###Miscellanous Actions
+---
+<br/>
 ####<a name="delayaction">DelayAction</a>
 
+**_Description_**  
+DelayAction is a special Action that serves simply as a block of time where nothing happens. Once the specified time has passed after DelayAction starts, the Action finishes. DelayAction can be used as an alternative to the ActionAfterDelay composite.
+
+**_Example_**  
+```sharp
+DelayAction delay1 = new DelayAction(5.0f);
+DelayAction delay2 = new DelayAction();
+delay2.SetAction(2.5f);
+ActionHandler.RunAction(delay1, delay2);
+```
+
+**_Constructors_**  
+`public DelayAction(float _actionDuration)`  
+Creates a `DelayAction` with the desired duration of the Action.
+
+`public DelayAction()`  
+Creates a `DelayAction` with a delay duration of 0.0f that can be changed later on.
+
+**_Public Functions_**  
+`public void SetAction(float _actionDuration)`  
+Can re-define the desired delay duration of the `DelayAction`.
+
+---
 <br/>
