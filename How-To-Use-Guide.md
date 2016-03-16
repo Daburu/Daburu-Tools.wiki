@@ -5,7 +5,7 @@
 
 
 ##Importing Asset For Use
-1. Go to [http://raynertanxw.me/daburutools.html][Link to Asset Package Downloads] and download the Unity Asset Package,  OR Download this GitHub repository and find the Unity Asset Package version that you want to use. Alternatively, you can navigate this GitHub repository and click on "View Raw" after clicking on the desired version of the toolset found in /Daburu-Tools/Asset Packages/
+1. Go to [http://raynertanxw.me/daburutools.html][Link to Asset Package Downloads] and download the Unity Asset Package,  OR Download this GitHub repository and find the Unity Asset Package version that you want to use, OR Alternatively navigate this GitHub repository and click on "View Raw" after clicking on the desired version of the toolset found in /Daburu-Tools/Asset Packages/
 2. Import the chosen Unity Asset Package in your Unity project.  
  Everything will be in a `DaburuTools` Folder. Should there be any Editor Scripts or Resources, it will also be encapsulated in `DaburuTools Editor` or `DaburuTools Resources` folder so you need no worry about messy file structures in your project.
 
