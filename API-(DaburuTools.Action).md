@@ -597,9 +597,40 @@ Can re-define the desired z local rotation in euler angles and the duration of t
 <br/>
 
 ####<a name="rotatebyaction2d">RotateByAction2D</a>
+
+**_Description_**  
+RotateByAction2D takes in a single z-axis euler angle rotation and rotates the given transform's z rotation over the specified time. It is a specialised version of RotateByAction to be used specifically for 2D. RotateByAction2D is stackable and can be run in parallel.
+
+**_Example_**  
+```csharp
+RotateByAction2D rotateByAction1 = new RotateByAction2D(this.transform, 45.0f, 2.0f);
+RotateByAction2D rotateByAction2 = new RotateByAction2D(this.transform);
+rotateByAction2.SetAction(55.0f, 3.0f);
+ActionHandler.RunAction(rotateByAction1, rotateByAction2);
+```
+
+**_Constructors_**  
+`public RotateByAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`  
+Creates a `RotateByAction2D` with the transform to manipulate, the desired z rotation in euler angles to rotate by, and the duration of the Action.
+
+`public RotateByAction2D(Transform _transform)`  
+Creates an empty `RotateByAction2D` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
+Can re-define the desired change in z rotation in euler angles and the duration of the `RotateByAction2D`.
+
+---
+<br/>
+
 ####<a name="localrotatebyaction2d">LocalRotateByAction2D</a>
 <br/>
 ---
+
+<br/>
+<br/>
+<br/>
+
 ###Miscellanous Actions
 ####<a name="delayaction">DelayAction</a>
 
