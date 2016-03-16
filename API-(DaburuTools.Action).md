@@ -14,7 +14,7 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
  2. In the scene that you plan to use Actions, drag in the `DaburuTools_ActionHandler` prefab into your scene hierarchy.  
  The prefab is found in the `DaburuTools/Action` folder.
  3. First, create an Action instance, pass in the transform of the `GameObject` that you want to want to animate, and pass in the required specifications for that Action.
- 4. Once the Action is created, you can run the Action to start its animation. To do so, simply pass in the Action instance as a parameter into the static `RunAction()` method of `ActionHandler`.
+ 4. Once the Action is created, you can run the Action to start its animation. To do so, simply pass in the Action instance as a parameter into the static `RunAction()` method of `ActionHandler`. `RunAction()` can also handle multiple parameters so you can do something like `RunAction(Action1, Action2, Action3,);`.
 
 ##Actions and Composite Actions.
  * Understand that there are two types of Actions. Normal Actions and Composite Actions. Normal Actions are the ones executing the actual logic and manipulating the transform. Composite Actions are special Actions that contain other Actions.
@@ -253,7 +253,9 @@ ScaleToAction takes in a Vector3 and interpolates from the transform's scale at 
 ```csharp
 ScaleToAction scaleToAction1 = new ScaleToAction(this.transform, new Vector3(2.0f, 0.5f, 1.0f), 2.0f);
 ActionHandler.RunAction(scaleToAction1);
-
+```
+OR
+```csharp
 ScaleToAction scaleToAction2 = new ScaleToAction(this.transform);
 scaleToAction2.SetAction(new Vector3(1.0f, 0.5f, 2.0f), 3.0f);
 ActionHandler.RunAction(scaleToAction2);
@@ -274,6 +276,32 @@ Can re-define the desired Vector3 scale and the duration of the `ScaleToAction`.
 <br/>
 
 ####<a name="scalebyaction">ScaleByAction</a>
+
+**_Description_**  
+ScaleByAction takes in a Vector3 and multiplies it to the scale of the given transform over the specified time. ScaleByAction is stackable and can be run in parallel.
+
+**_Example_**  
+```csharp
+ScaleByAction scaleByAction1 = new ScaleByAction(this.transform, new Vector3(2.0f, 0.5f, 1.0f), 2.0f);
+ScaleByAction scaleByAction2 = new ScaleByAction(this.transform);
+scaleByAction2.SetAction(this.transform, new Vector3(1.0f, 1.5f, 3.0f), 1.5f);
+ActionHandler.RunAction(scaleByAction1, scaleByAction2);
+```
+
+**_Constructors_**  
+`public ScaleByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`  
+Creates a `ScaleByAction` with the transform to manipulate, the desired scale multiplier, and the duration of the Action.
+
+`public ScaleByAction(Transform _transform)`  
+Creates an empty `ScaleByAction` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
+Can re-define the desired Vector3 scale multiplier and the duration of the `ScaleByAction`.
+
+---
+<br/>
+
 ####<a name="movetoaction">MoveToAction</a>
 ####<a name="localmovetoaction">LocalMoveToAction</a>
 ####<a name="movebyaction">MoveByAction</a>
