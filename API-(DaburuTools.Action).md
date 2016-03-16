@@ -392,6 +392,32 @@ Can re-define the desired Vector3 position delta and the duration of the `MoveBy
 <br/>
 
 ####<a name="localmovebyaction">LocalMoveByAction</a>
+
+**_Description_**  
+LocalMoveByAction takes in a Vector3 and moves the local position of the given transform over the specified time. LocalMoveByAction is stackable and can be run in parallel.
+
+**_Example_**  
+```csharp
+LocalMoveByAction localMoveByAction1 = new LocalMoveByAction(this.transform, new Vector3(-2.0f, 0.5f, 1.0f), 2.0f);
+LocalMoveByAction localMoveByAction2 = new LocalMoveByAction(this.transform);
+localMoveByAction2.SetAction(this.transform, new Vector3(1.0f, 1.5f, 3.0f), 1.5f);
+ActionHandler.RunAction(localMoveByAction1, localMoveByAction2);
+```
+
+**_Constructors_**  
+`public LocalMoveByAction(Transform _transform, Vector3 _desiredLocalDelta, float _actionDuration)`  
+Creates a `LocalMoveByAction` with the transform to manipulate, the desired local position delta, and the duration of the Action.
+
+`public LocalMoveByAction(Transform _transform)`  
+Creates an empty `LocalMoveByAction` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(Vector3 _desiredLocalDelta, float _actionDuration)`  
+Can re-define the desired Vector3 local position delta and the duration of the `LocalMoveByAction`.
+
+---
+<br/>
+
 ####<a name="rotatetoaction">RotateToAction</a>
 ####<a name="localrotatetoaction">LocalRotateToAction</a>
 ####<a name="rotateByaction">RotateByAction</a>
