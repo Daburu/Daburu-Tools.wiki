@@ -309,7 +309,7 @@ MoveToAction takes in a Vector3 and interpolates from the transform's position a
 
 **_Example_**  
 ```csharp
-MoveToAction moveToAction1 = new ScaleToAction(this.transform, new Vector3(-2.0f, 0.5f, 3.0f), 2.0f);
+MoveToAction moveToAction1 = new MoveToAction(this.transform, new Vector3(-2.0f, 0.5f, 3.0f), 2.0f);
 ActionHandler.RunAction(moveToAction1);
 ```
 OR
@@ -334,6 +334,36 @@ Can re-define the desired Vector3 position and the duration of the `MoveToAction
 <br/>
 
 ####<a name="localmovetoaction">LocalMoveToAction</a>
+
+**_Description_**  
+LocalMoveToAction takes in a Vector3 and interpolates from the transform's local position at the start of the Action to the specified Vector3 over the specified time. LocalMoveToAction is not stackable and should **NOT** run in parallel.
+
+**_Example_**  
+```csharp
+LocalMoveToAction localMoveToAction1 = new LocalMoveToAction(this.transform, new Vector3(-2.0f, 0.5f, 3.0f), 2.0f);
+ActionHandler.RunAction(localMoveToAction1);
+```
+OR
+```csharp
+LocalMoveToAction localMoveToAction2 = new LocalMoveToAction(this.transform);
+localMoveToAction2.SetAction(new Vector3(-1.0f, 0.5f, 2.0f), 3.0f);
+ActionHandler.RunAction(localMoveToAction2);
+```
+
+**_Constructors_**  
+`public LocalMoveToAction(Transform _transform, Vector3 _desiredLocalPosition, float _actionDuration)`  
+Creates a `LocalMoveToAction` with the transform to manipulate, the desired local position to interpolate to, and the duration of the Action.
+
+`public LocalMoveToAction(Transform _transform)`  
+Creates an empty `LocalMoveToAction` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(Vector3 _desiredLocalPosition, float _actionDuration)`  
+Can re-define the desired Vector3 local position and the duration of the `LocalMoveToAction`.
+
+---
+<br/>
+
 ####<a name="movebyaction">MoveByAction</a>
 ####<a name="localmovebyaction">LocalMoveByAction</a>
 ####<a name="rotatetoaction">RotateToAction</a>
