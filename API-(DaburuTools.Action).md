@@ -481,6 +481,32 @@ Can re-define the desired Vector3 local rotation in euler angles and the duratio
 <br/>
 
 ####<a name="rotateByaction">RotateByAction</a>
+
+**_Description_**  
+RotateByAction takes in a Vector3 of euler angles and rotates the given transform over the specified time. RotateByAction is stackable and can be run in parallel.
+
+**_Example_**  
+```csharp
+RotateByAction rotateByAction1 = new RotateByAction(this.transform, new Vector3(-200.0f, 0.5f, 180.0f), 2.0f);
+RotateByAction rotateByAction2 = new RotateByAction(this.transform);
+rotateByAction2.SetAction(this.transform, new Vector3(180.0f, 1080.5f, 360.0f), 1.5f);
+ActionHandler.RunAction(rotateByAction1, rotateByAction2);
+```
+
+**_Constructors_**  
+`public RotateByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`  
+Creates a `RotateByAction` with the transform to manipulate, the desired rotation delta in euler angles, and the duration of the Action.
+
+`public RotateByAction(Transform _transform)`  
+Creates an empty `RotateByAction` with only a reference to a transform that can be setup later on.
+
+**_Public Functions_**  
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
+Can re-define the desired Vector3 rotation delta in euler angles and the duration of the `RotateByAction`.
+
+---
+<br/>
+
 ####<a name="localrotatebyaction">LocalRotateByAction</a>
 ####<a name="rotatetoaction2d">RotateToAction2D<a/>
 ####<a name="localrotatetoaction2d">LocalRotateToAction2D</a>
