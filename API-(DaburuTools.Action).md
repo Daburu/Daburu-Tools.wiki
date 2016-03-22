@@ -8,12 +8,58 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
 
 **To not be confused with Unity's Animation and Animator component, we will refer to these animations as Actions.** Use the DaburuTools.Action namespace when dealing with Actions.
 
+##List of Actions
+Here is a list of Actions that we have implemented. Click on the links for more details.
+####Composite Actions
+ * [ActionParallel](#actionparallel)
+ * [ActionSequence](#actionsequence)
+ * [ActionAfterDelay](#actionafterdelay)
+ * [ActionRepeat](#actionrepeat)
+ * [ActionRepeatForver](#actionrepeatforever)
+
+####Linear Actions
+ * [ScaleToAction](#scaletoaction)
+ * [ScaleByAction](#scalebyaction)
+ * [MoveToAction](#movetoaction)
+ * [LocalMoveToAction](#localmovetoaction)
+ * [MoveByAction](#movebyaction)
+ * [LocalMoveByAction](#localmovebyaction)
+ * [RotateToAction](#rotatetoaction)
+ * [LocalRotateToAction](#localrotatetoaction)
+ * [RotateByAction](#rotatebyaction)
+ * [LocalRotateByAction](#localrotatebyaction)
+ * [RotateToAction2D](#rotatetoaction2d)
+ * [LocalRotateToAction2D](#localrotatetoaction2d)
+ * [RotateByAction2D](#rotatebyaction2d)
+ * [LocalRotateByAction2D](#localrotatebyaction2d)
+
+####Miscellaneous Actions
+ * [DelayAction](#delayaction)
+
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
  2. In the scene that you plan to use Actions, drag in the `DaburuTools_ActionHandler` prefab into your scene hierarchy.  
  The prefab is found in the `DaburuTools/Action` folder.
- 3. First, create an Action instance, pass in the transform of the `GameObject` that you want to want to animate, and pass in the required specifications for that Action.
- 4. Once the Action is created, you can run the Action to start its animation. To do so, simply pass in the Action instance as a parameter into the static `RunAction()` method of `ActionHandler`. `RunAction()` can also handle multiple parameters so you can do something like `RunAction(Action1, Action2, Action3,);`.
+ 3. Actions have to be used in your scripts that are attached to `GameObject` as components.  
+**Example:**  
+```csharp
+using UnityEngine;
+using System.Collections;
+using DaburuTools.Actions;
+
+public class MovingCloud : MonoBehaviour
+{
+	void Start()
+	{
+		// Move the MovingCloud GameObject by (0.0f, -5.0f, 3.0f) Unity units across a duration of 4.5 seconds.
+		MoveByAction moveByAction = new MoveByAction(this.transform, new Vector3(0.0f, -5.0f, 3.0f), 4.5f);
+		ActionHandler.RunAction(moveByAction);
+		// Make sure the `DaburuTools_ActionHandler` prefab has been added to your scene hierarchy.
+	}
+}
+```
+ * First, create a variable of the desired Action type, pass in the `Transform` of the `GameObject` that you want to animate, and pass in the required specifications for that Action type.
+ * Once the Action is created, you pass the Action to the ActionHandler prefab in the scene to handle its animation. To do so, simply pass in the Action instance as a parameter into the static `ActionHandler.RunAction()` method. `RunAction()` can also handle multiple parameters so you can do something like `ActionHandler.RunAction(Action1, Action2, Action3,);`.
 
 ##Actions and Composite Actions.
  * Understand that there are two types of Actions. Normal Actions and Composite Actions. Normal Actions are the ones executing the actual logic and manipulating the transform. Composite Actions are special Actions that contain other Actions.
@@ -57,33 +103,7 @@ If you are worried about performance, stick with 'To' Actions when possible as t
 ##Linear Actions vs Graph Actions
 (GRAPH ACTIONS UNDER DEVELOPMENT) Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action, forming Actions that can smoothly begin and end (using SmoothStep Graph).
 
-##List of Actions
-Here is a list of Actions that we have implemented. Click on the links for more details.
-####Composite Actions
- * [ActionParallel](#actionparallel)
- * [ActionSequence](#actionsequence)
- * [ActionAfterDelay](#actionafterdelay)
- * [ActionRepeat](#actionrepeat)
- * [ActionRepeatForver](#actionrepeatforever)
 
-####Linear Actions
- * [ScaleToAction](#scaletoaction)
- * [ScaleByAction](#scalebyaction)
- * [MoveToAction](#movetoaction)
- * [LocalMoveToAction](#localmovetoaction)
- * [MoveByAction](#movebyaction)
- * [LocalMoveByAction](#localmovebyaction)
- * [RotateToAction](#rotatetoaction)
- * [LocalRotateToAction](#localrotatetoaction)
- * [RotateByAction](#rotatebyaction)
- * [LocalRotateByAction](#localrotatebyaction)
- * [RotateToAction2D](#rotatetoaction2d)
- * [LocalRotateToAction2D](#localrotatetoaction2d)
- * [RotateByAction2D](#rotatebyaction2d)
- * [LocalRotateByAction2D](#localrotatebyaction2d)
-
-####Miscellaneous Actions
- * [DelayAction](#delayaction)
 
 
 
