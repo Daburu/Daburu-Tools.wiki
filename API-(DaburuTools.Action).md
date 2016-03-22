@@ -54,6 +54,11 @@ public class MovingCloud : MonoBehaviour
 		MoveByAction moveByAction = new MoveByAction(this.transform, new Vector3(0.0f, -5.0f, 3.0f), 4.5f);
 		ActionHandler.RunAction(moveByAction);
 		// Make sure the `DaburuTools_ActionHandler` prefab has been added to your scene hierarchy.
+
+		// Scaling the MovingCloud GameObject to (1.0, 3.0f, 0.5f) Unity units across a duration of 2 seconds.
+		ScaleToAction scaleToAction = new ScaleToAction(this.transform, new Vector3(1.0, 3.0f, 0.5f), 2.0f);
+		ActionHandler.RunAction(scaleByAction);
+		// Make sure the `DaburuTools_ActionHandler` prefab has been added to your scene hierarchy.
 	}
 }
 ```
@@ -68,7 +73,7 @@ public class MovingCloud : MonoBehaviour
   * For example, imagine there are multiple `ActionSequence` that need to start animating simultaneously.
     * All these `ActionSequence` can be added into a single `ActionParallel`, which will run the sequences simultaneously.
     * Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it executed, which in turns executes all the `ActionSequence` that it contains.
- * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
+ * By combining Composite Actions with other Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
 
 ##Running Functions When Actions Start and Finish
 You can attach functions or function blocks (lambda) to Actions that you create. Attaching functions to `OnActionStart` will cause them to be executed when an Action starts running. Attaching functions to `OnActionFinish` will cause them to be executed when an Action finishes.
