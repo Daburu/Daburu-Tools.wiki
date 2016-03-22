@@ -38,9 +38,8 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
- 2. In the scene that you plan to use Actions, drag in the `DaburuTools_ActionHandler` prefab into your scene hierarchy.  
- The prefab is found in the `DaburuTools/Action` folder.
- 3. Actions have to be used in your scripts that are attached to `GameObject` as components.  
+ 2. In the scene that you plan to use Actions, drag in the `DaburuTools_ActionHandler` prefab into your scene hierarchy. The prefab is found in the `DaburuTools/Action` folder.
+ 3. Actions have to be used in your scripts that are attached to `GameObject` as components. Include the `DaburuTools.Action` namespace.  
 **Example:**  
 ```csharp
 using UnityEngine;
@@ -58,7 +57,7 @@ public class MovingCloud : MonoBehaviour
 	}
 }
 ```
- * First, include the `DaburuTools.Action` namespace
+ * First, include the `DaburuTools.Action` namespace.
  * Next, create a variable of the desired Action type, pass in the `Transform` of the `GameObject` that you want to animate, and pass in the required specifications for that Action type.
  * Once the Action is created, you pass the Action to the ActionHandler prefab in the scene to handle its animation. To do so, simply pass in the Action instance as a parameter into the static `ActionHandler.RunAction()` method. `RunAction()` can also handle multiple parameters so you can do something like `ActionHandler.RunAction(Action1, Action2, Action3,);`.
 
