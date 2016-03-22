@@ -548,14 +548,6 @@ ActionHandler.RunAction(localRotateByAction1, localRotateByAction2);
 **_Description_**  
 ActionParallel is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions simultaneously; in parallel. When an Action in the list has finished executing, it will be removed from the list. ActionParallel finishes when the last Action in the list is finished and removed from the list.
 
-**_Example_**  
-```csharp
-MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
-MoveByAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
-ActionParallel CombinedAction = new ActionParallel(Action1, Action2);
-ActionHandler.RunAction(CombinedAction);
-```
-
 **_Constructors_**  
 `public ActionParallel(params Action[] _Actions)`  
 Creates an `ActionParallel` with the specified Actions passed in the parameters.
@@ -573,6 +565,14 @@ Adds the given Actions to be run in parallel with the rest of the Actions.
 `public bool Remove(Action _Action)`  
 Removes the specified Action from the `ActionParallel`
 
+**_Example_**  
+```csharp
+MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+MoveByAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
+ActionParallel CombinedAction = new ActionParallel(Action1, Action2);
+ActionHandler.RunAction(CombinedAction);
+```
+
 ---
 <br/>
 
@@ -580,14 +580,6 @@ Removes the specified Action from the `ActionParallel`
 
 **_Description_**  
 ActionSequence is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions one at a time in sequence. The order of execution is determined by FIFO, i.e. the first added Action will be run first. When an Action has finished executing, it will be removed from the list and the next Action in the sequence will start running. ActionSequence finishes when the last Action in the list is finished and removed from the list.
-
-**_Example_**  
-```csharp
-MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
-MoveToAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
-ActionSequence SequenceOfActions = new ActionSequence(Action1, Action2);
-ActionHandler.RunAction(SequenceOfActions);
-```
 
 **_Constructors_**  
 `public ActionSequence(params Action[] _Actions)`  
@@ -606,6 +598,14 @@ Adds the given Actions to the last position of the sequence of Actions.
 `public bool Remove(Action _Action)`  
 Removes the specified Action from the `ActionSequence`
 
+**_Example_**  
+```csharp
+MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+MoveToAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f, -1.0f), 3.0f);
+ActionSequence SequenceOfActions = new ActionSequence(Action1, Action2);
+ActionHandler.RunAction(SequenceOfActions);
+```
+
 ---
 <br/>
 
@@ -614,19 +614,19 @@ Removes the specified Action from the `ActionSequence`
 **_Description_**  
 ActionAfterDelay is a composite action that contains a single Action and a delay duration. When passed to ActionHandler to be executed, the Action will run after the specified time delay.
 
-**_Example_**  
-```csharp
-MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
-ActionAfterDelay delayedAction = new ActionAfterDelay(Action1, 3.0f);
-ActionHandler.RunAction(delayedAction);
-```
-
 **_Constructors_**  
 `public ActionAfterDelay(Action _Action, float _fTimeDelay)`  
 Creates an `ActionAfterDelay` with the specified Action and time delay passed in the parameters.
 
 **_Public Functions_**  
 **_NIL_**
+
+**_Example_**  
+```csharp
+MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
+ActionAfterDelay delayedAction = new ActionAfterDelay(Action1, 3.0f);
+ActionHandler.RunAction(delayedAction);
+```
 
 ---
 <br/>
@@ -636,6 +636,13 @@ Creates an `ActionAfterDelay` with the specified Action and time delay passed in
 **_Description_**  
 ActionRepeat is a composite action that contains a single Action and a specified number of cycles. When passed to ActionHandler to be executed, the Action will run and repeat for the specified number of times.
 
+**_Constructors_**  
+`public ActionRepeat(Action _Action, int _numRepeats)`  
+Creates an `ActionRepeat` with the specified Action and number of desired repeats passed in the parameters.
+
+**_Public Functions_**  
+**_NIL_**
+
 **_Example_**  
 ```csharp
 MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
@@ -643,13 +650,6 @@ ActionDelay delayedAction = new ActionDelay(Action1, 2.0f);
 ActionRepeat repeatedAction = new ActionRepeat(delayedAction, 3);
 ActionHandler.RunAction(repeatedAction);
 ```
-
-**_Constructors_**  
-`public ActionRepeat(Action _Action, int _numRepeats)`  
-Creates an `ActionRepeat` with the specified Action and number of desired repeats passed in the parameters.
-
-**_Public Functions_**  
-**_NIL_**
 
 ---
 <br/>
@@ -659,6 +659,13 @@ Creates an `ActionRepeat` with the specified Action and number of desired repeat
 **_Description_**  
 ActionRepeatForever is a composite action that contains a single Action. When passed to ActionHandler to be executed, the Action will run and repeat forever.
 
+**_Constructors_**  
+`public ActionRepeatForever(Action _Action)`  
+Creates an `ActionRepeatForever` with the specified Action to be repeated forever.
+
+**_Public Functions_**  
+**_NIL_**
+
 **_Example_**  
 ```csharp
 MoveByAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 3.0f), 2.0f);
@@ -666,13 +673,6 @@ ActionDelay delayedAction = new ActionDelay(Action1, 2.0f);
 ActionRepeat repeatedActionForever = new ActionRepeat(delayedAction);
 ActionHandler.RunAction(repeatedAction);
 ```
-
-**_Constructors_**  
-`public ActionRepeatForever(Action _Action)`  
-Creates an `ActionRepeatForever` with the specified Action to be repeated forever.
-
-**_Public Functions_**  
-**_NIL_**
 
 ---
 <br/>
@@ -687,14 +687,6 @@ Creates an `ActionRepeatForever` with the specified Action to be repeated foreve
 **_Description_**  
 DelayAction is a special Action that serves simply as a block of time where nothing happens. Once the specified time has passed after DelayAction starts, the Action finishes. DelayAction can be used as an alternative to the ActionAfterDelay composite.
 
-**_Example_**  
-```sharp
-DelayAction delay1 = new DelayAction(5.0f);
-DelayAction delay2 = new DelayAction();
-delay2.SetAction(2.5f);
-ActionHandler.RunAction(delay1, delay2);
-```
-
 **_Constructors_**  
 `public DelayAction(float _actionDuration)`  
 Creates a `DelayAction` with the desired duration of the Action.
@@ -705,6 +697,14 @@ Creates a `DelayAction` with a delay duration of 0.0f that can be changed later 
 **_Public Functions_**  
 `public void SetAction(float _actionDuration)`  
 Can re-define the desired delay duration of the `DelayAction`.
+
+**_Example_**  
+```sharp
+DelayAction delay1 = new DelayAction(5.0f);
+DelayAction delay2 = new DelayAction();
+delay2.SetAction(2.5f);
+ActionHandler.RunAction(delay1, delay2);
+```
 
 ---
 <br/>
