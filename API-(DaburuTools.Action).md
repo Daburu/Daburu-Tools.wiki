@@ -45,7 +45,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 ```csharp
 using UnityEngine;
 using System.Collections;
-using DaburuTools.Actions;
+using DaburuTools.Action;
 
 public class MovingCloud : MonoBehaviour
 {
@@ -58,7 +58,8 @@ public class MovingCloud : MonoBehaviour
 	}
 }
 ```
- * First, create a variable of the desired Action type, pass in the `Transform` of the `GameObject` that you want to animate, and pass in the required specifications for that Action type.
+ * First, include the `DaburuTools.Action` namespace
+ * Next, create a variable of the desired Action type, pass in the `Transform` of the `GameObject` that you want to animate, and pass in the required specifications for that Action type.
  * Once the Action is created, you pass the Action to the ActionHandler prefab in the scene to handle its animation. To do so, simply pass in the Action instance as a parameter into the static `ActionHandler.RunAction()` method. `RunAction()` can also handle multiple parameters so you can do something like `ActionHandler.RunAction(Action1, Action2, Action3,);`.
 
 ##Actions and Composite Actions.
