@@ -65,7 +65,9 @@ public class MovingCloud : MonoBehaviour
  * Understand that there are two types of Actions. Normal Actions and Composite Actions. Normal Actions are the ones executing the actual logic and manipulating the transform. Composite Actions are special Actions that contain other Actions.
   * For example, the Composite Action `ActionSequence` will run a series of Actions in the sequence that was added to it.
  * Composite Actions can also contain other Composite Actions.
-  * For example, imagine there are multiple `ActionSequence` that need to start animating simultaneously. All these `ActionSequence` can be added into a single `ActionParallel`. Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it execute the `ActionParallel`, which in turns executes all the `ActionSequence` that it contains.
+  * For example, imagine there are multiple `ActionSequence` that need to start animating simultaneously.
+    * All these `ActionSequence` can be added into a single `ActionParallel`, which will run the sequences simultaneously.
+    * Then pass this `ActionParallel` into `ActionHandler.RunAction()` to have it executed, which in turns executes all the `ActionSequence` that it contains.
  * By combining Composite Actions with Actions and other Composite Actions you can come up with rather complex animations that can be initiated from any method easily since `ActionHandler.RunAction()` is static. Your Update loops will be freed up too! And you won't have so many coroutines either!
 
 ##Running Functions When Actions Start and Finish
