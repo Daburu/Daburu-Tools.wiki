@@ -8,7 +8,7 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
 
 **To not be confused with Unity's Animation and Animator component, we will refer to these animations as Actions.** Use the `DaburuTools.Action` namespace when dealing with Actions.
 
-##List of Actions
+##<a name="listofactions">List of Actions</a>
 Here is a list of Actions that we have implemented. Click on the links for more details.
 
 ####Linear Actions
@@ -159,6 +159,7 @@ ScaleToAction scaleToAction2 = new ScaleToAction(this.transform);
 scaleToAction2.SetAction(new Vector3(1.0f, 0.5f, 2.0f), 3.0f);
 ActionHandler.RunAction(scaleToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -186,6 +187,7 @@ ScaleByAction scaleByAction2 = new ScaleByAction(this.transform);
 scaleByAction2.SetAction(this.transform, new Vector3(1.0f, 1.5f, 3.0f), 1.5f);
 ActionHandler.RunAction(scaleByAction1, scaleByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -217,6 +219,7 @@ MoveToAction moveToAction2 = new MoveToAction(this.transform);
 moveToAction2.SetAction(new Vector3(-1.0f, 0.5f, 2.0f), 3.0f);
 ActionHandler.RunAction(moveToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -248,6 +251,7 @@ LocalMoveToAction localMoveToAction2 = new LocalMoveToAction(this.transform);
 localMoveToAction2.SetAction(new Vector3(-1.0f, 0.5f, 2.0f), 3.0f);
 ActionHandler.RunAction(localMoveToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -275,6 +279,7 @@ MoveByAction moveByAction2 = new MoveByAction(this.transform);
 moveByAction2.SetAction(this.transform, new Vector3(1.0f, 1.5f, 3.0f), 1.5f);
 ActionHandler.RunAction(moveByAction1, moveByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -302,6 +307,7 @@ LocalMoveByAction localMoveByAction2 = new LocalMoveByAction(this.transform);
 localMoveByAction2.SetAction(this.transform, new Vector3(1.0f, 1.5f, 3.0f), 1.5f);
 ActionHandler.RunAction(localMoveByAction1, localMoveByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -333,6 +339,7 @@ RotateToAction rotateToAction2 = new RotateToAction(this.transform);
 rotateToAction2.SetAction(new Vector3(-180.0f, 0.5f, 270.0f), 3.0f);
 ActionHandler.RunAction(rotateToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -364,6 +371,7 @@ LocalRotateToAction localRotateToAction2 = new LocalRotateToAction(this.transfor
 localRotateToAction2.SetAction(new Vector3(-180.0f, 0.5f, 270.0f), 3.0f);
 ActionHandler.RunAction(localRotateToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -391,6 +399,7 @@ RotateByAction rotateByAction2 = new RotateByAction(this.transform);
 rotateByAction2.SetAction(this.transform, new Vector3(180.0f, 1080.5f, 360.0f), 1.5f);
 ActionHandler.RunAction(rotateByAction1, rotateByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -418,6 +427,7 @@ LocalRotateByAction localRotateByAction2 = new LocalRotateByAction(this.transfor
 localRotateByAction2.SetAction(this.transform, new Vector3(180.0f, 1080.5f, 360.0f), 1.5f);
 ActionHandler.RunAction(localRotateByAction1, localRotateByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -449,6 +459,7 @@ RotateToAction2D rotateToAction2 = new RotateToAction2D(this.transform);
 rotateToAction2.SetAction(55.0f, 3.0f);
 ActionHandler.RunAction(rotateToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -480,6 +491,7 @@ LocalRotateToAction2D localRotateToAction2 = new LocalRotateToAction2D(this.tran
 localRotateToAction2.SetAction(55.0f, 3.0f);
 ActionHandler.RunAction(localRotateToAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -507,6 +519,7 @@ RotateByAction2D rotateByAction2 = new RotateByAction2D(this.transform);
 rotateByAction2.SetAction(55.0f, 3.0f);
 ActionHandler.RunAction(rotateByAction1, rotateByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -534,6 +547,7 @@ LocalRotateByAction2D localRotateByAction2 = new LocalRotateByAction2D(this.tran
 localRotateByAction2.SetAction(55.0f, 3.0f);
 ActionHandler.RunAction(localRotateByAction1, localRotateByAction2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -572,6 +586,7 @@ MoveByAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f,
 ActionParallel CombinedAction = new ActionParallel(Action1, Action2);
 ActionHandler.RunAction(CombinedAction);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -605,6 +620,7 @@ MoveToAction Action2 = new MoveByAction(this.transform, new Vector3(0.0f, -3.0f,
 ActionSequence SequenceOfActions = new ActionSequence(Action1, Action2);
 ActionHandler.RunAction(SequenceOfActions);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -627,6 +643,7 @@ MoveToAction Action1 = new MoveByAction(this.transform, new Vector3(1.0f, 0.0f, 
 ActionAfterDelay delayedAction = new ActionAfterDelay(Action1, 3.0f);
 ActionHandler.RunAction(delayedAction);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -650,6 +667,7 @@ ActionDelay delayedAction = new ActionDelay(Action1, 2.0f);
 ActionRepeat repeatedAction = new ActionRepeat(delayedAction, 3);
 ActionHandler.RunAction(repeatedAction);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -673,6 +691,7 @@ ActionDelay delayedAction = new ActionDelay(Action1, 2.0f);
 ActionRepeat repeatedActionForever = new ActionRepeat(delayedAction);
 ActionHandler.RunAction(repeatedAction);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
@@ -705,6 +724,7 @@ DelayAction delay2 = new DelayAction();
 delay2.SetAction(2.5f);
 ActionHandler.RunAction(delay1, delay2);
 ```
+[Back to List of Actions](#listofactions)
 
 ---
 <br/>
