@@ -2,13 +2,14 @@
 [Link to How To Use Guide]: https://github.com/Daburu/Daburu-Tools/wiki/How-To-Use-Guide
 [Link to DaburuTools Core]: https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools-Core)
 
-
 #DaburuTools.Action
 DaburuTools.Action is an Animation Handler toolset that helps make it easier to implement simple animations. The main goal of this feature is to de-clutter your Update loops without creating endless amounts of coroutines. Actions need only be passed once (in Start or a function) to a static ActionHandler instance and the Action is completely taken care of. You will find that your Update loops will be freed up from messy code that scale, rotate, or move your objects. This helps to keep code focused on logic and not be filled up with a bunch of simple animations..
 
 **To not be confused with Unity's Animation and Animator component, we will refer to these animations as Actions.** Use the `DaburuTools.Action` namespace when dealing with Actions.
 
-##<a name="listofactions">List of Actions</a>
+<a name="listofactions"></a>
+
+##List of Actions
 Here is a list of Actions that we have implemented. Click on the links for more details.
 
 ####Linear Actions
