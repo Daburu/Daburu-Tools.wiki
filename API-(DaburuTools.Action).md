@@ -115,7 +115,7 @@ Under Linear Actions and Graph Actions, you may notice slight variations of acti
 If you are worried about performance, stick with 'To' Actions when possible as they utilise simple lerps and have less calculations compared to 'By' Actions. Just be cautious that 'To' Actions do not work well simultaneously as they override transforms.
 
 ##Linear Actions vs Graph Actions
-(GRAPH ACTIONS UNDER DEVELOPMENT) Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action, forming Actions that can smoothly begin and end (using SmoothStep Graph).
+(GRAPH ACTIONS UNDER DEVELOPMENT) Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action, forming Actions that can smoothly begin and end (using SmoothStep Graph). **Remember to include the `DaburuTools` namespace on top of `DaburuTools.Action` when using Graph Actions as the Graph struct is outside of `DaburuTools.Action` namespace.
 
 
 
