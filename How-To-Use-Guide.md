@@ -15,6 +15,8 @@
 3. When you have an idea of what DaburuTools can do, you can zoom in to a specific feature and refer to the respective API references. The [Home][Link to Home] page has links to all the API references, or you can search for the specific API reference from the sidebar on the right.
 
 ##Where To Go From Here?
-Well, simply enjoy the conveniences that come from using DaburuTools! If you have anything that you want to suggest or report a bug, feel free to contact us. You can reach us via my (Rayner) twitter handle: @raynertanxw
+Well, simply enjoy the conveniences that come from using DaburuTools! If you have anything that you want to suggest or report a bug, feel free to contact us. 
 
-We would also love to hear stories of how this toolset has benefited you and what particular features are your favourites!
+**Should you discover any bugs, PLEASE report them via this form here: [http://goo.gl/forms/ygCrbML2JA][Link to Bug Report Form] We will do our best to fix it as soon as we can. Thank you. Reporting bugs helps us tremendously. If you suspect any wrong wording with the documentation, you can tell us via the same form as well.**
+
+We would also love to hear stories of how this toolset has benefited you and what particular features are your favourites! You can reach us via my (Rayner) twitter handle: @raynertanxw
