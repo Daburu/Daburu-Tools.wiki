@@ -1,5 +1,6 @@
 [//]: # (Reference links)
 [Link to DaburuTools.Action]: https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)
+[Link to Bug Report Form]: http://goo.gl/forms/ygCrbML2JA
 
 
 
@@ -7,6 +8,8 @@
 
 (UNDER DEVELOPMENT)
 DaburuTools Core contains high level classes/structs such as Graph.cs than can be used anywhere. Some of which are literally the core to the logic of other features. Things as high level and usable as Unity's Vector3 and Mathf classes/structs.
+
+**Should you discover any bugs, PLEASE report them via this form here: [http://goo.gl/forms/ygCrbML2JA][Link to Bug Report Form] We will do our best to fix it as soon as we can. Thank you. Reporting bugs helps us tremendously. If you suspect any wrong wording with the documentation, you can tell us via the same form as well.**
 
 ##Graph.cs
 
