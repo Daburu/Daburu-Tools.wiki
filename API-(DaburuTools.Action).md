@@ -33,7 +33,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [RotateByAction2D](#rotatebyaction2d)
  * [LocalRotateByAction2D](#localrotatebyaction2d)
 
- ####Graph Actions
+####Graph Actions
  * [GraphScaleToAction](#graphscaletoaction)
  * [GraphScaleByAction](#graphscalebyaction)
  * [GraphMoveToAction](#graphmovetoaction)
