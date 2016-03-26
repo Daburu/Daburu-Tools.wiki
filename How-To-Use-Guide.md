@@ -1,7 +1,7 @@
 [//]: # (Reference Links)
 [Link to Home]: https://github.com/Daburu/Daburu-Tools/wiki
 [Link to Asset Package Downloads]: http://raynertanxw.me/daburutools.html
-
+[Link to Bug Report Form]: http://goo.gl/forms/ygCrbML2JA
 
 
 ##Importing DaburuTools For Use
