@@ -32,7 +32,15 @@ Below is a list of static initializers that comes with `Graph.cs`
 * `Graph.Dipper` { f(x) = (3x^3 - x) / 2 } Similar to an exponential graph, but with a dip (below positive) at the start of the graph
 * `Graph.Bobber` { f(x) = (1 - (3(1 - x)^3 + x - 2)) / 2 } Similar to an inverse-exponential graph, but bobs up (above f(x) = 1) at the end of the graph
 
-To define a graph, simply do `Graph foo = Graph.Linear;`
+Example
+```csharp
+using DaburuTools
+
+class ExampleClass
+{
+    Graph foo = Graph.Linear;
+}
+```
 
 ###Reading Graphs
 
