@@ -61,7 +61,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
- 2. In the scene that you plan to use Actions, drag in the `DaburuTools_ActionHandler` prefab into your scene hierarchy. The prefab is found in the `DaburuTools/Action` folder.
+ 2. In the scene that you plan to use Actions, click on the "Create ActionHandler" menu item found at `DaburuTools>Action>Create ActionHandler`.
  3. Actions have to be used in your scripts that are attached to `GameObject` as components. Include the `DaburuTools.Action` namespace.
 **Example:**
 ```csharp
