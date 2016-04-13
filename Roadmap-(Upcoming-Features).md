@@ -14,3 +14,21 @@ Roadmap of features currently planned for DaburuTools. This list will mainly tou
   * IdleRotate2D - Random rotation in z axis.
   * Shake - Shaking action. Can be used for camera shakes, or orbs of increasing POWER!
   * Shake2D - Shaking action, restricted to XY plane. Can be used for camera shakes, or orbs of increasing POWER!
+
+##Version 0.4 - Featuring the new DaburuTools.Input
+* DaburuTools.Action updates
+  * Terminating Stop functions, to stop actions prematurely, without exit times only. (For stoping with exit time, refer to version x.x)
+* Introduction to DaburuTools.Input
+  * Gyroscope camera
+    * Make your main camera controlled by gyroscope.
+    * Or Make existing cameras controlled by gyroscope.
+    * Features a `CenterCamera` function which when called, will center the camera to the player's current physical orientation. Can be called via any means, it is up to you to implement.
+    * Mouse emulation for within the editor for ease of debugging.
+
+##Version 0.5 - The GameJam Toolset
+* Generic UI (EXTREMELY USEFUL for GameJams)
+  * From the Menubar, create a `Generic Menu`
+  * Change the number of buttons, size of buttons, font size, button text, button OnClick functions, etc. all from the same place and see changes immediately.
+
+##Version x.x - Features with undetermined timeline
+* Actions - Stop functions WITH option to have exit times.
