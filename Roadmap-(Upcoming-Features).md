@@ -4,7 +4,7 @@ Roadmap of features currently planned for DaburuTools. This list will mainly tou
 The current latest published version is v0.2.3 which has the following new changes:
  * Now has Undo, redo support for Action MenuBar Items.
  * Resolved problem where Actions through errors when the transform is no longer found. Actions with missing transforms (via deletion etc.) will simply end.
- * Added back missing DelayAction that was accidentally removed in v0.2.2 and is now considered as a special action.
+ * Added back missing DelayAction that was accidentally removed in v0.2.2 and is now considered as a special action. (v0.2.2 has hence been removed, sorry about that!)
 
 
 ##Version 0.3 - Featuring Special Actions:
