@@ -56,7 +56,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [ActionRepeat](#actionrepeat)
  * [ActionRepeatForver](#actionrepeatforever)
 
-####Miscellaneous Actions
+####Special Actions
  * [DelayAction](#delayaction)
 
 ##How To Use
@@ -1216,7 +1216,7 @@ ActionHandler.RunAction(repeatedAction);
 <br/>
 <br/>
 
-###Miscellanous Actions
+###Special Actions
 ---
 <br/>
 ####<a name="delayaction">DelayAction</a>
