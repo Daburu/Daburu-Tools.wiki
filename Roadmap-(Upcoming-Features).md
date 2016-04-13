@@ -38,3 +38,4 @@ Here's a sneak peak:
 ##Version x.x - Features with undetermined timeline
 * Actions - Stop functions WITH option to have exit times.
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
+* Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
