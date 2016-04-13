@@ -1,13 +1,13 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding.
 
-The current latest published version is v0.2.2 which has the following new changes:
- * Included new Menu Item commands to facilitate creation and deletion of ActionHandler prefabs, used in DaburuTools.Action.
- * Various minor cleanups of Debug.LogWarnings.
+The current latest published version is v0.2.3 which has the following new changes:
+ * Now has Undo, redo support for Action MenuBar Items.
+ * Resolved problem where Actions through errors when the transform is no longer found. Actions with missing transforms (via deletion etc.) will simply end.
+ * Added back missing DelayAction that was accidentally removed in v0.2.2 and is now considered as a special action.
+
 
 ##Version 0.3 - Featuring Special Actions:
-* (√ Fixed) [BUG] Undo, redo support for Action MenuBar Items.
-* [BUG] Resolve problem where Actions through errors when the transform is no longer found.
 * Special Actions
   * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
   * Orbit - Orbits an object around a given position along a plane specified via a "spoke" vector.
