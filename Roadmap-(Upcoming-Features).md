@@ -6,7 +6,7 @@ The current latest published version is v0.2.2 which has the following new chang
  * Various minor cleanups of Debug.LogWarnings.
 
 ##Version 0.3 - Featuring Special Actions:
-* [BUG] Undo, redo support for Action MenuBar Items.
+* [√ Fixed] [BUG] Undo, redo support for Action MenuBar Items.
 * [BUG] Resolve problem where Actions through errors when the transform is no longer found.
 * Special Actions
   * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
