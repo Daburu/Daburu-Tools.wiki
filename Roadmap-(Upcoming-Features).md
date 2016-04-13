@@ -1,6 +1,8 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding.
 
+The current published version is v0.2.2
+
 ##Version 0.3 - Featuring Special Actions:
 * [BUG] Undo, redo support for Action MenuBar Items.
 * [BUG] Resolve problem where Actions through errors when the transform is no longer found.
