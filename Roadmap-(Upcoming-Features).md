@@ -26,6 +26,7 @@ The current latest published version is v0.2.3 which has the following new chang
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * DaburuTools.Action updates
   * Terminating Stop functions, to stop actions prematurely, without exit times only. (For stoping with exit time, refer to version x.x)
+  * Action Documentation tags
 * Introduction to DaburuTools.Input
   * Gyroscope camera
     * Make your main camera controlled by gyroscope.
@@ -43,6 +44,7 @@ Here's a sneak peak:
 
 ##Version x.x - Features with undetermined timeline
 * Actions - Stop functions WITH option to have exit times.
+* Actions - Named actions, search by names, etc.
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
 
