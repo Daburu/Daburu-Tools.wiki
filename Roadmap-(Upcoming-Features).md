@@ -1,5 +1,9 @@
+[//]: # (Reference Links)
+[Link to Version History]: https://github.com/Daburu/Daburu-Tools/wiki/Version-History
+[Link to Bug Report Form]: http://goo.gl/forms/ygCrbML2JA
+
 #DaburuTools Roadmap
-Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding.
+Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
 The current latest published version is v0.2.3 which has the following new changes:
 * Now has Undo, redo support for Action Menubar Items.
@@ -41,3 +45,5 @@ Here's a sneak peak:
 * Actions - Stop functions WITH option to have exit times.
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
+
+**Should you discover any bugs, PLEASE report them via this form here: [http://goo.gl/forms/ygCrbML2JA][Link to Bug Report Form] We will do our best to fix it as soon as we can. Thank you. Reporting bugs helps us tremendously. If you suspect any wrong wording with the documentation, you can tell us via the same form as well.**
