@@ -16,10 +16,6 @@ The current latest published version is v0.2.3 which has the following new chang
   * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
   * Orbit - Orbits an object around a given position along a plane specified via a "spoke" vector.
   * Orbit2D - Orbit but for 2D sprites (i.e. movement only in XY plane).
-  * Idle - Random movement around a specified sphere of space.
-  * Idle2D - Random movement around a specified circle of space.
-  * IdleRotate - Random rotation in all directions.
-  * IdleRotate2D - Random rotation in z axis.
   * Shake - Shaking action. Can be used for camera shakes, or orbs of increasing POWER!
   * Shake2D - Shaking action, restricted to XY plane. Can be used for camera shakes, or orbs of increasing POWER!
 
@@ -46,6 +42,11 @@ Here's a sneak peak:
 * Actions - Stop functions WITH option to have exit times.
 * Actions - Named actions, search by names, etc.
 * Actions - Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
+* Actions - 4 new Special Actions that involves idling.
+  * Idle - Random movement around a specified sphere of space.
+  * Idle2D - Random movement around a specified circle of space.
+  * IdleRotate - Random rotation in all directions.
+  * IdleRotate2D - Random rotation in z axis.
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
 
