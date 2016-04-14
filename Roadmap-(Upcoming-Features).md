@@ -45,6 +45,7 @@ Here's a sneak peak:
 ##Version x.x - Features with undetermined timeline
 * Actions - Stop functions WITH option to have exit times.
 * Actions - Named actions, search by names, etc.
+* Actions - Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
 
