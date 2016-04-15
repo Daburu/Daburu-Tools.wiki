@@ -60,9 +60,9 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [DelayAction](#delayaction)
  * [PulseAction](#pulseaction)
  * [OrbitAction](#orbitaction)
- * [OrbitAction2D](#orbitaction2D)
+ * [OrbitAction2D](#orbitaction2d)
  * [ShakeAction](#shakeaction)
- * [ShakeAction2D](#shakeaction2D)
+ * [ShakeAction2D](#shakeaction2d)
 
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
