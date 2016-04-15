@@ -1320,15 +1320,20 @@ public OrbitAction(
 Creates an `OrbitAction` with the specified Transform, the point it orbits around, the plane of orbit via an revolution axis Vector3, number of orbit revolutions, the orbit movement animation graph, the orbit revolution duration, and whether the orbiting object should have its own rotation about its axis influenced by the orbit. This last value is by default set to prevent rotation about its own axis.
 
 **_Public Functions_**  
-`public void SetOrbitPointTransform(Transform _newOrbitPointTransform)`  Can re-define the Transform to orbit around.
+`public void SetOrbitPointTransform(Transform _newOrbitPointTransform)`  
+Can re-define the Transform to orbit around.
 
-`public void SetOrbitAxisDir(Vector3 _newOrbitAxisDir)`  Can re-define the plane of orbit, by re-specifying the axis of orbit using this function.
+`public void SetOrbitAxisDir(Vector3 _newOrbitAxisDir)`  
+Can re-define the plane of orbit, by re-specifying the axis of orbit using this function.
 
-`public void SetNumCycles(int _newNumCycles)`  Can re-define the number of orbit revolutions (cycles).
+`public void SetNumCycles(int _newNumCycles)`  
+Can re-define the number of orbit revolutions (cycles).
 
-`public void SetRevolutionGraph(Graph _newRevolutionGraph)`  Can re-define the orbit movement animation graph.
+`public void SetRevolutionGraph(Graph _newRevolutionGraph)`  
+Can re-define the orbit movement animation graph.
 
-`public void SetCycleDuration(float _newCycleDuration)`  Can re-define the orbit revolution duration.
+`public void SetCycleDuration(float _newCycleDuration)`  
+Can re-define the orbit revolution duration.
 
 **_Example_**
 ```csharp
