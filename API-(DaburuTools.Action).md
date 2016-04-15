@@ -1288,13 +1288,57 @@ Can re-define the expanding duration and the shrinking duration.
 `public void SetMinMaxScale(Vector3 _newMinScale, Vector3 _newMaxScale)`  
 Can re-define the minimum scale and maximum scale.
 
-`public void SetAction(float _actionDuration)`  
+```csharp
+public void SetAction(float _actionDuration)
+```  
 Can re-define the desired delay duration of the `DelayAction`.
 
 **_Example_**
 ```csharp
 PulseAction pulseAct = new PulseAction(transform, 3, Graph.SmoothStep, 2.0f, transform.localScale, new Vector3(5.0f, 5.0f, 5.0f));
 ActionHandler.RunAction(pulseAct);
+```
+[Back to List of Actions](#listofactions)
+
+---
+<br/>
+
+####<a name="orbitaction">OrbitAction</a>
+
+**_Description_**  
+OrbitAction is a special action where your specified Transform is orbiting about another Transform's position. The plane of orbit is determined by a Vector3 which is perpendicular to the specified plane. **To reverse the direction of orbit, simply flip and make negative the orbit axis vector.** You can also specify the movement of orbit via an animation graph, and specify its orbit revolution duration. You can also choose to prevent this orbit Action from rotating the orbiting object about its own axis.
+
+**_Constructors_**  
+```csharp
+public OrbitAction(
+	Transform _transform, Transform mOrbitPointTransform,
+	Vector3 _orbitAxisDir,
+	int _numCycles, Graph _revolutionGraph,
+	float _cycleDuration,
+	bool _preventOwnAxisRotation = true)
+```
+Creates an `OrbitAction` with the specified Transform, the point it orbits around, the plane of orbit via an revolution axis Vector3, number of orbit revolutions, the orbit movement animation graph, the orbit revolution duration, and whether the orbiting object should have its own rotation about its axis influenced by the orbit. This last value is by default set to prevent rotation about its own axis.
+
+**_Public Functions_**  
+`public void SetOrbitPointTransform(Transform _newOrbitPointTransform)`
+Can re-define the Transform to orbit around.
+
+`public void SetOrbitAxisDir(Vector3 _newOrbitAxisDir)`
+Can re-define the plane of orbit, by re-specifying the axis of orbit using this function.
+
+`public void SetNumCycles(int _newNumCycles)`
+Can re-define the number of orbit revolutions (cycles).
+
+`public void SetRevolutionGraph(Graph _newRevolutionGraph)`
+Can re-define the orbit movement animation graph.
+
+`public void SetCycleDuration(float _newCycleDuration)`
+Can re-define the orbit revolution duration.
+
+**_Example_**
+```csharp
+OrbitAction orbitAction = new OrbitAction(transform, transform.parent, -Vector3.up, 1, Graph.Linear, 5.0f);
+ActionHandler.RunAction(new ActionRepeatForever(orbitAction));
 ```
 [Back to List of Actions](#listofactions)
 
