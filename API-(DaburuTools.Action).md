@@ -58,6 +58,11 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 
 ####Special Actions
  * [DelayAction](#delayaction)
+ * [PulseAction](#pulseaction)
+ * [OrbitAction](#orbitaction)
+ * [OrbitAction2D](#orbitaction2D)
+ * [ShakeAction](#shakeaction)
+ * [ShakeAction2D](#shakeaction2D)
 
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
@@ -1236,7 +1241,7 @@ Creates a `DelayAction` with a delay duration of 0.0f that can be changed later 
 Can re-define the desired delay duration of the `DelayAction`.
 
 **_Example_**
-```sharp
+```csharp
 DelayAction delay1 = new DelayAction(5.0f);
 DelayAction delay2 = new DelayAction();
 delay2.SetAction(2.5f);
