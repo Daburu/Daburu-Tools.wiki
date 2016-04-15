@@ -1260,17 +1260,18 @@ PulseAction is a special Action that expands and shrinks from a minimum scale to
 **_Constructors_**  
 ```csharp
 public PulseAction(
-				Transform _transform, int _numCycles,
-				Graph _expandGraph, Graph _shrinkGraph,
-				float _expandDuration, float _shrinkDuration,
-				Vector3 _minScale, Vector3 _maxScale)
+    Transform _transform, int _numCycles,
+    Graph _expandGraph, Graph _shrinkGraph,
+    float _expandDuration, float _shrinkDuration,
+    Vector3 _minScale, Vector3 _maxScale)
 ```
 Creates a `PulseAction` with the specified Transform, number of pulse cycles, the expanding animation graph, the shrinking animation graph, the expanding duration, the shrinking duration, the minimum scale, and the maximum scale to shrink and expand to respectively.
 
 ```csharp
-public PulseAction(Transform _transform, int _numCycles,
-				Graph _expandShrinkGraph, float _cycleDuration,
-				Vector3 _minScale, Vector3 _maxScale)
+public PulseAction(
+    Transform _transform, int _numCycles,
+    Graph _expandShrinkGraph, float _cycleDuration,
+    Vector3 _minScale, Vector3 _maxScale)
 ```
 Creates a `PulseAction` with the specified Transform, number of pulse cycles, minimum scale, and maximum scale. The expand and shrink graphs are both specified by a single Graph, and the expand and shrink durations are equal, deriving from half of the specified cycle duration.
 
