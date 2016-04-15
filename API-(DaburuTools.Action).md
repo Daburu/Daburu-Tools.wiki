@@ -1338,7 +1338,46 @@ Can re-define the orbit revolution duration.
 **_Example_**
 ```csharp
 OrbitAction orbitAction = new OrbitAction(transform, transform.parent, -Vector3.up, 1, Graph.Linear, 5.0f);
-ActionHandler.RunAction(new ActionRepeatForever(orbitAction));
+ActionHandler.RunAction(orbitAction);
+```
+[Back to List of Actions](#listofactions)
+
+---
+<br/>
+
+####<a name="orbitaction2d">OrbitAction2D</a>
+
+**_Description_**  
+OrbitAction2D is a special action, similar to OrbitAction but restricted to z rotation axis only. Your specified Transform is orbiting about another Transform's position. Whether the orbit is in clockwise or anti-clockwise depends on a bool you specify. You can also specify the movement of orbit via an animation graph, and specify its orbit revolution duration. You can also choose to prevent this orbit Action from rotating the orbiting object about its own axis.
+
+**_Constructors_**  
+```csharp
+public OrbitAction2D(
+	Transform _transform, Transform mOrbitPointTransform,
+	bool _isClockwise,
+	int _numCycles, Graph _revolutionGraph,
+	float _cycleDuration,
+	bool _preventOwnAxisRotation = true)
+```
+Creates an `OrbitAction2D` with the specified Transform, the point it orbits around, the direction (clockwise or anti-clockwise) or orbit, number of orbit revolutions, the orbit movement animation graph, the orbit revolution duration, and whether the orbiting object should have its own rotation about its axis influenced by the orbit. This last value is by default set to prevent rotation about its own axis.
+
+**_Public Functions_**  
+`public void SetOrbitPointTransform(Transform _newOrbitPointTransform)`  
+Can re-define the Transform to orbit around.
+
+`public void SetNumCycles(int _newNumCycles)`  
+Can re-define the number of orbit revolutions (cycles).
+
+`public void SetRevolutionGraph(Graph _newRevolutionGraph)`  
+Can re-define the orbit movement animation graph.
+
+`public void SetCycleDuration(float _newCycleDuration)`  
+Can re-define the orbit revolution duration.
+
+**_Example_**
+```csharp
+OrbitAction2D orbitAction2D = new OrbitAction2D(transform, transform.parent, false, 3, Graph.Linear, 5.0f, false);
+ActionHandler.RunAction(orbitAction2D);
 ```
 [Back to List of Actions](#listofactions)
 
