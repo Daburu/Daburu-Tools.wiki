@@ -166,14 +166,14 @@ Linear Actions executes its animations linearly. It translates, rotates, and sca
 ScaleToAction takes in a Vector3 and interpolates from the transform's scale at the start of the Action to the specified Vector3 over the specified time. ScaleToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public ScaleToAction(Transform _transform, Vector3 _desiredScale, float _actionDuration)`
+`public ScaleToAction(Transform _transform, Vector3 _desiredScale, float _actionDuration)`  
 Creates a `ScaleToAction` with the transform to manipulate, the desired scale to interpolate to, and the duration of the Action.
 
-`public ScaleToAction(Transform _transform)`
+`public ScaleToAction(Transform _transform)`  
 Creates an empty `ScaleToAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredScale, float _actionDuration)`
+`public void SetAction(Vector3 _desiredScale, float _actionDuration)`  
 Can re-define the desired Vector3 scale and the duration of the `ScaleToAction`.
 
 **_Example_**
@@ -198,14 +198,14 @@ ActionHandler.RunAction(scaleToAction2);
 ScaleByAction takes in a Vector3 and multiplies it to the scale of the given transform over the specified time. ScaleByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public ScaleByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`
+`public ScaleByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `ScaleByAction` with the transform to manipulate, the desired scale multiplier, and the duration of the Action.
 
-`public ScaleByAction(Transform _transform)`
+`public ScaleByAction(Transform _transform)`  
 Creates an empty `ScaleByAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 scale multiplier and the duration of the `ScaleByAction`.
 
 **_Example_**
@@ -226,14 +226,14 @@ ActionHandler.RunAction(scaleByAction1, scaleByAction2);
 MoveToAction takes in a Vector3 and interpolates from the transform's position at the start of the Action to the specified Vector3 over the specified time. MoveToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public MoveToAction(Transform _transform, Vector3 _desiredPosition, float _actionDuration)`
+`public MoveToAction(Transform _transform, Vector3 _desiredPosition, float _actionDuration)`  
 Creates a `MoveToAction` with the transform to manipulate, the desired position to interpolate to, and the duration of the Action.
 
-`public MoveToAction(Transform _transform)`
+`public MoveToAction(Transform _transform)`  
 Creates an empty `MoveToAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredPosition, float _actionDuration)`
+`public void SetAction(Vector3 _desiredPosition, float _actionDuration)`  
 Can re-define the desired Vector3 position and the duration of the `MoveToAction`.
 
 **_Example_**
@@ -258,14 +258,14 @@ ActionHandler.RunAction(moveToAction2);
 LocalMoveToAction takes in a Vector3 and interpolates from the transform's local position at the start of the Action to the specified Vector3 over the specified time. LocalMoveToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public LocalMoveToAction(Transform _transform, Vector3 _desiredLocalPosition, float _actionDuration)`
+`public LocalMoveToAction(Transform _transform, Vector3 _desiredLocalPosition, float _actionDuration)`  
 Creates a `LocalMoveToAction` with the transform to manipulate, the desired local position to interpolate to, and the duration of the Action.
 
-`public LocalMoveToAction(Transform _transform)`
+`public LocalMoveToAction(Transform _transform)`  
 Creates an empty `LocalMoveToAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalPosition, float _actionDuration)`
+`public void SetAction(Vector3 _desiredLocalPosition, float _actionDuration)`  
 Can re-define the desired Vector3 local position and the duration of the `LocalMoveToAction`.
 
 **_Example_**
@@ -290,14 +290,14 @@ ActionHandler.RunAction(localMoveToAction2);
 MoveByAction takes in a Vector3 and moves the position of the given transform over the specified time. MoveByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public MoveByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`
+`public MoveByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `MoveByAction` with the transform to manipulate, the desired position delta, and the duration of the Action.
 
-`public MoveByAction(Transform _transform)`
+`public MoveByAction(Transform _transform)`  
 Creates an empty `MoveByAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 position delta and the duration of the `MoveByAction`.
 
 **_Example_**
@@ -318,14 +318,14 @@ ActionHandler.RunAction(moveByAction1, moveByAction2);
 LocalMoveByAction takes in a Vector3 and moves the local position of the given transform over the specified time. LocalMoveByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public LocalMoveByAction(Transform _transform, Vector3 _desiredLocalDelta, float _actionDuration)`
+`public LocalMoveByAction(Transform _transform, Vector3 _desiredLocalDelta, float _actionDuration)`  
 Creates a `LocalMoveByAction` with the transform to manipulate, the desired local position delta, and the duration of the Action.
 
-`public LocalMoveByAction(Transform _transform)`
+`public LocalMoveByAction(Transform _transform)`  
 Creates an empty `LocalMoveByAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredLocalDelta, float _actionDuration)`  
 Can re-define the desired Vector3 local position delta and the duration of the `LocalMoveByAction`.
 
 **_Example_**
@@ -349,11 +349,11 @@ RotateToAction takes in a Vector3 of euler anglers and interpolates from the tra
 `public RotateToAction(Transform _transform, Vector3 _desiredRotation, float _actionDuration) `
 Creates a `RotateToAction` with the transform to manipulate, the desired rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public RotateToAction(Transform _transform)`
+`public RotateToAction(Transform _transform)`  
 Creates an empty `RotateToAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredRotation, float _actionDuration)`
+`public void SetAction(Vector3 _desiredRotation, float _actionDuration)`  
 Can re-define the desired Vector3 rotation in euler angles and the duration of the `RotateToAction`.
 
 **_Example_**
@@ -378,14 +378,14 @@ ActionHandler.RunAction(rotateToAction2);
 LocalRotateToAction takes in a Vector3 of euler anglers and interpolates from the transform's local rotation at the start of the Action to the specified Vector3 over the specified time. LocalRotateToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public LocalRotateToAction(Transform _transform, Vector3 _desiredLocalRotation, float _actionDuration)`
+`public LocalRotateToAction(Transform _transform, Vector3 _desiredLocalRotation, float _actionDuration)`  
 Creates a `LocalRotateToAction` with the transform to manipulate, the desired local rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public LocalRotateToAction(Transform _transform)`
+`public LocalRotateToAction(Transform _transform)`  
 Creates an empty `RotateToAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalRotation, float _actionDuration)`
+`public void SetAction(Vector3 _desiredLocalRotation, float _actionDuration)`  
 Can re-define the desired Vector3 local rotation in euler angles and the duration of the `LocalRotateToAction`.
 
 **_Example_**
@@ -410,14 +410,14 @@ ActionHandler.RunAction(localRotateToAction2);
 RotateByAction takes in a Vector3 of euler angles and rotates the given transform over the specified time. RotateByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public RotateByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`
+`public RotateByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `RotateByAction` with the transform to manipulate, the desired rotation delta in euler angles, and the duration of the Action.
 
-`public RotateByAction(Transform _transform)`
+`public RotateByAction(Transform _transform)`  
 Creates an empty `RotateByAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 rotation delta in euler angles and the duration of the `RotateByAction`.
 
 **_Example_**
@@ -438,14 +438,14 @@ ActionHandler.RunAction(rotateByAction1, rotateByAction2);
 LocalRotateByAction takes in a Vector3 of euler angles and local rotates the given transform over the specified time. LocalRotateByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public LocalRotateByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`
+`public LocalRotateByAction(Transform _transform, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `LocalRotateByAction` with the transform to manipulate, the desired local rotation delta in euler angles, and the duration of the Action.
 
-`public LocalRotateByAction(Transform _transform)`
+`public LocalRotateByAction(Transform _transform)`  
 Creates an empty `LocalRotateByAction` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 local rotation delta in euler angles and the duration of the `LocalRotateByAction`.
 
 **_Example_**
@@ -466,14 +466,14 @@ ActionHandler.RunAction(localRotateByAction1, localRotateByAction2);
 RotateToAction2D takes in a single z-axis euler angle rotation and interpolates from the transform's z rotation at the start of the Action to the specified z angle over the specified time. It is a specialised version of RotateToAction to be used specifically for 2D. RotateToAction2D is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public RotateToAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`
+`public RotateToAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`  
 Creates a `RotateToAction2D` with the transform to manipulate, the desired z rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public RotateToAction2D(Transform _transform)`
+`public RotateToAction2D(Transform _transform)`  
 Creates an empty `RotateToAction2D` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
 Can re-define the desired z rotation in euler angles and the duration of the `RotateToAction2D`.
 
 **_Example_**
@@ -498,14 +498,14 @@ ActionHandler.RunAction(rotateToAction2);
 LocalRotateToAction2D takes in a single z-axis euler angle rotation and interpolates from the transform's z local rotation at the start of the Action to the specified z angle over the specified time. It is a specialised version of LocalRotateToAction to be used specifically for 2D. LocalRotateToAction2D is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public LocalRotateToAction2D(Transform _transform, float _desiredLocalZEulerAngle, float _actionDuration)`
+`public LocalRotateToAction2D(Transform _transform, float _desiredLocalZEulerAngle, float _actionDuration)`  
 Creates a `LocalRotateToAction2D` with the transform to manipulate, the desired z local rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public LocalRotateToAction2D(Transform _transform)`
+`public LocalRotateToAction2D(Transform _transform)`  
 Creates an empty `LocalRotateToAction2D` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredLocalZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredLocalZEulerAngle, float _actionDuration)`  
 Can re-define the desired z local rotation in euler angles and the duration of the `LocalRotateToAction2D`.
 
 **_Example_**
@@ -530,14 +530,14 @@ ActionHandler.RunAction(localRotateToAction2);
 RotateByAction2D takes in a single z-axis euler angle rotation and rotates the given transform's z rotation over the specified time. It is a specialised version of RotateByAction to be used specifically for 2D. RotateByAction2D is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public RotateByAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`
+`public RotateByAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`  
 Creates a `RotateByAction2D` with the transform to manipulate, the desired z rotation in euler angles to rotate by, and the duration of the Action.
 
-`public RotateByAction2D(Transform _transform)`
+`public RotateByAction2D(Transform _transform)`  
 Creates an empty `RotateByAction2D` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
 Can re-define the desired change in z rotation in euler angles and the duration of the `RotateByAction2D`.
 
 **_Example_**
@@ -558,14 +558,14 @@ ActionHandler.RunAction(rotateByAction1, rotateByAction2);
 LocalRotateByAction2D takes in a single z-axis euler angle rotation and rotates the given transform's z local rotation over the specified time. It is a specialised version of LocalRotateByAction to be used specifically for 2D. LocalRotateByAction2D is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public LocalRotateByAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`
+`public LocalRotateByAction2D(Transform _transform, float _desiredZEulerAngle, float _actionDuration)`  
 Creates a `LocalRotateByAction2D` with the transform to manipulate, the desired z local rotation in euler angles to rotate by, and the duration of the Action.
 
-`public LocalRotateByAction2D(Transform _transform)`
+`public LocalRotateByAction2D(Transform _transform)`  
 Creates an empty `LocalRotateByAction2D` with only a reference to a transform that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
 Can re-define the desired change in z local rotation in euler angles and the duration of the `LocalRotateByAction2D`.
 
 **_Example_**
@@ -591,17 +591,17 @@ ActionHandler.RunAction(localRotateByAction1, localRotateByAction2);
 GraphScaleToAction takes in a Vector3 and interpolates from the transform's scale at the start of the Action to the specified Vector3 over the specified time. The passed in Graph determines the animation curve. GraphScaleToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public GraphScaleToAction(Transform _transform, Graph _graph, Vector3 _desiredScale, float _actionDuration)`
+`public GraphScaleToAction(Transform _transform, Graph _graph, Vector3 _desiredScale, float _actionDuration)`  
 Creates a `GraphScaleToAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired scale to interpolate to, and the duration of the Action.
 
-`public GraphScaleToAction(Transform _transform, Graph _graph)`
+`public GraphScaleToAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphScaleToAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredScale, float _actionDuration)`
+`public void SetAction(Vector3 _desiredScale, float _actionDuration)`  
 Can re-define the desired Vector3 scale and the duration of the `GraphScaleToAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -628,17 +628,17 @@ ActionHandler.RunAction(graphScaleToAction2);
 GraphScaleByAction takes in a Vector3 and multiplies it to the scale of the given transform over the specified time. The passed in Graph determines the animation curve. GraphScaleByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphScaleByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`
+`public GraphScaleByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `GraphScaleByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired scale multiplier, and the duration of the Action.
 
-`public GraphScaleByAction(Transform _transform, Graph _graph)`
+`public GraphScaleByAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphScaleByAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 scale multiplier and the duration of the `GraphScaleByAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -661,17 +661,17 @@ ActionHandler.RunAction(graphScaleByAction1, graphScaleByAction2);
 GraphMoveToAction takes in a Vector3 and interpolates from the transform's position at the start of the Action to the specified Vector3 over the specified time. The passed in Graph determines the animation curve. GraphMoveToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public GraphMoveToAction(Transform _transform, Graph _graph, Vector3 _desiredPosition, float _actionDuration)`
+`public GraphMoveToAction(Transform _transform, Graph _graph, Vector3 _desiredPosition, float _actionDuration)`  
 Creates a `GraphMoveToAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired position to interpolate to, and the duration of the Action.
 
-`public GraphMoveToAction(Transform _transform, Graph _graph)`
+`public GraphMoveToAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphMoveToAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredPosition, float _actionDuration)`
+`public void SetAction(Vector3 _desiredPosition, float _actionDuration)`  
 Can re-define the desired Vector3 position and the duration of the `GraphMoveToAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -698,17 +698,17 @@ ActionHandler.RunAction(graphMoveToAction2);
 GraphLocalMoveToAction takes in a Vector3 and interpolates from the transform's local position at the start of the Action to the specified Vector3 over the specified time. The passed in Graph determines the animation curve. GraphLocalMoveToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public GraphLocalMoveToAction(Transform _transform, Graph _graph, Vector3 _desiredLocalPosition, float _actionDuration)`
+`public GraphLocalMoveToAction(Transform _transform, Graph _graph, Vector3 _desiredLocalPosition, float _actionDuration)`  
 Creates a `GraphLocalMoveToAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired local position to interpolate to, and the duration of the Action.
 
-`public GraphLocalMoveToAction(Transform _transform, Graph _graph)`
+`public GraphLocalMoveToAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphLocalMoveToAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalPosition, float _actionDuration)`
+`public void SetAction(Vector3 _desiredLocalPosition, float _actionDuration)`  
 Can re-define the desired Vector3 local position and the duration of the `GraphLocalMoveToAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -735,17 +735,17 @@ ActionHandler.RunAction(graphLocalMoveToAction2);
 GraphMoveByAction takes in a Vector3 and moves the position of the given transform over the specified time. The passed in Graph determines the animation curve. GraphMoveByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphMoveByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`
+`public GraphMoveByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `GraphMoveByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired position delta, and the duration of the Action.
 
-`public GraphMoveByAction(Transform _transform, Graph _graph)`
+`public GraphMoveByAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphMoveByAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 position delta and the duration of the `GraphMoveByAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -768,17 +768,17 @@ ActionHandler.RunAction(graphMoveByAction1, graphMoveByAction2);
 GraphLocalMoveByAction takes in a Vector3 and moves the local position of the given transform over the specified time. The passed in Graph determines the animation curve. GraphLocalMoveByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphLocalMoveByAction(Transform _transform, Graph _graph, Vector3 _desiredLocalDelta, float _actionDuration)`
+`public GraphLocalMoveByAction(Transform _transform, Graph _graph, Vector3 _desiredLocalDelta, float _actionDuration)`  
 Creates a `GraphLocalMoveByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired local position delta, and the duration of the Action.
 
-`public GraphLocalMoveByAction(Transform _transform, Graph _graph)`
+`public GraphLocalMoveByAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphLocalMoveByAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredLocalDelta, float _actionDuration)`  
 Can re-define the desired Vector3 local position delta and the duration of the `GraphLocalMoveByAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -804,14 +804,14 @@ GraphRotateToAction takes in a Vector3 of euler anglers and interpolates from th
 `public GraphRotateToAction(Transform _transform, Graph _graph, Vector3 _desiredRotation, float _actionDuration) `
 Creates a `GraphRotateToAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public GraphRotateToAction(Transform _transform, Graph _graph)`
+`public GraphRotateToAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphRotateToAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredRotation, float _actionDuration)`
+`public void SetAction(Vector3 _desiredRotation, float _actionDuration)`  
 Can re-define the desired Vector3 rotation in euler angles and the duration of the `GraphRotateToAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -838,17 +838,17 @@ ActionHandler.RunAction(graphRotateToAction2);
 GraphLocalRotateToAction takes in a Vector3 of euler anglers and interpolates from the transform's local rotation at the start of the Action to the specified Vector3 over the specified time. The passed in Graph determines the animation curve. GraphLocalRotateToAction is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public GraphLocalRotateToAction(Transform _transform, Graph _graph, Vector3 _desiredLocalRotation, float _actionDuration)`
+`public GraphLocalRotateToAction(Transform _transform, Graph _graph, Vector3 _desiredLocalRotation, float _actionDuration)`  
 Creates a `GraphLocalRotateToAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired local rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public GraphLocalRotateToAction(Transform _transform, Graph _graph)`
+`public GraphLocalRotateToAction(Transform _transform, Graph _graph)`  
 Creates an empty `RotateToAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalRotation, float _actionDuration)`
+`public void SetAction(Vector3 _desiredLocalRotation, float _actionDuration)`  
 Can re-define the desired Vector3 local rotation in euler angles and the duration of the `GraphLocalRotateToAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -875,17 +875,17 @@ ActionHandler.RunAction(graphLocalRotateToAction2);
 GraphRotateByAction takes in a Vector3 of euler angles and rotates the given transform over the specified time. The passed in Graph determines the animation curve. GraphRotateByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphRotateByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`
+`public GraphRotateByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `GraphRotateByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired rotation delta in euler angles, and the duration of the Action.
 
-`public GraphRotateByAction(Transform _transform, Graph _graph)`
+`public GraphRotateByAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphRotateByAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 rotation delta in euler angles and the duration of the `GraphRotateByAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -908,17 +908,17 @@ ActionHandler.RunAction(graphRotateByAction1, graphRotateByAction2);
 GraphLocalRotateByAction takes in a Vector3 of euler angles and local rotates the given transform over the specified time. The passed in Graph determines the animation curve. GraphLocalRotateByAction is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphLocalRotateByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`
+`public GraphLocalRotateByAction(Transform _transform, Graph _graph, Vector3 _desiredDelta, float _actionDuration)`  
 Creates a `GraphLocalRotateByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired local rotation delta in euler angles, and the duration of the Action.
 
-`public GraphLocalRotateByAction(Transform _transform, Graph _graph)`
+`public GraphLocalRotateByAction(Transform _transform, Graph _graph)`  
 Creates an empty `GraphLocalRotateByAction` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`
+`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
 Can re-define the desired Vector3 local rotation delta in euler angles and the duration of the `GraphLocalRotateByAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -941,17 +941,17 @@ ActionHandler.RunAction(graphLocalRotateByAction1, graphLocalRotateByAction2);
 GraphRotateToAction2D takes in a single z-axis euler angle rotation and interpolates from the transform's z rotation at the start of the Action to the specified z angle over the specified time. It is a specialised version of RotateToAction to be used specifically for 2D. The passed in Graph determines the animation curve. GraphRotateToAction2D is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public GraphRotateToAction2D(Transform _transform, Graph _graph, float _desiredZEulerAngle, float _actionDuration)`
+`public GraphRotateToAction2D(Transform _transform, Graph _graph, float _desiredZEulerAngle, float _actionDuration)`  
 Creates a `GraphRotateToAction2D` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired z rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public GraphRotateToAction2D(Transform _transform, Graph _graph)`
+`public GraphRotateToAction2D(Transform _transform, Graph _graph)`  
 Creates an empty `GraphRotateToAction2D` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
 Can re-define the desired z rotation in euler angles and the duration of the `GraphRotateToAction2D`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -978,17 +978,17 @@ ActionHandler.RunAction(graphRotateToAction2);
 GraphLocalRotateToAction2D takes in a single z-axis euler angle rotation and interpolates from the transform's z local rotation at the start of the Action to the specified z angle over the specified time. It is a specialised version of LocalRotateToAction to be used specifically for 2D. The passed in Graph determines the animation curve. GraphLocalRotateToAction2D is not stackable and should **NOT** run in parallel.
 
 **_Constructors_**  
-`public GraphLocalRotateToAction2D(Transform _transform, Graph _graph, float _desiredLocalZEulerAngle, float _actionDuration)`
+`public GraphLocalRotateToAction2D(Transform _transform, Graph _graph, float _desiredLocalZEulerAngle, float _actionDuration)`  
 Creates a `GraphLocalRotateToAction2D` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired z local rotation in euler angles to interpolate to, and the duration of the Action.
 
-`public GraphLocalRotateToAction2D(Transform _transform, Graph _graph)`
+`public GraphLocalRotateToAction2D(Transform _transform, Graph _graph)`  
 Creates an empty `GraphLocalRotateToAction2D` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredLocalZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredLocalZEulerAngle, float _actionDuration)`  
 Can re-define the desired z local rotation in euler angles and the duration of the `GraphLocalRotateToAction2D`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -1015,17 +1015,17 @@ ActionHandler.RunAction(graphLocalRotateToAction2);
 GraphRotateByAction2D takes in a single z-axis euler angle rotation and rotates the given transform's z rotation over the specified time. It is a specialised version of RotateByAction to be used specifically for 2D. The passed in Graph determines the animation curve. GraphRotateByAction2D is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphRotateByAction2D(Transform _transform, Graph _graph, float _desiredZEulerAngle, float _actionDuration)`
+`public GraphRotateByAction2D(Transform _transform, Graph _graph, float _desiredZEulerAngle, float _actionDuration)`  
 Creates a `GraphRotateByAction2D` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired z rotation in euler angles to rotate by, and the duration of the Action.
 
-`public GraphRotateByAction2D(Transform _transform, Graph _graph)`
+`public GraphRotateByAction2D(Transform _transform, Graph _graph)`  
 Creates an empty `GraphRotateByAction2D` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
 Can re-define the desired change in z rotation in euler angles and the duration of the `GraphRotateByAction2D`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -1048,17 +1048,17 @@ ActionHandler.RunAction(graphRotateByAction1, graphRotateByAction2);
 GraphLocalRotateByAction2D takes in a single z-axis euler angle rotation and rotates the given transform's z local rotation over the specified time. It is a specialised version of LocalRotateByAction to be used specifically for 2D. The passed in Graph determines the animation curve. GraphLocalRotateByAction2D is stackable and can be run in parallel.
 
 **_Constructors_**  
-`public GraphLocalRotateByAction2D(Transform _transform, Graph _graph, float _desiredZEulerAngle, float _actionDuration)`
+`public GraphLocalRotateByAction2D(Transform _transform, Graph _graph, float _desiredZEulerAngle, float _actionDuration)`  
 Creates a `GraphLocalRotateByAction2D` with the transform to manipulate, the animation curve determined via the Graph parameter, the desired z local rotation in euler angles to rotate by, and the duration of the Action.
 
-`public GraphLocalRotateByAction2D(Transform _transform, Graph _graph)`
+`public GraphLocalRotateByAction2D(Transform _transform, Graph _graph)`  
 Creates an empty `GraphLocalRotateByAction2D` with only a reference to a transform and the animation curve determined via the Graph parameter that can be setup later on.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`
+`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
 Can re-define the desired change in z local rotation in euler angles and the duration of the `GraphLocalRotateByAction2D`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
 
 **_Example_**
@@ -1086,20 +1086,20 @@ ActionHandler.RunAction(graphLocalRotateByAction1, graphLocalRotateByAction2);
 ActionParallel is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions simultaneously; in parallel. When an Action in the list has finished executing, it will be removed from the list. ActionParallel finishes when the last Action in the list is finished and removed from the list.
 
 **_Constructors_**  
-`public ActionParallel(params Action[] _Actions)`
+`public ActionParallel(params Action[] _Actions)`  
 Creates an `ActionParallel` with the specified Actions passed in the parameters.
 
-`public ActionParallel()`
+`public ActionParallel()`  
 Creates an empty `ActionParallel` with no Actions.
 
 **_Public Functions_**  
-`public bool Add(Action _Action)`
+`public bool Add(Action _Action)`  
 Adds a single Action to be run in parallel with the rest of the Actions.
 
-`public bool Add(params Action[] _Actions)`
+`public bool Add(params Action[] _Actions)`  
 Adds the given Actions to be run in parallel with the rest of the Actions.
 
-`public bool Remove(Action _Action)`
+`public bool Remove(Action _Action)`  
 Removes the specified Action from the `ActionParallel`
 
 **_Example_**
@@ -1120,20 +1120,20 @@ ActionHandler.RunAction(CombinedAction);
 ActionSequence is a composite action that contains a list of other Actions. When passed to ActionHandler to be executed, it will run this list of Actions one at a time in sequence. The order of execution is determined by FIFO, i.e. the first added Action will be run first. When an Action has finished executing, it will be removed from the list and the next Action in the sequence will start running. ActionSequence finishes when the last Action in the list is finished and removed from the list.
 
 **_Constructors_**  
-`public ActionSequence(params Action[] _Actions)`
+`public ActionSequence(params Action[] _Actions)`  
 Creates an `ActionSequence` with the specified Actions passed in the parameters. The sequence of Action executing is in the order of the first to last param, or the first index to last index if an array is passed in.
 
-`public ActionSequence()`
+`public ActionSequence()`  
 Creates an empty `ActionSequence` with no Actions.
 
 **_Public Functions_**  
-`public bool Add(Action _Action)`
+`public bool Add(Action _Action)`  
 Adds a single Action to the last position of the sequence of Actions.
 
-`public bool Add(params Action[] _Actions)`
+`public bool Add(params Action[] _Actions)`  
 Adds the given Actions to the last position of the sequence of Actions.
 
-`public bool Remove(Action _Action)`
+`public bool Remove(Action _Action)`  
 Removes the specified Action from the `ActionSequence`
 
 **_Example_**
@@ -1154,7 +1154,7 @@ ActionHandler.RunAction(SequenceOfActions);
 ActionAfterDelay is a composite action that contains a single Action and a delay duration. When passed to ActionHandler to be executed, the Action will run after the specified time delay.
 
 **_Constructors_**  
-`public ActionAfterDelay(Action _Action, float _fTimeDelay)`
+`public ActionAfterDelay(Action _Action, float _fTimeDelay)`  
 Creates an `ActionAfterDelay` with the specified Action and time delay passed in the parameters.
 
 **_Public Functions_**  
@@ -1177,7 +1177,7 @@ ActionHandler.RunAction(delayedAction);
 ActionRepeat is a composite action that contains a single Action and a specified number of cycles. When passed to ActionHandler to be executed, the Action will run and repeat for the specified number of times.
 
 **_Constructors_**  
-`public ActionRepeat(Action _Action, int _numRepeats)`
+`public ActionRepeat(Action _Action, int _numRepeats)`  
 Creates an `ActionRepeat` with the specified Action and number of desired repeats passed in the parameters.
 
 **_Public Functions_**  
@@ -1201,7 +1201,7 @@ ActionHandler.RunAction(repeatedAction);
 ActionRepeatForever is a composite action that contains a single Action. When passed to ActionHandler to be executed, the Action will run and repeat forever.
 
 **_Constructors_**  
-`public ActionRepeatForever(Action _Action)`
+`public ActionRepeatForever(Action _Action)`  
 Creates an `ActionRepeatForever` with the specified Action to be repeated forever.
 
 **_Public Functions_**  
@@ -1230,14 +1230,14 @@ ActionHandler.RunAction(repeatedAction);
 DelayAction is a special Action that serves simply as a block of time where nothing happens. Once the specified time has passed after DelayAction starts, the Action finishes. DelayAction can be used as an alternative to the ActionAfterDelay composite.
 
 **_Constructors_**  
-`public DelayAction(float _actionDuration)`
+`public DelayAction(float _actionDuration)`  
 Creates a `DelayAction` with the desired duration of the Action.
 
-`public DelayAction()`
+`public DelayAction()`  
 Creates a `DelayAction` with a delay duration of 0.0f that can be changed later on.
 
 **_Public Functions_**  
-`public void SetAction(float _actionDuration)`
+`public void SetAction(float _actionDuration)`  
 Can re-define the desired delay duration of the `DelayAction`.
 
 **_Example_**
