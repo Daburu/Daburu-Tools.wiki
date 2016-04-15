@@ -1251,3 +1251,51 @@ ActionHandler.RunAction(delay1, delay2);
 
 ---
 <br/>
+
+####<a name="pulseaction">PulseAction</a>
+
+**_Description_**  
+PulseAction is a special Action that expands and shrinks from a minimum scale to a maximum scale over a specified number of cycles. It takes in two graphs, one to govern the expand animation and one to govern the shrink animation. You can also specify the expand duration and the shrink duration. All-in-all the PulseAction is a flexible Action that allows you to shrink and expand objects in your own customized pulse animation.
+
+**_Constructors_**  
+```csharp
+public PulseAction(
+				Transform _transform, int _numCycles,
+				Graph _expandGraph, Graph _shrinkGraph,
+				float _expandDuration, float _shrinkDuration,
+				Vector3 _minScale, Vector3 _maxScale)
+```
+Creates a `PulseAction` with the specified Transform, number of pulse cycles, the expanding animation graph, the shrinking animation graph, the expanding duration, the shrinking duration, the minimum scale, and the maximum scale to shrink and expand to respectively.
+
+```csharp
+public PulseAction(Transform _transform, int _numCycles,
+				Graph _expandShrinkGraph, float _cycleDuration,
+				Vector3 _minScale, Vector3 _maxScale)
+```
+Creates a `PulseAction` with the specified Transform, number of pulse cycles, minimum scale, and maximum scale. The expand and shrink graphs are both specified by a single Graph, and the expand and shrink durations are equal, deriving from half of the specified cycle duration.
+
+**_Public Functions_**  
+`public void SetNumCycles(int _newNumCycles)`  
+Can re-define the desired number of pulse cycles.
+
+`public void SetExpandShrinkGraphs(Graph _newExpandGraph, Graph _newShrinkGraph)`  
+Can re-define the expanding animation graph and shrinking animation graph.
+
+`public void SetExpandShrinkDuration(float _newExpandDuration, float _newShrinkDuration)`  
+Can re-define the expanding duration and the shrinking duration.
+
+`public void SetMinMaxScale(Vector3 _newMinScale, Vector3 _newMaxScale)`  
+Can re-define the minimum scale and maximum scale.
+
+`public void SetAction(float _actionDuration)`  
+Can re-define the desired delay duration of the `DelayAction`.
+
+**_Example_**
+```csharp
+PulseAction pulseAct = new PulseAction(transform, 3, Graph.SmoothStep, 2.0f, transform.localScale, new Vector3(5.0f, 5.0f, 5.0f));
+ActionHandler.RunAction(pulseAct);
+```
+[Back to List of Actions](#listofactions)
+
+---
+<br/>
