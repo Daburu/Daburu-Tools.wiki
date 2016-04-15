@@ -50,6 +50,7 @@ Here's a sneak peak:
   * Idle2D - Random movement around a specified circle of space.
   * IdleRotate - Random rotation in all directions.
   * IdleRotate2D - Random rotation in z axis.
+* Actions - Pictorial diagram for more complex actions (orbit)
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
 
