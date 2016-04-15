@@ -5,13 +5,7 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
-The current latest published version is v0.2.3 which has the following new changes:
-* Now has Undo, redo support for Action Menubar Items.
-* Resolved problem where Actions threw errors when the transform is no longer found. Actions with missing/deleted transforms will simply end.
-* Added back missing DelayAction that was accidentally removed in v0.2.2 and is now recategorised as a special action. (v0.2.2 has hence been removed, sorry about that!)
-
-
-##Version 0.3 - Featuring Special Actions:
+The current latest published version is v0.3 which has the following new changes:
 * Special Actions
   * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
   * Orbit - Orbits an object around a given position along a plane specified via a "spoke" vector.
