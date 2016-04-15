@@ -45,6 +45,7 @@ Here's a sneak peak:
   * IdleRotate - Random rotation in all directions.
   * IdleRotate2D - Random rotation in z axis.
 * Actions - Pictorial diagram for more complex actions (orbit)
+* Actions - FadeAlpha & Colours
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
 
