@@ -18,6 +18,9 @@ The current latest published version is v0.2.3 which has the following new chang
   * Orbit2D - Orbit but for 2D sprites (i.e. movement only in XY plane).
   * Shake - Shaking action. Can be used for camera shakes, or orbs of increasing POWER!
   * Shake2D - Shaking action, restricted to XY plane. Can be used for camera shakes, or orbs of increasing POWER!
+* Two new Template Graphs
+  * Graph.One - No matter the input, Read(_x) will always return one.
+  * Graph.Zero - No matter the input, Read(_x) will always return zero.
 
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * DaburuTools.Action updates
