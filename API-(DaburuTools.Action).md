@@ -1383,3 +1383,42 @@ ActionHandler.RunAction(orbitAction2D);
 
 ---
 <br/>
+
+####<a name="shakeaction">ShakeAction</a>
+
+**_Description_**  
+ShakeAction is a special action that simulates a shaking action. Can be used for camera shakes and such effects. Shakes are controlled by intensity. If you want a low rumble, set it to something low like 0.1f. If you want something like an earthquake, set it to something like 1.5f. You can also use graphs to control the attenuation of the shake. For example, use an InverseLinear graph to have a shake that starts violently but slowly reduces in intensity.
+
+**_Constructors_**  
+`public ShakeAction(Transform _transform, int _numShakes, float _shakeIntensity)`  
+Creates a `ShakeAction` that shakes the specified transform for the specified number of shakes at the specified intensity.
+
+`public ShakeAction(Transform _transform, int _numShakes, float _shakeIntensity, Graph _attenuationGraph)`  
+Creates a `ShakeAction` that shakes the specified transform for the specified number of shakes at the specified intensity, that also follows a specified attenuation graph that controls its intensity.
+
+**_Public Functions_**  
+`public void SetNumShakes(int _newNumShakes)`  
+Can re-define the number of shakes.
+
+`public void SetShakeIntensity(float _newShakeIntensity)`  
+Can re-define the intensity of each shake. We recommened a range from 0.1f - 2.0f.
+
+`public void SetAttenuationGraph(Graph _newAttenuationGraph)`  
+Can re-define the attenuation graph of the whole shake. The graph corresponds to the intensity. So if you want something to start big, and end small, use Graph.InverseLinear and vice-versa.
+
+`public void SetShakeFrequency(float _newShakeFrequency)`  
+Can re-define the frequency of shakes.
+
+`public void SetShakeByDuration(float _newShakeDuration, int _newNumShakes)`  
+Can re-define the duration of the whole shake, and the number of shakes in the specified action duration.
+
+**_Example_**
+```csharp
+ShakeAction shake = new ShakeAction(transform, 100, 1.5f, Graph.InverseLinear);
+shake.SetShakeByDuration(2.0f, 100);
+ActionHandler.RunAction(shake);
+```
+[Back to List of Actions](#listofactions)
+
+---
+<br/>
