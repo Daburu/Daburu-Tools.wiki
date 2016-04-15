@@ -1401,7 +1401,7 @@ Creates a `ShakeAction` that shakes the specified transform for the specified nu
 Can re-define the number of shakes.
 
 `public void SetShakeIntensity(float _newShakeIntensity)`  
-Can re-define the intensity of each shake. We recommened a range from 0.1f - 2.0f.
+Can re-define the intensity of each shake. We recommend a range from 0.1f - 2.0f.
 
 `public void SetAttenuationGraph(Graph _newAttenuationGraph)`  
 Can re-define the attenuation graph of the whole shake. The graph corresponds to the intensity. So if you want something to start big, and end small, use Graph.InverseLinear and vice-versa.
