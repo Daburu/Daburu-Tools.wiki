@@ -5,6 +5,17 @@
 #Version History
 Version updates are noted here for archive purposes. For a sneak peak at upcoming features, please refer to our [Roadmap][Link to Roadmap]
 
+##Version 0.3 - Featuring Special Actions:
+* Special Actions
+  * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
+  * Orbit - Orbits an object around a given position along a plane specified via a "spoke" vector.
+  * Orbit2D - Orbit but for 2D sprites (i.e. movement only in XY plane).
+  * Shake - Shaking action. Can be used for camera shakes, or orbs of increasing POWER!
+  * Shake2D - Shaking action, restricted to XY plane. Can be used for camera shakes, or orbs of increasing POWER!
+* Two new Template Graphs
+  * Graph.One - No matter the input, Read(_x) will always return one.
+  * Graph.Zero - No matter the input, Read(_x) will always return zero.
+
 ##Version 0.2.3 - Minor Stability Update
 * Now has Undo, redo support for Action Menubar Items.
 * Resolved problem where Actions threw errors when the transform is no longer found. Actions with missing/deleted transforms will simply end.
