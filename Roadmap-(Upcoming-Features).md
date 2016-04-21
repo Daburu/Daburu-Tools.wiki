@@ -22,6 +22,8 @@ The current **latest** published version is v0.3 which has the following new cha
 
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * DaburuTools.Action updates
+  * Introduction to Miscellaneous Actions:
+    * VolumeToAction for AudioSources.
   * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
     * Just call the function SetUnscaledDeltaTime(true) to make it independent of Time.timeScale.
   * Terminating Stop functions, to stop actions prematurely, without exit times only. (For stoping with exit time, refer to version x.x)
@@ -52,8 +54,6 @@ Here's a sneak peak:
   * IdleRotate2D - Random rotation in z axis.
 * Actions - Pictorial diagram for more complex actions (orbit)
 * Actions - FadeAlpha & Colours
-* Actions - Fade Volume Audio Source
-* Actions - Pictorial diagram for more complex actions (orbit)
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Effects - Negative/Inverse sprites.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
