@@ -22,6 +22,8 @@ The current **latest** published version is v0.3 which has the following new cha
 
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * DaburuTools.Action updates
+  * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
+    * Just call the function SetUnscaledDeltaTime(true) to make it independent of Time.timeScale.
   * Terminating Stop functions, to stop actions prematurely, without exit times only. (For stoping with exit time, refer to version x.x)
   * Action documentation tags
 * Introduction to DaburuTools.Input
