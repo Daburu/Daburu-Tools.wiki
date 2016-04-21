@@ -22,6 +22,7 @@ The current **latest** published version is v0.3 which has the following new cha
 
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * DaburuTools.Action updates
+  * ActionHandler.RunAction() can now take in multiple params. (i.e. no more ActionHandler.RunActions with an 's').
   * Introduction to Miscellaneous Actions:
     * VolumeToAction for AudioSources.
   * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
@@ -57,5 +58,5 @@ Here's a sneak peak:
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Effects - Negative/Inverse sprites.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
-* DaburuTools.IO - SAVE FUNCTIONALITY!!! (that is more secure than player prefs)
-* DaburuTools.Formater - Float to minute, second, milisecond (00:00:000) string
+* DaburuTools.Utilities - SAVE FUNCTIONALITY!!! (that is more secure than player prefs)
+* DaburuTools.Utilities - Float to minute, second, milisecond (00:00:000) string
