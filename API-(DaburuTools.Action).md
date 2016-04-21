@@ -10,8 +10,6 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
 
 **To not be confused with Unity's Animation and Animator component, we will refer to these animations as Actions.** Use the `DaburuTools.Action` namespace when dealing with Actions.
 
-**Should you discover any bugs, PLEASE report them via this form here: [http://goo.gl/forms/ygCrbML2JA][Link to Bug Report Form] We will do our best to fix it as soon as we can. Thank you. Reporting bugs helps us tremendously. If you suspect any wrong wording with the documentation, you can tell us via the same form as well.**
-
 <a name="listofactions"></a>
 
 ##List of Actions
