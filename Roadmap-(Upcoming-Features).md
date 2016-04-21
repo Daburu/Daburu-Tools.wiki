@@ -5,7 +5,7 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
-The current latest published version is v0.3 which has the following new changes:
+The current **latest** published version is v0.3 which has the following new changes:
 * Special Actions
   * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
   * Orbit - Orbits an object around a given position along a plane specified via a "spoke" vector.
