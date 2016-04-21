@@ -1,1 +1,0 @@
-**Should you discover any bugs, PLEASE report them via this form here: [http://goo.gl/forms/ygCrbML2JA](http://goo.gl/forms/ygCrbML2JA) We will do our best to fix it as soon as we can. Thank you. Reporting bugs helps us tremendously. If you suspect any wrong wording with the documentation, you can tell us via the same form as well.**
