@@ -54,7 +54,6 @@ Here's a sneak peak:
 * Actions - FadeAlpha & Colours
 * Actions - Fade Volume Audio Source
 * Actions - Pictorial diagram for more complex actions (orbit)
-* Actions - Option to set action to unscaled delta time.
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Effects - Negative/Inverse sprites.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
