@@ -27,7 +27,7 @@ The current **latest** published version is v0.3 which has the following new cha
     * VolumeToAction for AudioSources.
   * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
     * Just call the function SetUnscaledDeltaTime(true) to make it independent of Time.timeScale.
-  * Terminating Stop functions, to stop actions prematurely, without exit times only. (For stoping with exit time, refer to version x.x)
+  * Terminating Stop functions, to stop actions prematurely, with option to end at current position or the position it will be at the end of the Action.
 * Introduction to DaburuTools.Input
   * Gyroscope camera
     * Make your main camera controlled by gyroscope.
@@ -44,7 +44,6 @@ Here's a sneak peak:
 <img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/UI/wiki-roadmap-GenericMenu.gif">
 
 ##Version x.x - Features with undetermined timeline
-* Actions - Stop functions WITH option to have exit times.
 * Actions - Named actions, search by names, etc.
 * Actions - Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
 * Actions - 4 new Special Actions that involves idling.
