@@ -21,6 +21,12 @@ The current **latest** published version is v0.3 which has the following new cha
 <br/>
 
 ##Version 0.4 - Featuring the new DaburuTools.Input
+* Introduction to DaburuTools.Input
+  * Gyroscope camera
+    * Make your main camera controlled by gyroscope.
+    * Or Make existing cameras controlled by gyroscope.
+    * Features a `CenterCamera` function which when called, will center the camera to the player's current physical orientation. Can be called via any means, it is up to you to implement.
+    * Mouse emulation for within the editor for ease of debugging.
 * DaburuTools.Action updates
   * ActionHandler script execution order changed to -32000 so that it can run first and you need not worry about passing Actions to ActionHandler in Awake anymore!
   * ActionHandler.RunAction() can now take in multiple params. (i.e. no more ActionHandler.RunActions with an 's').
@@ -29,12 +35,6 @@ The current **latest** published version is v0.3 which has the following new cha
   * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
     * Just call the function SetUnscaledDeltaTime(true) to make it independent of Time.timeScale.
   * Terminating Stop functions, to stop actions prematurely, with option to end at current position or the position it will be at the end of the Action.
-* Introduction to DaburuTools.Input
-  * Gyroscope camera
-    * Make your main camera controlled by gyroscope.
-    * Or Make existing cameras controlled by gyroscope.
-    * Features a `CenterCamera` function which when called, will center the camera to the player's current physical orientation. Can be called via any means, it is up to you to implement.
-    * Mouse emulation for within the editor for ease of debugging.
 
 ##Version 0.5 - The Start of GameJam Toolsets!
 * Generic UI (EXTREMELY USEFUL for GameJams)
