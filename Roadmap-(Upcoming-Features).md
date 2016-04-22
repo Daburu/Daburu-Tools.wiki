@@ -22,6 +22,7 @@ The current **latest** published version is v0.3 which has the following new cha
 
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * DaburuTools.Action updates
+  * ActionHandler script execution order changed to -32000 so that it can run first and you need not worry about passing Actions to ActionHandler in Awake anymore!
   * ActionHandler.RunAction() can now take in multiple params. (i.e. no more ActionHandler.RunActions with an 's').
   * Introduction to Miscellaneous Actions:
     * VolumeToAction for AudioSources.
