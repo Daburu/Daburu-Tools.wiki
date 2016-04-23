@@ -35,6 +35,8 @@ The current **latest** published version is v0.3 which has the following new cha
   * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
     * Just call the function SetUnscaledDeltaTime(true) to make it independent of Time.timeScale.
   * Terminating Stop functions, to stop actions prematurely, with option to end at current position or the position it will be at the end of the Action.
+* Bug Fixes
+  * DaburuTools.Action - ActionAfterDelay Reset() will now do nothing when its mbIsResettable == false. (Previously will attempt to reset even though it should not.
 
 ##Version 0.5 - The Start of GameJam Toolsets!
 * Generic UI (EXTREMELY USEFUL for GameJams)
