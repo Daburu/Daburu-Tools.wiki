@@ -9,28 +9,36 @@
 (UNDER DEVELOPMENT)
 DaburuTools Core contains high level classes/structs such as Graph.cs than can be used anywhere. Some of which are literally the core to the logic of other features. Things as high level and usable as Unity's Vector3 and Mathf classes/structs.
 
-#Graph.cs (UNDERGO EDITING)
+<h1>Graph.cs (UNDERGO EDITING)</h1>
 Graph.cs is a struct within DaburuTools' Core that handles explicit graph functions which can be used in many applications such as animations curves. Graph.cs is design to help users provide a more intuitive way to implement non-linear interpolators, providing essential functions that would be useful within a plotted graph.
+
+Do note that Graph.cs is designed to be used for the values of x to be within 0.0f to 1.0f, and would be ideal if the user's code would use these graph within the specified range. However, the graph also supports reading values outside of the applicable range too.
 
 Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler that improve implementation of animations.
 
-##List of Graph.cs Functions
+<h2>List of Graph.cs Functions</h2>
 The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
-* <b>Constructors</b>
-    * [Graph](#graphconstructor)
-* <b>Public Functions</b>
-    * [Read](#graphread)
-    * [ReadUnclamped](#graphreadunclamped)
-    * [ReadGradient](#graphreadgradient)
-* <b>Static Functions</b>
-    * [Mix](#graphmix)
-    * [Average](#graphaverage)
-    * [Multiply](#graphmultiply)
-* <b>Getter-Setter Functions</b>
-    * [Cycle](#graphcycle)
 
-##List of Graph Initialisers
+<h4>Constructors</h4>
+* [Graph](#graphconstructor)
+
+<h4>Public Functions</h4>
+* [Read](#graphread)
+* [ReadUnclamped](#graphreadunclamped)
+* [ReadGradient](#graphreadgradient)
+
+<h4>Static Functions</h4>
+* [Mix](#graphmix)
+* [Average](#graphaverage)
+* [Multiply](#graphmultiply)
+
+<h4>Getter-Setter Functions</h4>
+* [Cycle](#graphcycle)
+
+<h2>List of Graph Initializers</h2>
 Graph.cs comes with a list of pre-defined graph formulas that can be proved useful in many situations
+
+<b><i>Note: These pre-defined graphs are best suited when x is used between 0.0f to 1.0f</b></i>
 
 | Initialiser | Formula | Description |
 |:-------------:|----------------------------------------|---|
@@ -46,23 +54,9 @@ Graph.cs comes with a list of pre-defined graph formulas that can be proved usef
 | `Graph.Dipper` | _f(x) = (3x^3 - x) / 2_ | Similar to an exponential graph, but with a dip (below positive) at the start of the graph |
 | `Graph.Bobber` | _f(x) = (1 - (3(1 - x)^3 + x - 2)) / 2_ | Similar to an inverse-exponential graph, but bobs up (above f(x) = 1) at the end of the graph |
 
-
-
-
-
-
-
-
-
-##Graph.cs
-
-Use the `DaburuTools` namespace when using these Graph Functions
-
-The advantage of using `Graph.cs` is to provide a easy tool to create explicit graph functions (f(x) = x) and to also provide as much flexibility to the user as possible so that it can be used in many applications. For Instance, Rayner and I (Nian Kai) will be working together to create an Animation handling tool over in [DaburuTools.Action][Link to DaburuTools.Action] and plans incorporate this tool with it to create a more dynamic animation tool.
-
-Example
+A common way to initialize a graph using a preset is:
 ```csharp
-using DaburuTools
+using DaburuTools;
 
 class ExampleClass
 {
@@ -70,19 +64,13 @@ class ExampleClass
 }
 ```
 
-###Reading Graphs
+<h2>Reading Graphs</h2>
+Understand that there are two ways of reading and returning its f(x) value of the graph. <code>Read()</code> and <code>ReadUnclamped()</code>. The difference between the two functions is how they would handle reading outside of 0.0f to 1.0f range.
 
-Reading your graph is fairly simple, use `Read()` to read the f(x) of the graph at x. However, do take note that x will be [keep in range](https://github.com/Daburu/Daburu-Tools/wiki/API-Reference-%28DaburuTools.Core%29/_edit#keeping-in-range) within 0.0f to 1.0f.
-* `Read(float x)` - Returns the f(x) value of the current graph
-    * `x` - The x value of the graph
+<h4><a name="graphreadunclamped">ReadUnclamped</a></h4>
 
-Of course, there is a way to read outside the graph range, but do take note that `Graph.cs` is design to read x values within the range 0.0f to 1.0f, so use at your own risk!
-* `ReadUnclamped(float x)` - Returns the f(x) value of the current graph
-    * `x` - The x value of the graph
-
-You can also read the gradient of the graph with:
-* `ReadGradient(float x)` - Returns the gradient of the current graph
-    * `x` - The x value of the graph
+<i><b>Description</i></b><br>
+<code>ReadUnclamped()</code> will return the f(x) value of the explicit graph function. This function will ignore any [GraphCycle](#graphcycle) properties.
 
 ###Static Functions
 
