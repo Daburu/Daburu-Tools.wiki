@@ -72,6 +72,18 @@ Understand that there are two ways of reading and returning its f(x) value of th
 <i><b>Description</i></b><br>
 <code>ReadUnclamped()</code> will return the f(x) value of the explicit graph function. This function will ignore any [GraphCycle](#graphcycle) properties.
 
+<i><b>Public Functions</i></b><br>
+<code>public void ReadUnclamped(float _x)</code>
+
+<i><b>Example</i></b><br>
+```csharp
+Graph m_graph = Graph.InverseLinear;
+float result = m_Graph.Unclamped(3f);
+```
+
+<h4><a name="graphread">Read</a></h4>
+
+<i><b>Description</i></b><br>
 ###Static Functions
 
 There are a few static functions that comes with `Graph.cs` that may help with plotting graphs. Do note that these static functions at treated as a graph and will return a `float`.
