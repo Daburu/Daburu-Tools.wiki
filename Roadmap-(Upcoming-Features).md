@@ -38,6 +38,13 @@ The current **latest** published version is v0.3 which has the following new cha
     * Action.StopAction(bool _bSnapToDesired)
     * Action.StopActionRecursive(bool _bSnapToDesired)
       * Will stop parent Actions recursively. (i.e. Using this when your parent Action is an ActionRepeat or ActionRepeatForever will also stop the repeating).
+* DaburuTools Core Updates
+  * All graphs will now contain GraphCycle, which determines the pattern
+of the graph after x > 1.0f and x < 0.0f. Full documentation of the each
+GraphCycle type will be provided in GitHub
+  * Read() function no longer clamps the value to within 0.0f and 1.0f but
+will determine the graph based on the settings of GraphCycle
+  * Removed KeepInRange()
 * Bug Fixes
   * DaburuTools.Action - ActionAfterDelay Reset() will now do nothing when its mbIsResettable == false. (Previously will attempt to reset even though it should not.)
 
