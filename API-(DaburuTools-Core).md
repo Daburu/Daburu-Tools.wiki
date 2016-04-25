@@ -102,7 +102,7 @@ float fResult = m_Graph.Read(4.5f);
 ---
 <h4><a name="graphreadgradient">ReadGradient</a></h4>
 
-<i><b>Descriptions</i></b><br>
+<i><b>Description</i></b><br>
 Reads the gradient of the graph at x-position.
 
 <i><b>Public Functions</b></i><br>
@@ -113,6 +113,8 @@ Reads the gradient of the graph at x-position.
 Graph m_graph = Graph.Exponential;
 float fGradient = m_graph.ReadGradient(-4f);
 ```
+
+---
 
 
 
