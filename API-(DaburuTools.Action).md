@@ -52,7 +52,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [ActionSequence](#actionsequence)
  * [ActionAfterDelay](#actionafterdelay)
  * [ActionRepeat](#actionrepeat)
- * [ActionRepeatForver](#actionrepeatforever)
+ * [ActionRepeatForever](#actionrepeatforever)
 
 ####Special Actions
  * [DelayAction](#delayaction)
