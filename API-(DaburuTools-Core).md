@@ -12,9 +12,21 @@ DaburuTools Core contains high level classes/structs such as Graph.cs than can b
 #Graph.cs
 Graph.cs is a struct within DaburuTools' Core that handles explicit graph functions which can be used in many applications such as animations curves. Graph.cs is design to help users provide a more intuitive way to implement non-linear interpolators, providing essential functions that would be useful within a plotted graph.
 
-Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler within DaburuTools.
+Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler that improve implementation of animations.
 
-
+##List of Graph.cs Functions
+The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
+* Constructors
+    * [Graph](#graphconstructor)
+* Public Functions
+    * [Read](#graphread)
+    * [ReadUnclamped](#graphreadunclamped)
+    * [ReadGradient](#graphreadgradient)
+* Static Functions
+    * [Mix](#graphmix)
+    * [Average](#graphaverage)
+    * [Multiply](#graphmultiply)
+##List of Graph Initialisers
 
 
 
