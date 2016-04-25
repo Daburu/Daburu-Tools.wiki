@@ -34,17 +34,17 @@ Graph.cs comes with a list of pre-defined graph formulas that can be proved usef
 
 | Initialiser | Formula | Description |
 |:-------------:|----------------------------------------|---|
-| `Graph.Zero` | f(x) = 0 | Creates a zero graph, will always return a zero |
-| `Graph.One` | f(x) = 1 | Creates a one graph, will always return a one |
-| `Graph.Linear` | f(x) = x | The default type of graph |
-| `Graph.InverseLinear` | f(x) = 1 - x | Perpendicular to linear - As x gets bigger, f(x) gets smaller |
-| `Graph.Exponential` | f(x) = x^2 | Creates an exponential graph. Smooth start, steep end |
-| `Graph.InverseExponential` | f(x) = 1 - ((1 - x)^2) | Creates an inverse-exponential graph. Steep start, smooth end |
-| `Graph.SmoothStep` | f(x) = 2x^3 - 2x^3 | Creates a graph in which have both a smooth start and a smooth end, with a steep body |
-| `Graph.Quadratic` | f(x) = 4x^2 - 4x | Creates an under-arch; a U-shaped curve |
-| `Graph.InverseQuadratic` | f(x) = 4x - 4x^2 | Creates an over-arch; a N-shaped curve |
-| `Graph.Dipper` | f(x) = (3x^3 - x) / 2 | Similar to an exponential graph, but with a dip (below positive) at the start of the graph |
-| `Graph.Bobber` | f(x) = (1 - (3(1 - x)^3 + x - 2)) / 2 | Similar to an inverse-exponential graph, but bobs up (above f(x) = 1) at the end of the graph |
+| `Graph.Zero` | _f(x) = 0_ | Creates a zero graph, will always return a zero |
+| `Graph.One` | _f(x) = 1_ | Creates a one graph, will always return a one |
+| `Graph.Linear` | _f(x) = x_ | The default type of graph |
+| `Graph.InverseLinear` | _f(x) = 1 - x_ | Perpendicular to linear - As x gets bigger, f(x) gets smaller |
+| `Graph.Exponential` | _f(x) = x^2_ | Creates an exponential graph. Smooth start, steep end |
+| `Graph.InverseExponential` | _f(x) = 1 - ((1 - x)^2)_ | Creates an inverse-exponential graph. Steep start, smooth end |
+| `Graph.SmoothStep` | _f(x) = 2x^3 - 2x^3_ | Creates a graph in which have both a smooth start and a smooth end, with a steep body |
+| `Graph.Quadratic` | _f(x) = 4x^2 - 4x_ | Creates an under-arch; a U-shaped curve |
+| `Graph.InverseQuadratic` | _f(x) = 4x - 4x^2_ | Creates an over-arch; a N-shaped curve |
+| `Graph.Dipper` | _f(x) = (3x^3 - x) / 2_ | Similar to an exponential graph, but with a dip (below positive) at the start of the graph |
+| `Graph.Bobber` | _f(x) = (1 - (3(1 - x)^3 + x - 2)) / 2_ | Similar to an inverse-exponential graph, but bobs up (above f(x) = 1) at the end of the graph |
 
 
 
