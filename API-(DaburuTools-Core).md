@@ -26,6 +26,7 @@ The following list shows all the functions that is available within Graph.cs. Cl
     * [Mix](#graphmix)
     * [Average](#graphaverage)
     * [Multiply](#graphmultiply)
+
 ##List of Graph Initialisers
 
 
