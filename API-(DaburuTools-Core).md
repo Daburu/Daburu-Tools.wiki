@@ -74,22 +74,45 @@ Understand that there are two ways of reading and returning its f(x) value of th
 <code>ReadUnclamped()</code> will return the f(x) value of the explicit graph function. This function will ignore any [GraphCycle](#graphcycle) properties.
 
 <i><b>Public Functions</i></b><br>
-<code>public void ReadUnclamped(float _x)</code>
+<code>public float ReadUnclamped(float _x)</code>
 
 <i><b>Example</i></b><br>
 ```csharp
 Graph m_graph = Graph.InverseLinear;
-float result = m_Graph.Unclamped(3f);
+float fResult = m_Graph.ReadUnclamped(3f);
 ```
 
 ---
 <h4><a name="graphread">Read</a></h4>
 
 <i><b>Description</i></b><br>
-<code>Read()
+Unlike <code>ReadUnclamped()</code>, <code>Read()</code> is best use for reading values of x between 0.0f to 1.0f. By using this function, the [GraphCycle](#graphcycle) property of the graph will affect the returning value of f(x).<br>
+<i>Note: Do read about [GraphCycle](#graphcycle) before using this function, or the result may not be what you would expect</i><br>
 
+<b><i>Public Functions</i></b><br>
+<code>public float Read(float _x)</code>
 
+<b><i>Example</i></b><br>
+```csharp
+Graph m_Graph = Graph.SmoothStep;
+m_Graph.Cycle = GraphCycle.Continuous;
+float fResult = m_Graph.Read(4.5f);
+```
 
+---
+<h4><a name="graphreadgradient">ReadGradient</a></h4>
+
+<i><b>Descriptions</i></b><br>
+Reads the gradient of the graph at x-position.
+
+<i><b>Public Functions</b></i><br>
+<code>public float ReadGradient(float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph = Graph.Exponential;
+float fGradient = m_graph.ReadGradient(-4f);
+```
 
 
 
