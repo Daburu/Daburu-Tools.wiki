@@ -67,6 +67,7 @@ class ExampleClass
 <h2>Reading Graphs</h2>
 Understand that there are two ways of reading and returning its f(x) value of the graph. <code>Read()</code> and <code>ReadUnclamped()</code>. The difference between the two functions is how they would handle reading outside of 0.0f to 1.0f range.
 
+---
 <h4><a name="graphreadunclamped">ReadUnclamped</a></h4>
 
 <i><b>Description</i></b><br>
@@ -81,9 +82,22 @@ Graph m_graph = Graph.InverseLinear;
 float result = m_Graph.Unclamped(3f);
 ```
 
+---
 <h4><a name="graphread">Read</a></h4>
 
 <i><b>Description</i></b><br>
+<code>Read()
+
+
+
+
+
+
+
+
+
+
+
 ###Static Functions
 
 There are a few static functions that comes with `Graph.cs` that may help with plotting graphs. Do note that these static functions at treated as a graph and will return a `float`.
