@@ -16,13 +16,13 @@ Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an an
 
 ##List of Graph.cs Functions
 The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
-* Constructors
+* <b>Constructors</b>
     * [Graph](#graphconstructor)
-* Public Functions
+* <b>Public Functions</b>
     * [Read](#graphread)
     * [ReadUnclamped](#graphreadunclamped)
     * [ReadGradient](#graphreadgradient)
-* Static Functions
+* <b>Static Functions</b>
     * [Mix](#graphmix)
     * [Average](#graphaverage)
     * [Multiply](#graphmultiply)
