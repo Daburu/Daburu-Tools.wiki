@@ -120,7 +120,7 @@ float fGradient = m_graph.ReadGradient(-4f);
 ---
 <h2>Static Functions</h2>
 There are several static functions that uses multiple graphs to combine and result in a new f(x).<br>
-<i>Note that this does not create a new graph</i>
+<i><b>Note: These functions do not create new graphs</b></i>
 
 ---
 <h4><a name="graphmix">Mix</a></h4>
@@ -137,3 +137,39 @@ Graph m_graph1 = Graph.Exponential;
 Graph m_graph2 = Graph.InverseExponential;
 float fResult = Graph.Mix(m_graph1, m_graph2, 0.3f, 0.7f);
 ```
+[Back to List of Functions](#graphlistoffunctions)
+
+---
+<h4><a name="graphaverage">Average</a></h4>
+
+<i><b>Description</b></i><br>
+Determines the average value of f(x) between the multiple graphs.
+
+<i><b>Public Functions</b></i><br>
+<code>public static float Average(Graph _graphA, Graph _graphB, float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.InverseLinear;
+Graph m_graph2 = Graph.SmoothStep;
+float fResult = Graph.Average(m_graph1, m_graph2, 0.25f);
+```
+[Back to List of Functions](#graphlistoffunctions)
+
+---
+<h4><a name="graphmultiply">Multiply</a></h4>
+
+<i><b>Description</i></b><br>
+Multiplies all the values of f(x) of multiple graphs.<br>
+<i>Tip: If the values of all the f(x) does not exceed 1f, the result of the multiplication will not exceed 1f.</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static float Multiply(Graph _graphA, Graph _graphB, float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Linear;
+Graph m_graph2 = Graph.InverseLinear;
+float fResult = Graph.Multiply(m_graph1, m_graph2, 0.6f);
+```
+[Back to List of Functions](#graphlistoffunctions)
