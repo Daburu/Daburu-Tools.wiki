@@ -9,6 +9,23 @@
 (UNDER DEVELOPMENT)
 DaburuTools Core contains high level classes/structs such as Graph.cs than can be used anywhere. Some of which are literally the core to the logic of other features. Things as high level and usable as Unity's Vector3 and Mathf classes/structs.
 
+#Graph.cs
+Graph.cs is a struct within DaburuTools' Core that handles explicit graph functions which can be used in many applications such as animations curves. Graph.cs is design to help users provide a more intuitive way to implement non-linear interpolators, providing essential functions that would be useful within a plotted graph.
+
+Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler within DaburuTools.
+
+
+
+
+
+
+
+
+
+
+
+
+
 ##Graph.cs
 
 Use the `DaburuTools` namespace when using these Graph Functions
