@@ -16,7 +16,7 @@ Do note that Graph.cs is designed to be used for the values of x to be within 0.
 
 Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler that improve implementation of animations.
 
-<h2>List of Graph.cs Functions</h2>
+<h2><a name="graphlistoffunctions">List of Graph.cs Functions</a></h2>
 The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
 
 <h4>Constructors</h4>
@@ -81,6 +81,7 @@ Understand that there are two ways of reading and returning its f(x) value of th
 Graph m_graph = Graph.InverseLinear;
 float fResult = m_Graph.ReadUnclamped(3f);
 ```
+[Back to List of Functions](#graphlistoffunctions)
 
 ---
 <h4><a name="graphread">Read</a></h4>
@@ -98,6 +99,7 @@ Graph m_Graph = Graph.SmoothStep;
 m_Graph.Cycle = GraphCycle.Continuous;
 float fResult = m_Graph.Read(4.5f);
 ```
+[Back to List of Functions](#graphlistoffunctions)
 
 ---
 <h4><a name="graphreadgradient">ReadGradient</a></h4>
@@ -113,6 +115,7 @@ Reads the gradient of the graph at x-position.
 Graph m_graph = Graph.Exponential;
 float fGradient = m_graph.ReadGradient(-4f);
 ```
+[Back to List of Functions](#graphlistoffunctions)
 
 ---
 
