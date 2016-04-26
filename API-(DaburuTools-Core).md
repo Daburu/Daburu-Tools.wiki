@@ -179,9 +179,60 @@ float fResult = Graph.Multiply(m_graph1, m_graph2, 0.6f);
 
 Other than using pre-defined initializers, users are also able to define their own graph using with a standard math equation. The following paragraph is a step by step walkthrough of how to create a custom graph.
 
-<ol>
-<li>There are two types of graphs users can create, the following lists the ways to create a graph</li>
+There are two types of graphs users can create, the following lists the ways to create a graph
 
 ---
+<h4><a name="graphconstructor">Constructor</a></h4>
 
-</ol>
+<i><b>Definition</b></i><br>
+Creates a custom user-defined graph.<br>
+<br>
+<i><b>Constructor</b></i><br>
+<code>public Graph(ExpicitFunction _explicitfunction)</code><br>
+<code>public Graph(ExpicitFunction _explicitfunction, GraphCycle _graphCycle)</code><br>
+<a href="#graphexplicitfunction">ExplicitFunction</a> is a delegate to represent the math equation of the graph. See <a href="#graphexplicitfunction">ExplicitFunction</a> for more details.
+
+<i><b>Example</b></i><br>
+This example creates a non-repeating type of graph, without GraphCycle properties.
+```csharp
+class ExampleClass
+{
+    // ExpicitFunction delegate (1 float parameter, returns float)
+    public float graphFormula(float _x)
+    {
+        return _x * _x * _x;
+    }
+
+    private Graph m_Graph = new Graph(graphFormula);
+}
+```
+Another example creates a repeating type of graph; with GraphCycle properties.
+```csharp
+class ExampleClass
+{
+    // ExpicitFunction delegate (1 float parameter, returns float)
+    public float graphFormula(float _x)
+    {
+        return _x * _x * _x;
+    }
+
+    private Graph m_Graph = new Graph(graphFormula, GraphCycle.Repeat);
+}
+```
+Or using a lambda expression to create a graph
+```csharp
+class ExampleClass
+{
+    // ExpicitFunction delegate (1 float parameter, returns float)
+    private Graph m_Graph = new Graph((float x) => {x * x * x;} );
+}
+```
+
+---
+<h4><a name="graphexplicitfunction">ExplicitFunction</a></h4><i><b>Definition</b></i><br>
+ExplicitFunction is a delegate in Graph.cs which determines the math equation of the graph. ExplicitFunction takes in a single float parameter, which represents the x value, and returns a float, which represents the f(x) value of the graph.
+<br><br>
+<i><b>Public Functions</b></i><br>
+<code>public delegate float ExplicitFunction(float _x)</code>
+
+---
