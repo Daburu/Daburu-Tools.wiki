@@ -20,22 +20,37 @@ Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an an
 The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
 
 <h4>Constructors</h4>
-* [Graph](#graphconstructor)
+<ul>
+    <li><a href="#graphconstructor">Graph</a></li>
+</ul>
 
 <h4>Public Functions</h4>
-* [Read](#graphread)
-* [ReadUnclamped](#graphreadunclamped)
-* [ReadGradient](#graphreadgradient)
+<ul>
+    <li><a href"#graphread">Read</a></li>
+    <li><a href"#graphreadunclamped">ReadUnclamped</a></li>
+    <li><a href"#graphreadgradient">ReadGradient</a></li>
+</ul>
 
 <h4>Static Functions</h4>
-* [Mix](#graphmix)
-* [Average](#graphaverage)
-* [Multiply](#graphmultiply)
+<ul>
+    <li><a href="#graphmix">Mix</a></li>
+    <li><a href="#graphaverage">Average</a></li>
+    <li><a href="#graphmultiply">Multiply</a></li>
+</ul>
 
 <h4>Getter-Setter Functions</h4>
-* [Cycle](#graphcycle)
+<ul>
+    <li><a href="#graphcycle">Cycle</a></li>
+</ul>
 
-<h2>List of Graph Initializers</h2>
+<h4>Tutorials</h4>
+<ul>
+    <li><a href="#graphlistofgraphinitializers">List of Graph Initializers</a></li>
+    <li><a href="#graphreadinggraph">Reading Graphs</a></li>
+    <li><a href="#graphcreatinggraph">Creating Graphs</a></li>
+</ul>
+
+<h2><a name="graphlistofgraphinitializers">List of Graph Initializers</a></h2>
 Graph.cs comes with a list of pre-defined graph formulas that can be proved useful in many situations
 
 <b><i>Note: These pre-defined graphs are best suited when x is used between 0.0f to 1.0f</b></i>
@@ -64,7 +79,7 @@ class ExampleClass
 }
 ```
 
-<h2>Reading Graphs</h2>
+<h2><a name="graphreadinggraph">Reading Graphs</a></h2>
 Understand that there are two ways of reading and returning its f(x) value of the graph. <code>Read()</code> and <code>ReadUnclamped()</code>. The difference between the two functions is how they would handle reading outside of 0.0f to 1.0f range.
 
 ---
@@ -175,7 +190,7 @@ float fResult = Graph.Multiply(m_graph1, m_graph2, 0.6f);
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
-<h2>Creating a Graph</h2>
+<h2><a name="graphcreatinggraph">Creating a Graph</a></h2>
 
 Other than using pre-defined initializers, users are also able to define their own graph using with a standard math equation. The following paragraph is a step by step walkthrough of how to create a custom graph.
 
