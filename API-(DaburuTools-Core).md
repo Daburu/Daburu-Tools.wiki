@@ -26,9 +26,9 @@ The following list shows all the functions that is available within Graph.cs. Cl
 
 <h4>Public Functions</h4>
 <ul>
-    <li><a href"#graphread">Read</a></li>
-    <li><a href"#graphreadunclamped">ReadUnclamped</a></li>
-    <li><a href"#graphreadgradient">ReadGradient</a></li>
+    <li><a href="#graphread">Read</a></li>
+    <li><a href="#graphreadunclamped">ReadUnclamped</a></li>
+    <li><a href="#graphreadgradient">ReadGradient</a></li>
 </ul>
 
 <h4>Static Functions</h4>
