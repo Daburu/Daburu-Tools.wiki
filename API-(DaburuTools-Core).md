@@ -256,7 +256,7 @@ ExplicitFunction is a delegate in Graph.cs which determines the math equation of
 ---
 <h2><a name="graphcycle">GraphCycle Property</a></h2>
 
-GraphCycle is a property within each graph to simulate different graph behavior beyond the 0.0f to 1.0f range. By default, all graph is set to <code>GraphCycle.None</code> when it is not defined.
+GraphCycle is a enumarator within each graph to simulate different graph behavior beyond the 0.0f to 1.0f range. By default, all graph is set to <code>GraphCycle.None</code> when it is not defined.
 
 There are four different types of graph cycles
 
@@ -267,9 +267,35 @@ There are four different types of graph cycles
 | Repeat | The graph within 0.0f and 1.0f will be repeated every integer count |
 | Continuous | The graph within 0.0f and 1.0f will be repeated every integer count. However, the ending of the previous block will determine the start of the next block |
 
+<i><b>Getter-Setter Functions</b></i><br>
+<code>public GraphCycle Cycle</code>
 
-Defining a GraphCycle is easy and it can be done in two ways, either
-<ol>
-    <li>Defining a GraphCycle in the constructor of the graph</li>
-    <li>Or change the property of the GraphCycle using the getter-setter functions</li>
-</ol>
+<i><b>Example</b></i><br>
+Defining a GraphCycle in the constructor of the graph
+```csharp
+class ExampleClass
+{
+    // ExpicitFunction delegate (1 float parameter, returns float)
+    public float graphFormula(float _x)
+    {
+        return _x * _x * _x;
+    }
+
+    private Graph m_Graph = new Graph(graphFormula, GraphCycle.Repeat);
+}
+```
+Or change the property of the GraphCycle using the getter-setter functions
+```csharp
+class ExampleClass
+{
+    // ExpicitFunction delegate (1 float parameter, returns float)
+    public float graphFormula(float _x)
+    {
+        return _x * _x * _x;
+    }
+
+    private Graph m_Graph = new Graph(graphFormula);
+    m_graph.Cycle = GraphCycle.Repeat;
+}
+```
+---
