@@ -173,3 +173,15 @@ Graph m_graph2 = Graph.InverseLinear;
 float fResult = Graph.Multiply(m_graph1, m_graph2, 0.6f);
 ```
 [Back to List of Functions](#graphlistoffunctions)
+
+---
+<h2>Creating a Graph</h2>
+
+Other than using pre-defined initializers, users are also able to define their own graph using with a standard math equation. The following paragraph is a step by step walkthrough of how to create a custom graph.
+
+<ol>
+<li>There are two types of graphs users can create, the following lists the ways to create a graph</li>
+
+---
+
+</ol>
