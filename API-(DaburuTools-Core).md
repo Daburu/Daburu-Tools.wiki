@@ -259,6 +259,7 @@ ExplicitFunction is a delegate in Graph.cs which determines the math equation of
 GraphCycle is a property within each graph to simulate different graph behavior beyond the 0.0f to 1.0f range. By default, all graph is set to <code>GraphCycle.None</code> when it is not defined.
 
 There are four different types of graph cycles
+
 | Types | Description |
 |:----------:|:---|
 | None | The default graph cycle when a graph cycle is not defined |
