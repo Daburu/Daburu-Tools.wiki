@@ -81,7 +81,7 @@ Understand that there are two ways of reading and returning its f(x) value of th
 Graph m_graph = Graph.InverseLinear;
 float fResult = m_Graph.ReadUnclamped(3f);
 ```
-[Back to List of Functions](#graphlistoffunctions)
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h4><a name="graphread">Read</a></h4>
@@ -99,7 +99,7 @@ Graph m_Graph = Graph.SmoothStep;
 m_Graph.Cycle = GraphCycle.Continuous;
 float fResult = m_Graph.Read(4.5f);
 ```
-[Back to List of Functions](#graphlistoffunctions)
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h4><a name="graphreadgradient">ReadGradient</a></h4>
@@ -115,7 +115,7 @@ Reads the gradient of the graph at x-position.
 Graph m_graph = Graph.Exponential;
 float fGradient = m_graph.ReadGradient(-4f);
 ```
-[Back to List of Functions](#graphlistoffunctions)
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h2>Static Functions</h2>
@@ -137,7 +137,7 @@ Graph m_graph1 = Graph.Exponential;
 Graph m_graph2 = Graph.InverseExponential;
 float fResult = Graph.Mix(m_graph1, m_graph2, 0.3f, 0.7f);
 ```
-[Back to List of Functions](#graphlistoffunctions)
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h4><a name="graphaverage">Average</a></h4>
@@ -154,7 +154,7 @@ Graph m_graph1 = Graph.InverseLinear;
 Graph m_graph2 = Graph.SmoothStep;
 float fResult = Graph.Average(m_graph1, m_graph2, 0.25f);
 ```
-[Back to List of Functions](#graphlistoffunctions)
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h4><a name="graphmultiply">Multiply</a></h4>
@@ -172,7 +172,7 @@ Graph m_graph1 = Graph.Linear;
 Graph m_graph2 = Graph.InverseLinear;
 float fResult = Graph.Multiply(m_graph1, m_graph2, 0.6f);
 ```
-[Back to List of Functions](#graphlistoffunctions)
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h2>Creating a Graph</h2>
@@ -227,6 +227,7 @@ class ExampleClass
     private Graph m_Graph = new Graph((float x) => {x * x * x;} );
 }
 ```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
 <h4><a name="graphexplicitfunction">ExplicitFunction</a></h4><i><b>Definition</b></i><br>
@@ -234,5 +235,7 @@ ExplicitFunction is a delegate in Graph.cs which determines the math equation of
 <br><br>
 <i><b>Public Functions</b></i><br>
 <code>public delegate float ExplicitFunction(float _x)</code>
+<br><br>
+<a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
