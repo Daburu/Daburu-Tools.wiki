@@ -1,3 +1,3 @@
 #DaburuTools.Input
 
-##Gyrotation (Gyroscope Controls)
+##GyroControl
