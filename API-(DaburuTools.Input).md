@@ -29,10 +29,10 @@ Below is a list of functions that is available within GyroControl. Click on the 
 In Gyrocontrol, there are two types of rotation - Real-world Rotation (a.k.a Gyroscope Rotation) and Unity-world Rotation.
 
 ---
-<h4><a name="gyroscoperotation">Real-world Rotation</h4>
+<h4><a name="gyroscoperotation">Real-world Rotation (GyroscopeRotation)</h4>
 <i>Real-world rotation is refered to as Gyroscope Rotation in the class, but this documentation will refer to it as real-world rotation for easier understanding</i>
 
-Real-world rotation refers to the current rotation of the gyroscope in the real-world on an arbituary axis-plane (x, y and z). Unlike the <Code>UnityEngine.Gyroscope.attitude</code> rotation, this rotation has been 'refined' and offsets to a suitable workable axis-plane (such as the y-axis is pointed is pointed in the up direction).
+Real-world rotation refers to the current rotation of the gyroscope in the real-world on an arbituary axis-plane (x, y and z). Unlike the <Code>UnityEngine.Gyroscope.attitude</code> rotation, this rotation has been 'refined' and offsets to a suitable workable axis-plane (such as the y-axis is pointed in the up direction).
 
 <i><b>Public Function</b></i><br>
 <code>public Quaternion GyroscopeRotation { get { return m_gyroscopeRotation; }}</code>
@@ -44,6 +44,23 @@ private GyroControl m_gyroControl = Camera.main.GetComponent<GyroControl>();
 void Start()
 {
     Quaternion gyroRotation = m_gyroControl.GyroscopeRotation;
+}
+```
+
+---
+<h4><a name="worldrotation">Unity-world Rotation</h4>
+The next step is to convert real-world rotation to unity-world rotation.
+
+<i><b>Public Function</b></i><br>
+<code>public Quaternion WorldRotation { get { return m_worldRotation; }}</code>
+
+<i><b>Example</b></i><br>
+```csharp
+private GyroControl m_gyroControl = Camera.main.GetComponent<GyroControl>();
+
+void Start()
+{
+    transform.rotation = m_gyroControl.WorldRotation;
 }
 ```
 
