@@ -11,3 +11,4 @@ DaburuTools
 ###[[API Reference]]
 - [[API (DaburuTools Core)]]
 - [[API (DaburuTools.Action)]]
+- [[API (DaburuTools.Input)]]
