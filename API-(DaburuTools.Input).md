@@ -1,7 +1,9 @@
 <h1>DaburuTools.Input</h1>
 
+The input tools of DaburuTools contain useful features to aid in dealing with inputs such as using the GyroScope to control a camera.
+
 <h1>GyroControl.cs</h1>
-Extreme Text
+Controls Camera in first and third person perspective.
 
 <h2><a name="listoffunctionsandtutorials">List of Functions and Tutorials</a></h2>
 Below is a list of functions that is available within GyroControl. Click on the links for more details
