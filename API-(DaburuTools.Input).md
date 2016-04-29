@@ -21,7 +21,6 @@ Below is a list of functions that is available within GyroControl. Click on the 
 <ul>
     <li><a href="#realvsunity">Real-world Rotation vs. Unity-world Rotation</a></li>
     <li><a href="#firstvsthird">First-person vs. Third-person Perspective</a></li>
-    <li><a href="#pivottransform">Pivot Transform</a></li>
     <li><a href="#menudropdowns">Menu Dropdowns</a></li>
 </ul>
 
@@ -49,9 +48,9 @@ void Start()
 
 ---
 <h4><a name="worldrotation">Unity-world Rotation (WorldRotation)</h4>
-After getting the real-world rotation, Gyrocontrol would then pass it into unity-world rotation. The difference between real-world rotation and unity world-rotation is that unity-world rotations has an y-offset to the real-world rotation. Since the axis in real-world rotation cannot be changed, would then change how unity-world is perceived in the real-world instead.
+After getting the real-world rotation, Gyrocontrol would then pass it into unity-world rotation. The difference between real-world rotation and unity world-rotation is that unity-world rotations has an y-offset to the real-world rotation. Since the axis in real-world rotation cannot be changed, the code would then change how unity-world is perceived in the real-world instead.
 
-Use <a href="#snaptopoint">SnapToPoint()</a> to change the offset between real-world rotation and unity-world rotation. See <a href="#snaptopoint">SnapToPoint</a> for more details.
+Use <a href="#snaptopoint">SnapToPoint()</a> to change the offset between real-world rotation and unity-world rotation. See <a href="#snaptopoint">SnapToPoint()</a> for more details.
 
 <i><b>Public Function</b></i><br>
 <code>public Quaternion WorldRotation { get { return m_worldRotation; }}</code>
@@ -67,3 +66,9 @@ void Start()
 ```
 
 ---
+<h2><a name="firstvsthird">First-person vs. Third-person Perspective</a></h2>
+In the inspector/editor of this class, there is a tranform parameter of <code>private Transform m_RotationPivot</code>. There are two ways of using this parameter and will differ on how GyroControl will affect the current gameObject it is attached to. Either
+<ul>
+    <li><i>Set it as the current transform of the current gameObject that the script is attached to (or leave the parameter blank; no transform attached)</i> - This changes GyroControl to work in first-person perspective</li>
+    <li><i>Set to another gameObject that the script is not attached to</i> - This changes GyroControl to work in third-person perspective</li>
+</ul>
