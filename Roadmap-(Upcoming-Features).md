@@ -6,21 +6,6 @@
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
 The current **latest** published version is v0.3 which has the following new changes:
-* Special Actions
-  * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
-  * Orbit - Orbits an object around a given position along a plane specified via a "spoke" vector.
-  * Orbit2D - Orbit but for 2D sprites (i.e. movement only in XY plane).
-  * Shake - Shaking action. Can be used for camera shakes, or orbs of increasing POWER!
-  * Shake2D - Shaking action, restricted to XY plane. Can be used for camera shakes, or orbs of increasing POWER!
-* Two new Template Graphs
-  * Graph.One - No matter the input, Read(_x) will always return one.
-  * Graph.Zero - No matter the input, Read(_x) will always return zero.
-
-<br/>
-<br/>
-<br/>
-
-##Version 0.4 - Featuring the new DaburuTools.Input
 * Introduction to DaburuTools.Input
   * Gyroscope camera
     * Make your main camera controlled by gyroscope.
@@ -48,6 +33,10 @@ will determine the graph based on the settings of GraphCycle
   * Removed KeepInRange()
 * Bug Fixes
   * DaburuTools.Action - ActionAfterDelay Reset() will now do nothing when its mbIsResettable == false. (Previously will attempt to reset even though it should not.)
+
+<br/>
+<br/>
+<br/>
 
 ##Version 0.5 - The Start of GameJam Toolsets!
 * Generic UI (EXTREMELY USEFUL for GameJams)
