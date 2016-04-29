@@ -5,6 +5,35 @@
 #Version History
 Version updates are noted here for archive purposes. For a sneak peak at upcoming features, please refer to our [Roadmap][Link to Roadmap]
 
+##Version 0.4 - Featuring the new DaburuTools.Input
+* Introduction to DaburuTools.Input
+  * Gyroscope camera
+    * Make your main camera controlled by gyroscope.
+    * Or Make existing cameras controlled by gyroscope.
+    * Features a `SnapToPoint` function which when called, will center the camera to the player's current physical orientation. Can be called via any means (button, key events, etc.), it is up to you to implement.
+    * Mouse emulation for within the editor for ease of debugging.
+* DaburuTools.Action updates
+  * ActionHandler.RunAction() will now warn when no instance of ActionHandler is found in the scene.
+  * ActionHandler script execution order changed to -32000 so that it can run first and you need not worry about passing Actions to ActionHandler in Awake anymore!
+  * ActionHandler.RunAction() can now take in multiple params. (i.e. no more ActionHandler.RunActions with an 's').
+  * Introduction to Miscellaneous Actions:
+    * VolumeToAction for AudioSources.
+  * Actions now can be set to use UnscaledDeltaTime (i.e. not be affected by Time.timeScale).
+    * Just call the function SetUnscaledDeltaTime(true) to make it independent of Time.timeScale.
+  * Terminating Stop functions, to stop actions prematurely, with option to end at current position or the position it will be at the end of the Action.
+    * Action.StopAction(bool _bSnapToDesired)
+    * Action.StopActionRecursive(bool _bSnapToDesired)
+      * Will stop parent Actions recursively. (i.e. Using this when your parent Action is an ActionRepeat or ActionRepeatForever will also stop the repeating).
+* DaburuTools Core Updates
+  * All graphs will now contain GraphCycle, which determines the pattern
+of the graph after x > 1.0f and x < 0.0f. Full documentation of the each
+GraphCycle type will be provided in GitHub
+  * Read() function no longer clamps the value to within 0.0f and 1.0f but
+will determine the graph based on the settings of GraphCycle
+  * Removed KeepInRange()
+* Bug Fixes
+  * DaburuTools.Action - ActionAfterDelay Reset() will now do nothing when its mbIsResettable == false. (Previously will attempt to reset even though it should not.)
+
 ##Version 0.3 - Featuring Special Actions:
 * Special Actions
   * Pulse - Pulsing scale action, specifies expand and contract animation Graphs.
