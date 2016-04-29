@@ -108,6 +108,17 @@ In the inspector/editor of this script, there is a 'Snap-To Mode' settings. This
 <a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
 
 <h2><a name="menuitems">Menu Items</a></h2>
-Write Here
+DaburuTools > Input > Make Selected Camera Gyro Controlled
+<ul>
+    <li>Makes the selected Camera controlled by the Gyroscope. Use this when you want to make a specific camera controlled by the mobile device's gyroscope.</li>
+</ul>
+DaburuTools > Input > Make Main Camera Gyro Controlled
+<ul>
+    <li>Makes the main Camera controlled by the Gyroscope. Use this when you want to make the main camera controlled by the mobile device's gyroscope.</li>
+</ul>
+DaburuTools > Input > Remove Gyro Controls from Selected Camera
+<ul>
+    <li>Removes gyroscope functionality from the selected Camera. This will return the camera to a normal camera, not controlled by the gyroscope</li>
+</ul>
 
 <a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
