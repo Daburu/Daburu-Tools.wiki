@@ -140,6 +140,11 @@ Linear Actions executes its animations linearly. It translates, rotates, and sca
 ##SetUnscaledDeltaTime
 By default, all Actions are calculated based on Time.deltaTime. So all Actions by default would pause when Time.timeScale = 0.0f and will also slow down if any value in between. If you do not desire this functionality, (such as Pulse Actions on a paused menu when Time.timeScale = 0.0f) you can call `SetUnscaledDeltaTime(true)` on all Actions to set them to be calculated based on Time.unscaledDeltaTime. To revert back to Time.deltaTime call `SetUnscaledDeltaTime(false)` on the Action again.
 
+##Stopping Actions
+You can stop and end Actions prematurely. Simply call `Action.StopAction()` on the Action to end it. If you want the Action to snap to its targetted end value, call `Action.StopAction(true)` on the Action to end and snap it to the targeted end value.
+
+If you want the parent Action (if any) such as an `ActionSequence` or `ActionParallel` to end as well, call `Action.StopActionRecursive()` or `Action.StopActionRecursive(true)`. **Note**: for `ActionRepeat` and `ActionRepeatForever` to stop the Action from repeating and truly end, you have to call `StopActionRecursive()` as `StopAction()` will only end the current repeat cycle.
+
 
 
 
