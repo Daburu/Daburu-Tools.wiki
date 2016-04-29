@@ -82,13 +82,17 @@ In the inspector/editor of the script, there is a tranform parameter of <code>pr
     <li><strong>Set to another gameObject that the script is not attached to</strong> - This changes GyroControl to work in third-person perspective</li>
 </ul>
 
+---
 <i><strong>First-person perspective</strong></i><br>
 In first-person perspective, the gyroscope will only affect the current gameObject that the script is attached to. This is ideal for first-person camera.
 
 <i><strong>Third-person perspective</strong></i><br>
 In third-person perspective, the gyroscope will affect both the gameObject that the script is attached to as well as the transform of <code>m_RotationPivot</code>. When the gyroscope is rotated, it will rotate the gameObject <code>m_RotationPivot</code> as the pivot point of the gyroscope. The current gameObject will then rotates around <code>m_RotationPivot</code> - similar to a parent to child rotation.
 
-<i><strong>Note: The origin point of rotation (0f, 0f, 0f) of the gyroscope will depend on how the objects are orientated when the script is initialized/enabled</strong></i>
+If third-person is selected, a checkbox <code>IsPivotRotating</code> will appear. This is to set if the pivot gameObject will rotate with the gyroscope.
+
+---
+<strong>Note: The origin point of rotation (0f, 0f, 0f) of the gyroscope will depend on how the objects are orientated when the script is initialized/enabled</strong>
 
 <a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
 
