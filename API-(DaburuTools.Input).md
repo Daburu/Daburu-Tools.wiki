@@ -76,8 +76,8 @@ void Start()
 <h2><a name="firstvsthird">First-person vs. Third-person Perspective</a></h2>
 In the inspector/editor of the script, there is a tranform parameter of <code>private Transform m_RotationPivot</code>. There are two ways of using this parameter and will differ on how GyroControl will affect the current gameObject it is attached to. Either
 <ul>
-    <li><i>Set it as the current transform of the current gameObject that the script is attached to (or leave the parameter blank; no transform attached)</i> - This changes GyroControl to work in first-person perspective</li>
-    <li><i>Set to another gameObject that the script is not attached to</i> - This changes GyroControl to work in third-person perspective</li>
+    <li><strong>Set it as the current transform of the current gameObject that the script is attached to (or leave the parameter blank; no transform attached)</strong> - This changes GyroControl to work in first-person perspective</li>
+    <li><strong>Set to another gameObject that the script is not attached to</strong> - This changes GyroControl to work in third-person perspective</li>
 </ul>
 
 <i><strong>First-person perspective</strong></i><br>
@@ -88,7 +88,7 @@ In third-person perspective, the gyroscope will affect both the gameObject that 
 
 <i><strong>Note: The origin point of rotation (0f, 0f, 0f) of the gyroscope will depend on how the objects are orientated when the script is initialized/enabled</strong></i>
 
-<h2><a name="snaptosettings">Snap-To Settings</a></h2>
+<h2><a name="snaptopoint">Snap-To Settings</a></h2>
 In the inspector/editor of this script, there is a 'Snap-To Mode' settings. This is to determine what the gyroscope will orientate to when <code>SnapToPoint()</code> is called. There are two modes to this setting
 <ul>
     <li><strong>World Axis</strong> - When the method is called, the current rotation of the gyroscope will set to be the origin point (0f, 0f, 0f) in the unity-world</li>
