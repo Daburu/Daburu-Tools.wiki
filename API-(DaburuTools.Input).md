@@ -9,9 +9,16 @@ Simple and clean implementation for setting up Cameras to be controlled by gyros
 Basic instructions to set up your camera to be controlled by the gyroscope:
 <ol>
     <li>Select your desired camera to be gyro-controlled from the hierarchy.</li>
-    <li>From the Menu Bar, click `DaburuTools>Input>Make Selected Camera Gyro Controlled`</li>
-    <li>In your player settings, set the device orientation to Landscape Right (Won't have to do this in future update)</li>
+    <li>From the Menu Bar, click DaburuTools > Input > Make Selected Camera Gyro Controlled</li>
+    <li>In your player settings, set the device orientation to Landscape Right (Won't have to do this in future update)
+    <li>Tweak the GyroControl to your desired settings in the camera inspector. For more details, refer to documentation below.</li>
+    <li>Enjoy!</li>
 </ol>
+**NOTE**: GyroControl has mouse emulation, so you can emulate the gyroscope and test your core gameplay functionality without having to build and load to your mobile device every time.
+
+<br/>
+<br/>
+<br/>
 
 <h2><a name="listoffunctionsandtutorials">List of Functions and Tutorials</a></h2>
 Below is a list of functions that is available within GyroControl. Click on the links for more details
