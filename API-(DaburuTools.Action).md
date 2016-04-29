@@ -1489,10 +1489,10 @@ Creates a `VolumeToAction` that changes the specified AudioSource component's vo
 `public void SetDesiredVolume(float _newDesiredVolume)`  
 Can re-define the desired target volume of the `VolumeToAction`.
 
-`public void SetActionDuration(float _newActionDuration)`
+`public void SetActionDuration(float _newActionDuration)`  
 Can re-define the desired action duration of the `VolumeToAction`.
 
-`public void SetGraph(Graph _newGraph)`
+`public void SetGraph(Graph _newGraph)`  
 Can set the desired Graph for which the volume change will adhere to.
 
 **_Example_**
