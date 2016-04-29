@@ -5,7 +5,7 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
-The current **latest** published version is v0.3 which has the following new changes:
+The current **latest** published version is v0.4 which has the following new changes:
 * Introduction to DaburuTools.Input
   * Gyroscope camera
     * Make your main camera controlled by gyroscope.
@@ -45,6 +45,15 @@ will determine the graph based on the settings of GraphCycle
   * Very useful for game jams. and quick prototypes! No need to fiddle with all those rect transforms!
 Here's a sneak peak:
 <img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/UI/wiki-roadmap-GenericMenu.gif">
+
+##Version 0.6 - Polish Update (DaburuTools.Action)
+* DaburuTools.Action updates
+  * Combining Graph and Linear Actions to one class.
+    * E.g. MoveToAction would support Graph and default to Graph.Linear, effectively having same functionality of GraphMoveToAction.
+    * GraphMoveToAction will be depreciated.
+  * Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
+  * Documentation Tags.
+  * Wiki documentation update (split up the Action documentation to Action categories).
 
 ##Version x.x - Features with undetermined timeline
 * Actions - Named actions, search by names, etc.
