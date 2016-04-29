@@ -28,6 +28,7 @@ The current **latest** published version is v0.3 which has the following new cha
     * Features a `SnapToPoint` function which when called, will center the camera to the player's current physical orientation. Can be called via any means (button, key events, etc.), it is up to you to implement.
     * Mouse emulation for within the editor for ease of debugging.
 * DaburuTools.Action updates
+  * ActionHandler.RunAction() will now warn when no instance of ActionHandler is found in the scene.
   * ActionHandler script execution order changed to -32000 so that it can run first and you need not worry about passing Actions to ActionHandler in Awake anymore!
   * ActionHandler.RunAction() can now take in multiple params. (i.e. no more ActionHandler.RunActions with an 's').
   * Introduction to Miscellaneous Actions:
