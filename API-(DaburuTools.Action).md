@@ -137,6 +137,9 @@ If you are worried about performance, stick with 'To' Actions when possible as t
 ##Linear Actions vs Graph Actions
 Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action. With Graphs like the SmoothStep Graph, you can form Actions that can smoothly begin and end. For more types of Graphs, refer to the [DaburuTools Core][Link to DaburuTools Core] documentation. **Remember to include the `DaburuTools` namespace on top of `DaburuTools.Action` when using Graph Actions as the Graph struct is outside of `DaburuTools.Action` namespace.**
 
+##SetUnscaledDeltaTime
+By default, all Actions are calculated based on Time.deltaTime. So all Actions by default would pause when Time.timeScale = 0.0f and will also slow down if any value in between. If you do not desire this functionality, (such as Pulse Actions on a paused menu when Time.timeScale = 0.0f) you can call `SetUnscaledDeltaTime(true)` on all Actions to set them to be calculated based on Time.unscaledDeltaTime. To revert back to Time.deltaTime call `SetUnscaledDeltaTime(false)` on the Action again.
+
 
 
 
