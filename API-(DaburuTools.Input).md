@@ -22,7 +22,7 @@ Below is a list of functions that is available within GyroControl. Click on the 
     <li><a href="#realvsunity">Real-world Rotation vs. Unity-world Rotation</a></li>
     <li><a href="#firstvsthird">First-person vs. Third-person Perspective</a></li>
     <li><a href="#snaptosettings">Snap-To Settings</a></li>
-    <li><a href="#menudropdowns">Menu Dropdowns</a></li>
+    <li><a href="#menuitems">Menu Items</a></li>
 </ul>
 
 <h2><a name="realvsunity">Real-world Rotation vs. Unity-world Rotation</a></h2>
@@ -46,6 +46,7 @@ void Start()
     Quaternion gyroRotation = m_gyroControl.GyroscopeRotation;
 }
 ```
+<a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
 
 ---
 <h4><a name="worldrotation">Unity-world Rotation (WorldRotation)</h4>
@@ -71,6 +72,7 @@ void Start()
     transform.rotation = m_gyroControl.WorldRotation;
 }
 ```
+<a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
 
 ---
 <h2><a name="firstvsthird">First-person vs. Third-person Perspective</a></h2>
@@ -88,9 +90,18 @@ In third-person perspective, the gyroscope will affect both the gameObject that 
 
 <i><strong>Note: The origin point of rotation (0f, 0f, 0f) of the gyroscope will depend on how the objects are orientated when the script is initialized/enabled</strong></i>
 
+<a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
+
 <h2><a name="snaptopoint">Snap-To Settings</a></h2>
 In the inspector/editor of this script, there is a 'Snap-To Mode' settings. This is to determine what the gyroscope will orientate to when <code>SnapToPoint()</code> is called. There are two modes to this setting
 <ul>
     <li><strong>World Axis</strong> - When the method is called, the current rotation of the gyroscope will set to be the origin point (0f, 0f, 0f) in the unity-world</li>
     <li><strong>Initial Rotation</strong> - When the method is called, the current rotation of the gyroscope will set to be the initial rotation of the gameObject that the script is attached to to be the origin point (0f, 0f, 0f) in the unity-world</li>
 </ul>
+
+<a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
+
+<h2><a name="menuitems">Menu Items</a></h2>
+Write Here
+
+<a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
