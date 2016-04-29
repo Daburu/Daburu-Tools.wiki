@@ -43,7 +43,7 @@ Below is a list of functions that is available within GyroControl. Click on the 
     <li><a href="#menuitems">Menu Items</a></li>
 </ul>
 
-<h2><a name="mouse emulation">Mouse Emulation</a></h2>
+<h2><a name="mouseemulation">Mouse Emulation</a></h2>
 To ease your development, GyroControl includes a mouse emulation feature that can be used to control the camera in the editor in place of your mobile device's gyroscope. This enables you to test your game in the editor's play mode with the gyroscope camera, instead of having to build to your device for every small tweak.
 
 <h4>Mouse Emulation Settings</h4>
