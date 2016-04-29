@@ -36,11 +36,27 @@ Below is a list of functions that is available within GyroControl. Click on the 
 
 <h4>Tutorials</h4>
 <ul>
+    <li><a href="#mouseemulation">Mouse Emulation</a></li>
     <li><a href="#realvsunity">Real-world Rotation vs. Unity-world Rotation</a></li>
     <li><a href="#firstvsthird">First-person vs. Third-person Perspective</a></li>
     <li><a href="#snaptopoint">Snap-To Settings</a></li>
     <li><a href="#menuitems">Menu Items</a></li>
 </ul>
+
+<h2><a name="mouse emulation">Mouse Emulation</a></h2>
+To ease your development, GyroControl includes a mouse emulation feature that can be used to control the camera in the editor in place of your mobile device's gyroscope. This enables you to test your game in the editor's play mode with the gyroscope camera, instead of having to build to your device for every small tweak.
+
+<h4>Mouse Emulation Settings</h4>
+<ul>
+    <li>Mouse Sensitivity X</li>
+        <ul><li>The sensitivity of the X mouse movement, which controls the Y rotational axis of the camera.</li></ul>
+    <li>Mouse Sensitivity Y</li>
+        <ul><li>The sensitivity of the Y mouse movement, which controls the X rotational axis of the camera.</li></ul>
+    <li>Lock N Hide Cursor</li>
+        <ul><li>When this box is checked, locks and hide the cursor for ease of testing.</li></ul>
+</ul>
+
+<a href="#listoffunctionsandtutorials">Back To List of Functions and Tutorials</a>
 
 <h2><a name="realvsunity">Real-world Rotation vs. Unity-world Rotation</a></h2>
 In Gyrocontrol, there are two types of rotation - Real-world Rotation (a.k.a Gyroscope Rotation) and Unity-world Rotation.
