@@ -5,7 +5,7 @@ Extreme Text
 
 <h2><a name="listoffunctionsandtutorials">List of Functions and Tutorials</a></h2>
 Below is a list of functions that is available within GyroControl. Click on the links for more details
-<b>Note: It is recommended that you have gone through all the tutorial before using this class</b>
+<strong>Note: It is recommended that you have gone through all the tutorial before using this class</strong>
 <h4>Public Functions</h4>
 <ul>
     <li><a href="#snaptopoint">SnapToPoint</a></li>
@@ -33,10 +33,10 @@ In Gyrocontrol, there are two types of rotation - Real-world Rotation (a.k.a Gyr
 
 Real-world rotation refers to the current rotation of the gyroscope in the real-world on an arbituary axis-plane (x, y and z). Unlike the <Code>UnityEngine.Gyroscope.attitude</code> rotation, this rotation has been 'refined' and offsets to a suitable workable axis-plane (such as the y-axis is pointed in the up direction).
 
-<i><b>Public Function</b></i><br>
+<i><strong>Public Function</strong></i><br>
 <code>public Quaternion GyroscopeRotation { get { return m_gyroscopeRotation; }}</code>
 
-<i><b>Example</b></i><br>
+<i><strong>Example</strong></i><br>
 ```csharp
 private GyroControl m_gyroControl = Camera.main.GetComponent<GyroControl>();
 
@@ -52,10 +52,10 @@ After getting the real-world rotation, Gyrocontrol would then pass it into unity
 
 Use <a href="#snaptopoint">SnapToPoint()</a> to change the offset between real-world rotation and unity-world rotation. See <a href="#snaptopoint">SnapToPoint()</a> for more details.
 
-<i><b>Public Function</b></i><br>
+<i><strong>Public Function</strong></i><br>
 <code>public Quaternion WorldRotation { get { return m_worldRotation; }}</code>
 
-<i><b>Example</b></i><br>
+<i><strong>Example</strong></i><br>
 ```csharp
 private GyroControl m_gyroControl = Camera.main.GetComponent<GyroControl>();
 
