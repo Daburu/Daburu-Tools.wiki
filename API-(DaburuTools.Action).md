@@ -63,7 +63,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [ShakeAction2D](#shakeaction2d)
 
 ####Miscellaneous Actions
- * [VolumeAction](#volumeaction)
+ * [VolumeToAction](#volumetoaction)
 
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
