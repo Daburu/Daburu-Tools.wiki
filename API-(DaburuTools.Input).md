@@ -21,7 +21,7 @@ Below is a list of functions that is available within GyroControl. Click on the 
 <ul>
     <li><a href="#realvsunity">Real-world Rotation vs. Unity-world Rotation</a></li>
     <li><a href="#firstvsthird">First-person vs. Third-person Perspective</a></li>
-    <li><a href="#snaptosettings">Snap-To Settings</a></li>
+    <li><a href="#snaptopoint">Snap-To Settings</a></li>
     <li><a href="#menuitems">Menu Items</a></li>
 </ul>
 
