@@ -8,7 +8,7 @@ Below is a list of functions that is available within GyroControl. Click on the 
 <b>Note: It is recommended that you have gone through all the tutorial before using this class</b>
 <h4>Public Functions</h4>
 <ul>
-    <li><a href="#setoffsetrotation">SetOffsetRotation</a></li>
+    <li><a href="#snaptopoint">SnapToPoint</a></li>
 </ul>
 
 <h4>Getter-Setter Functions</h4>
@@ -48,8 +48,10 @@ void Start()
 ```
 
 ---
-<h4><a name="worldrotation">Unity-world Rotation</h4>
-The next step is to convert real-world rotation to unity-world rotation.
+<h4><a name="worldrotation">Unity-world Rotation (WorldRotation)</h4>
+After getting the real-world rotation, Gyrocontrol would then pass it into unity-world rotation. The difference between real-world rotation and unity world-rotation is that unity-world rotations has an y-offset to the real-world rotation. Since the axis in real-world rotation cannot be changed, would then change how unity-world is perceived in the real-world instead.
+
+Use <a href="#snaptopoint">SnapToPoint()</a> to change the offset between real-world rotation and unity-world rotation. See <a href="#snaptopoint">SnapToPoint</a> for more details.
 
 <i><b>Public Function</b></i><br>
 <code>public Quaternion WorldRotation { get { return m_worldRotation; }}</code>
