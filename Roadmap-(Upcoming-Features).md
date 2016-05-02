@@ -70,3 +70,4 @@ Here's a sneak peak:
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
 * DaburuTools.Utilities - SAVE FUNCTIONALITY!!! (that is more secure than player prefs)
 * DaburuTools.Utilities - Float to minute, second, milisecond (00:00:000) string
+* AI - Seeking behaviour (drag and drop vectors, and slide bias, with debug options)
