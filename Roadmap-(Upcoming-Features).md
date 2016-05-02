@@ -72,3 +72,4 @@ Here's a sneak peak:
 * DaburuTools.Utilities - Float to minute, second, milisecond (00:00:000) string
 * AI - Seeking behaviour (drag and drop vectors, and slide bias, with debug options)
 * AI - A*
+* UI - Camera Resizer script (when aspect ratio changes, can choose to fix width instead of fix height, includes offsets too).
