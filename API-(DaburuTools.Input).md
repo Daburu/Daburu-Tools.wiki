@@ -1,3 +1,6 @@
+[//]: # (Reference Links)
+[Link to How To Use Guide]: https://github.com/Daburu/Daburu-Tools/wiki/How-To-Use-Guide
+
 <h1>DaburuTools.Input</h1>
 
 The input tools of DaburuTools contain useful features to aid in dealing with inputs such as using the GyroScope to control a camera. Everything in DaburuTools.Input uses the `DaburuTools.Input` namespace.
@@ -6,6 +9,7 @@ The input tools of DaburuTools contain useful features to aid in dealing with in
 Simple and clean implementation for setting up Cameras to be controlled by gyroscope in first or third person perspective.
 
 <h2>Quick Start Guide</h2>
+If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].  
 Basic instructions to set up your camera to be controlled by the gyroscope:
 <ol>
     <li>Select your desired camera to be gyro-controlled from the hierarchy.</li>
