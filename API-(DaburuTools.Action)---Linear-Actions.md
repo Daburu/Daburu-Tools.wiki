@@ -1,7 +1,8 @@
 [//]: # (Reference Links)
 [Link to List of Actions]: https://github.com/Daburu/Daburu-Tools/wiki/API-%28DaburuTools.Action%29#listofactions
 
-##Action Details
+List of all Linear Actions. For full list of actions, please visit [here][Link to List of Actions]
+
 ###Linear Actions
 ---
 <br/>
