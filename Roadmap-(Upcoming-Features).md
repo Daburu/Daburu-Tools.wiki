@@ -39,7 +39,7 @@ will determine the graph based on the settings of GraphCycle
 <br/>
 
 ##Version 0.5 - The Start of GameJam Toolsets!
-* Generic UI (EXTREMELY USEFUL for GameJams)
+* Generic UI (EXTREMELY USEFUL for GameJams & rapid prototyping)
   * From the Menubar, create a `Generic Menu`
   * Change the number of buttons, size of buttons, font size, button text, button OnClick functions, etc. all from the same place and see changes immediately.
   * Very useful for game jams. and quick prototypes! No need to fiddle with all those rect transforms!
@@ -53,7 +53,6 @@ Here's a sneak peak:
     * GraphMoveToAction will be depreciated.
   * Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
   * Documentation Tags.
-  * Wiki documentation update (split up the Action documentation to Action categories).
 
 ##Version x.x - Features with undetermined timeline
 * Actions - Named actions, search by names, etc.
