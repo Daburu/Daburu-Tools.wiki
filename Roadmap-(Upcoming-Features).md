@@ -73,3 +73,4 @@ Here's a sneak peak:
 * AI - Seeking behaviour (drag and drop vectors, and slide bias, with debug options)
 * AI - A*
 * UI - Camera Resizer script (when aspect ratio changes, can choose to fix width instead of fix height, includes offsets too).
+* UI - Stats Pentagon like http://i.imgur.com/6HEst7p.jpg using GL
