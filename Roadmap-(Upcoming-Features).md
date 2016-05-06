@@ -64,6 +64,7 @@ Here's a sneak peak:
   * IdleRotate2D - Random rotation in z axis.
 * Actions - Pictorial diagram for more complex actions (orbit)
 * Actions - FadeAlpha & Colours
+* Actions - OrthoGraphic Zoom in and Out
 * Action documentation tags
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Effects - Negative/Inverse sprites.
