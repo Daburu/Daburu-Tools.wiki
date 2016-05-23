@@ -5,6 +5,12 @@
 #Version History
 Version updates are noted here for archive purposes. For a sneak peak at upcoming features, please refer to our [Roadmap][Link to Roadmap]
 
+**UPGRADE NOTICE: If you are updating from pre 0.4.1 do note that GraphAction classes are all deleted. To fix this, just remove Graph from all the constructors and the class names. For example, change "GraphMoveToAction" to just "MoveToAction" and everything should work.**
+##Version 0.4.1 - Merging Linear and Graph Actions into Common Actions
+* Linear Actions now have the same implementation as Graph.
+* To use Graph Actions, simply add Graph after setting the transform in the constructor. Otherwise Common Actions now default to Graph.Linear
+* Graph Actions deleted.
+
 ##Version 0.4 - Featuring the new DaburuTools.Input
 * Introduction to DaburuTools.Input
   * Gyroscope camera
