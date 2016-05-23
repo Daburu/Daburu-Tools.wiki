@@ -5,7 +5,7 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
-The current **latest** published version is v0.4.1 which has the following new changes:
+The current **latest** published version is v0.4.1 which has the following new changes:  
 **UPGRADE NOTICE: If you are updating from pre 0.4.1 do note that GraphAction classes are all deleted. To fix this, just remove Graph from all the constructors and the class names. For example, change "GraphMoveToAction" to just "MoveToAction" and everything should work.**
 * Linear Actions now have the same implementation as Graph Actions.
 * Linear Actions now renamed as Common Actions.
