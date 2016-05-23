@@ -15,37 +15,21 @@ DaburuTools.Action is an Animation Handler toolset that helps make it easier to 
 ##List of Actions
 Here is a list of Actions that we have implemented. Click on the links for more details.
 
-####Linear Actions
- * [ScaleToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#scaletoaction)
- * [ScaleByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#scalebyaction)
- * [MoveToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#movetoaction)
- * [LocalMoveToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#localmovetoaction)
- * [MoveByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#movebyaction)
- * [LocalMoveByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#localmovebyaction)
- * [RotateToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#rotatetoaction)
- * [LocalRotateToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#localrotatetoaction)
- * [RotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#rotatebyaction)
- * [LocalRotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#localrotatebyaction)
- * [RotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#rotatetoaction2d)
- * [LocalRotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#localrotatetoaction2d)
- * [RotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#rotatebyaction2d)
- * [LocalRotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Linear-Actions#localrotatebyaction2d)
-
-####Graph Actions
- * [GraphScaleToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphscaletoaction)
- * [GraphScaleByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphscalebyaction)
- * [GraphMoveToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphmovetoaction)
- * [GraphLocalMoveToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphlocalmovetoaction)
- * [GraphMoveByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphmovebyaction)
- * [GraphLocalMoveByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphlocalmovebyaction)
- * [GraphRotateToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphrotatetoaction)
- * [GraphLocalRotateToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphlocalrotatetoaction)
- * [GraphRotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphrotatebyaction)
- * [GraphLocalRotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphlocalrotatebyaction)
- * [GraphRotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphrotatetoaction2d)
- * [GraphLocalRotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphlocalrotatetoaction2d)
- * [GraphRotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphrotatebyaction2d)
- * [GraphLocalRotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Graph-Actions#graphlocalrotatebyaction2d)
+####Common Actions
+ * [ScaleToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#scaletoaction)
+ * [ScaleByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#scalebyaction)
+ * [MoveToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#movetoaction)
+ * [LocalMoveToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localmovetoaction)
+ * [MoveByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#movebyaction)
+ * [LocalMoveByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localmovebyaction)
+ * [RotateToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#rotatetoaction)
+ * [LocalRotateToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localrotatetoaction)
+ * [RotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#rotatebyaction)
+ * [LocalRotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localrotatebyaction)
+ * [RotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#rotatetoaction2d)
+ * [LocalRotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localrotatetoaction2d)
+ * [RotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#rotatebyaction2d)
+ * [LocalRotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localrotatebyaction2d)
 
 ####Composite Actions
  * [ActionParallel](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Composite-Actions#actionparallel)
@@ -133,12 +117,12 @@ myAction.OnActionFinish += () = { /*Do stuff number 2*/ }
 ```
 
 ##'To' Actions vs 'By' Actions
-Under Linear Actions and Graph Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend **NOT** using 'To' Actions in `ActionParallel`.
+Under Common Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend **NOT** using 'To' Actions in `ActionParallel`.
 
 If you are worried about performance, stick with 'To' Actions when possible as they utilise simple lerps and have less calculations compared to 'By' Actions. Just be cautious that 'To' Actions do not work well simultaneously as they override transforms.
 
-##Linear Actions vs Graph Actions
-Linear Actions executes its animations linearly. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations with Graph Actions. Instead of translating a GameObject linearly using `MoveToAction` you can use `GraphMoveToAction` and specify the animation curve of your Action. With Graphs like the SmoothStep Graph, you can form Actions that can smoothly begin and end. For more types of Graphs, refer to the [DaburuTools Core][Link to DaburuTools Core] documentation. **Remember to include the `DaburuTools` namespace on top of `DaburuTools.Action` when using Graph Actions as the Graph struct is outside of `DaburuTools.Action` namespace.**
+##Graphs in Actions
+By default, Actions execute their animations linearly using `Graph.Linear`. It translates, rotates, and scales along a linear scale. Using the Graph structs from [DaburuTools Core][Link to DaburuTools Core], you can alter the animations by specifying Graphs. Instead of translating a GameObject linearly you can pass `Graph.SmoothStep` as the specified animation curve of your Action. With Graphs like the SmoothStep Graph, you can form Actions that can smoothly begin and end. For more types of Graphs, refer to the [DaburuTools Core][Link to DaburuTools Core] documentation. **Remember to include the `DaburuTools` namespace on top of `DaburuTools.Action` when using Graphs in Actions as the Graph struct is outside of `DaburuTools.Action` namespace.**
 
 ##SetUnscaledDeltaTime
 By default, all Actions are calculated based on Time.deltaTime. So all Actions by default would pause when Time.timeScale = 0.0f and will also slow down if any value in between. If you do not desire this functionality, (such as Pulse Actions on a paused menu when Time.timeScale = 0.0f) you can call `SetUnscaledDeltaTime(true)` on all Actions to set them to be calculated based on Time.unscaledDeltaTime. To revert back to Time.deltaTime call `SetUnscaledDeltaTime(false)` on the Action again.
