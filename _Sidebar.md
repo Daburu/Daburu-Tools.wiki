@@ -1,4 +1,4 @@
-[[[http://raynertanxw.me/assets/images/daburutools.png|alt="DaburuTools Logo"|height=210px|width=210px]]](http://raynertanxw.me/assets/images/daburutools.png)
+
 
 DaburuTools
 ===============
