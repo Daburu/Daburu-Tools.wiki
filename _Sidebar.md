@@ -1,4 +1,4 @@
-
+[[http://raynertanxw.me/assets/externalUse/daburuLogo-210px.png]]
 
 DaburuTools
 ===============
