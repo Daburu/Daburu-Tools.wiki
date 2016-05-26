@@ -54,3 +54,4 @@ Here's a sneak peak:
 * UI - Camera Resizer script (when aspect ratio changes, can choose to fix width instead of fix height, includes offsets too).
 * UI - Stats Pentagon like http://i.imgur.com/6HEst7p.jpg using GL
 * DaburuTools Core - Generic BinaryHeap with some form of IComparable delegate implementation
+* DaburuTools Core - SpriteSheet metadata transferal (naming convention, etc. of Sprites with mode Multiple). So you can easily update sprite sheets without renaming all of them.
