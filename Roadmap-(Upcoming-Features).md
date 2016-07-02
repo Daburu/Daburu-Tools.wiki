@@ -16,7 +16,7 @@ The current **latest** published version is v0.4.1 which has the following new c
 <br/>
 <br/>
 
-##Version 0.4.2 - Graphing our way to a better world
+##Version 0.4.2 - Graph.cs with a better future, for a better future
 * CREATED Graph.ReadRaw() for faster reading. Ignores all GraphCycle checks.
 * CREATED Graph.VerticalFlip() to flip the graph in the f(x) direction
 * CREATED Graph.VerticalFlipAsFloat() to read the flipped graph f(x) graph without creating a new graph
