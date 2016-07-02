@@ -16,6 +16,39 @@ The current **latest** published version is v0.4.1 which has the following new c
 <br/>
 <br/>
 
+##Version 0.4.2 - Graphing our way to a better world
+* CHANGED Graph.Mix() to return a graph instead. Alternatively, developers can use Graph.MixAsFloat() which does not create a new graph and returns the f(x) value.
+* CHANGED Graph.Average() to return a graph instead. Alternatively, developers can use Graph.AverageAsFloat() which does not create a new graph and returns the f(x) value.
+* CHANGED Graph.Multiply() to return a graph instead. Alternatively, developers can use Graph.Multiply() which does not create a new graph and returns the f(x) value.
+* CHANGED some method's descriptive text
+* REMOVED Graph.ReadUnclamped(); Graph.Read() does not have clamping function anymore, because it simply makes no sense with Graph.Dipper and Graph.Bobber
+* REMOVED clamping within Graph.Mix() (now known as Graph.MixAsFloat())
+* CREATED Graph.ReadRaw() for faster reading. Ignores all GraphCycle checks.
+* CREATED Graph.VerticalFlip() to flip the graph in the f(x) direction
+* CREATED Graph.VerticalFlipAsFloat() to read the flipped graph f(x) graph without creating a new graph
+* CREATED Graph.HorizontalFlip() to flip the graph in the x-direction
+* CREATED Graph.HorizontalFlipAsFloat() to read the flipped graph f(x) graph without creating a new graph
+* CREATED overloaded operator+ (with float) and returns a new graph with f(x)-offset
+* CREATED overloaded operator- (with float) and returns a new graph with f(x)-offset
+* CREATED overloaded operator+ (with another Graph) to return a new graph with addition of the two graphs
+* CREATED overloaded operator- (with another Graph) to return a new graph with subtraction of the two graphs
+
+##Version 0.4.3 - Action-packed Update!
+* DaburuTools.Action Updates:
+  * Structural update (Change in core Action class to have stricter guidelines so that it will be easier in the future to add new Actions, basically relying more on Abstract to enforce rules).
+  * Detailed Changes:
+    * VolumeToAction to have override constructor with specified Graph.
+  * Documentation Tags.
+* New DaburuTools.Action Features:
+  * New OnActionUpdate delegates (on top of OnActionStart and OnActionFinish). Is called every internal Action update.
+  * AlphaToActions for each of the main image types.
+    * CanvasGroupAlphaToAction
+    * TextAlphaToAction
+    * ImageAlphaToAction
+    * RawImageAlphaToAction
+    * SpriteAlphaToAction
+  * Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
+
 ##Version 0.5 - The Start of GameJam Toolsets!
 * Generic UI (EXTREMELY USEFUL for GameJams & rapid prototyping)
   * From the Menubar, create a `Generic Menu`
@@ -23,14 +56,6 @@ The current **latest** published version is v0.4.1 which has the following new c
   * Very useful for game jams. and quick prototypes! No need to fiddle with all those rect transforms!
 Here's a sneak peak:
 <img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/UI/wiki-roadmap-GenericMenu.gif">
-
-##Version 0.6 - Polish Update (DaburuTools.Action)
-* DaburuTools.Action updates
-  * Combining Graph and Linear Actions to one class.
-    * E.g. MoveToAction would support Graph and default to Graph.Linear, effectively having same functionality of GraphMoveToAction.
-    * GraphMoveToAction will be depreciated.
-  * Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
-  * Documentation Tags.
 
 ##Version x.x - Features with undetermined timeline
 * Actions - Named actions, search by names, etc.
