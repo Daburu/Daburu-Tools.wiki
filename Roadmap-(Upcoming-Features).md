@@ -17,12 +17,6 @@ The current **latest** published version is v0.4.1 which has the following new c
 <br/>
 
 ##Version 0.4.2 - Graphing our way to a better world
-* CHANGED Graph.Mix() to return a graph instead. Alternatively, developers can use Graph.MixAsFloat() which does not create a new graph and returns the f(x) value.
-* CHANGED Graph.Average() to return a graph instead. Alternatively, developers can use Graph.AverageAsFloat() which does not create a new graph and returns the f(x) value.
-* CHANGED Graph.Multiply() to return a graph instead. Alternatively, developers can use Graph.Multiply() which does not create a new graph and returns the f(x) value.
-* CHANGED some method's descriptive text
-* REMOVED Graph.ReadUnclamped(); Graph.Read() does not have clamping function anymore, because it simply makes no sense with Graph.Dipper and Graph.Bobber
-* REMOVED clamping within Graph.Mix() (now known as Graph.MixAsFloat())
 * CREATED Graph.ReadRaw() for faster reading. Ignores all GraphCycle checks.
 * CREATED Graph.VerticalFlip() to flip the graph in the f(x) direction
 * CREATED Graph.VerticalFlipAsFloat() to read the flipped graph f(x) graph without creating a new graph
@@ -32,6 +26,12 @@ The current **latest** published version is v0.4.1 which has the following new c
 * CREATED overloaded operator- (with float) and returns a new graph with f(x)-offset
 * CREATED overloaded operator+ (with another Graph) to return a new graph with addition of the two graphs
 * CREATED overloaded operator- (with another Graph) to return a new graph with subtraction of the two graphs
+* CHANGED Graph.Mix() to return a graph instead. Alternatively, developers can use Graph.MixAsFloat() which does not create a new graph and returns the f(x) value.
+* CHANGED Graph.Average() to return a graph instead. Alternatively, developers can use Graph.AverageAsFloat() which does not create a new graph and returns the f(x) value.
+* CHANGED Graph.Multiply() to return a graph instead. Alternatively, developers can use Graph.Multiply() which does not create a new graph and returns the f(x) value.
+* CHANGED some method's descriptive text
+* REMOVED Graph.ReadUnclamped(); Graph.Read() does not have clamping function anymore, because it simply makes no sense with Graph.Dipper and Graph.Bobber
+* REMOVED clamping within Graph.Mix() (now known as Graph.MixAsFloat())
 
 ##Version 0.4.3 - Action-packed Update!
 * DaburuTools.Action Updates:
