@@ -16,7 +16,7 @@ The current **latest** published version is v0.4.1 which has the following new c
 <br/>
 <br/>
 
-##Version 0.4.2 - Pun.Graph.name
+##Version 0.4.2 - HD Graph-Fix Update!
 **UPGRADE NOTICE: If you are updating from pre 0.4.2 do note that Graph.Mix(), Graph.Average(), and Graph.Multiply no longer returns a float but returns a Graph instead.**
 * CREATED Graph.ReadRaw() for faster reading. Ignores all GraphCycle checks.
 * CREATED Graph.VerticalFlip() to flip the graph in the f(x) direction
