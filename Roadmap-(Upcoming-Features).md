@@ -26,6 +26,10 @@ The current **latest** published version is v0.4.1 which has the following new c
 * CREATED overloaded operator- (with float) and returns a new graph with f(x)-offset
 * CREATED overloaded operator+ (with another Graph) to return a new graph with addition of the two graphs
 * CREATED overloaded operator- (with another Graph) to return a new graph with subtraction of the two graphs
+* CREATED overloaded operator* (with float) and returns a new graph with the scalar offset
+* CREATED overloaded operator/ (with float) and returns a new graph with the scalar offset
+* CREATED overloaded operator* (with another Graph) to return a new graph with product of the two graphs
+* CREATED overloaded operator/ (with another Graph) to return a new graph with quotient of the two graphs
 * CHANGED Graph.Mix() to return a graph instead. Alternatively, developers can use Graph.MixAsFloat() which does not create a new graph and returns the f(x) value.
 * CHANGED Graph.Average() to return a graph instead. Alternatively, developers can use Graph.AverageAsFloat() which does not create a new graph and returns the f(x) value.
 * CHANGED Graph.Multiply() to return a graph instead. Alternatively, developers can use Graph.Multiply() which does not create a new graph and returns the f(x) value.
