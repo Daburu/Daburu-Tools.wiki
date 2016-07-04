@@ -5,12 +5,27 @@
 #DaburuTools Roadmap
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
-The current **latest** published version is v0.4.1 which has the following new changes:  
-**UPGRADE NOTICE: If you are updating from pre 0.4.1 do note that GraphAction classes are all deleted. To fix this, just remove Graph from all the constructors and the class names. For example, change "GraphMoveToAction" to just "MoveToAction" and everything should work.**
-* Linear Actions now have the same implementation as Graph Actions.
-* Linear Actions now renamed as Common Actions.
-* Graph Actions deleted.
-* Common Actions default to Graph.Linear if no Graph is specified in the constructor.
+The current **latest** published version is v0.4.2 which has the following new changes:  
+**UPGRADE NOTICE: If you are updating from pre 0.4.2 do note that Graph.Mix(), Graph.Average(), and Graph.Multiply no longer returns a float but returns a Graph instead.**
+* CREATED Graph.ReadRaw() for faster reading. Ignores all GraphCycle checks.
+* CREATED Graph.VerticalFlip() to flip the graph in the f(x) direction
+* CREATED Graph.VerticalFlipAsFloat() to read the flipped graph f(x) graph without creating a new graph
+* CREATED Graph.HorizontalFlip() to flip the graph in the x-direction
+* CREATED Graph.HorizontalFlipAsFloat() to read the flipped graph f(x) graph without creating a new graph
+* CREATED overloaded operator+ (with float) and returns a new graph with f(x)-offset
+* CREATED overloaded operator- (with float) and returns a new graph with f(x)-offset
+* CREATED overloaded operator+ (with another Graph) to return a new graph with addition of the two graphs
+* CREATED overloaded operator- (with another Graph) to return a new graph with subtraction of the two graphs
+* CREATED overloaded operator* (with float) and returns a new graph with the scalar offset
+* CREATED overloaded operator/ (with float) and returns a new graph with the scalar offset
+* CREATED overloaded operator* (with another Graph) to return a new graph with product of the two graphs
+* CREATED overloaded operator/ (with another Graph) to return a new graph with quotient of the two graphs
+* CHANGED Graph.Mix() to return a graph instead. Alternatively, developers can use Graph.MixAsFloat() which does not create a new graph and returns the f(x) value.
+* CHANGED Graph.Average() to return a graph instead. Alternatively, developers can use Graph.AverageAsFloat() which does not create a new graph and returns the f(x) value.
+* CHANGED Graph.Multiply() to return a graph instead. Alternatively, developers can use Graph.Multiply() which does not create a new graph and returns the f(x) value.
+* CHANGED some method's descriptive text
+* REMOVED Graph.ReadUnclamped(); Graph.Read() does not have clamping function anymore, because it simply makes no sense with Graph.Dipper and Graph.Bobber
+* REMOVED clamping within Graph.Mix() (now known as Graph.MixAsFloat())
 
 <br/>
 <br/>
