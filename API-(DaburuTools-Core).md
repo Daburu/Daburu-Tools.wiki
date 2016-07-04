@@ -5,7 +5,7 @@
 
 
 #DaburuTools Core
-<p align="justify">
+
 DaburuTools Core contains high level classes/structs such as Graph.cs than can be used anywhere. Some of which are literally the core to the logic of other features. Things as high level and usable as Unity's Vector3 and Mathf classes/structs.
 
 <h1>Graph.cs</h1>
@@ -16,7 +16,7 @@ Do note that Graph.cs is designed to be used for the values of x to be within 0.
 Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler that improve implementation of animations.
 
 <strong>NOTE: There are many changes (mainly static functions) between DaburuTools v4.2 and DaburuTools v4.0. (Your project should be fine if you are initialising and using Graph.Read() function only). This changing of class functions will be final and future updates to DaburuTools' Graph will be compactible with its previous versions of Graph.cs</strong>
-</p>
+
 
 <h2><a name="graphlistoffunctions">List of Graph.cs Functions</a></h2>
 The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
@@ -29,15 +29,30 @@ The following list shows all the functions that is available within Graph.cs. Cl
 <h4>Public Functions</h4>
 <ul>
     <li><a href="#graphread">Read</a></li>
-    <li><a href="#graphreadunclamped">ReadUnclamped</a></li>
+    <li><a href="#graphreadraw">ReadRaw</a></li>
     <li><a href="#graphreadgradient">ReadGradient</a></li>
 </ul>
 
 <h4>Static Functions</h4>
 <ul>
-    <li><a href="#graphmix">Mix</a></li>
     <li><a href="#graphaverage">Average</a></li>
+    <li><a href="#graphaverageasfloat">AverageAsFloat</a></li>
+    <li><a href="#graphmix">Mix</a></li>
+    <li><a href="#graphmixasfloat">MixAsFloat</a></li>
     <li><a href="#graphmultiply">Multiply</a></li>
+    <li><a href="#graphmultiplyasfloat">MultiplyAsFloat</a></li>
+    <li><a href="#horizontalflip">HorizontalFlip</a></li>
+    <li><a href="#horizontalflipasfloat">HorizontalFlipAsFloat</a></li>
+    <li><a href="#verticalflip">VerticalFlip</a></li>
+    <li><a href="#verticalflipasfloat">VerticalFlipAsFloat</a></li>
+</ul>
+
+<h4>Graph Operands</h4>
+<ul>
+    <li><a href="#operatorplus">operator+</a></li>
+    <li><a href="#operatorminus">operator-</a></li>
+    <li><a href="#operatorasterisk">operator*</a></li>
+    <li><a href="#operatorforwardslash">operator/</a></li>
 </ul>
 
 <h4>Getter-Setter Functions</h4>
@@ -82,29 +97,13 @@ class ExampleClass
 ```
 
 <h2><a name="graphreadinggraph">Reading Graphs</a></h2>
-Understand that there are two ways of reading and returning its f(x) value of the graph. <code>Read()</code> and <code>ReadUnclamped()</code>. The difference between the two functions is how they would handle reading outside of 0.0f to 1.0f range.
-
----
-<h4><a name="graphreadunclamped">ReadUnclamped</a></h4>
-
-<i><b>Description</i></b><br>
-<code>ReadUnclamped()</code> will return the f(x) value of the explicit graph function. This function will ignore any [GraphCycle](#graphcycle) properties.
-
-<i><b>Public Functions</i></b><br>
-<code>public float ReadUnclamped(float _x)</code>
-
-<i><b>Example</i></b><br>
-```csharp
-Graph m_graph = Graph.InverseLinear;
-float fResult = m_Graph.ReadUnclamped(3f);
-```
-<a href="#graphlistoffunctions">Back to List of Functions</a>
+The Graph.cs contains two different ways to read the f(x) value of a graph and both can be use on various scenarios. <code>Read()</code> is best suited if there are alternate alterations to the standard graph equation that comes with Graph.cs (i.e. GraphCycle). On the other hand, <code>ReadRaw()</code> can be used if performance is key and returns the true value of the graph equation which bypasses any alterations to the graph.
 
 ---
 <h4><a name="graphread">Read</a></h4>
 
 <i><b>Description</i></b><br>
-Unlike <code>ReadUnclamped()</code>, <code>Read()</code> is best use for reading values of x between 0.0f to 1.0f. By using this function, the [GraphCycle](#graphcycle) property of the graph will affect the returning value of f(x).<br>
+<code>Read()</code> is the standard function to read the f(x) value of a graph and will apply any GraphCycle properties to the result.<br>
 <i>Note: Do read about [GraphCycle](#graphcycle) before using this function, or the result may not be what you would expect</i><br>
 
 <b><i>Public Functions</i></b><br>
@@ -115,6 +114,22 @@ Unlike <code>ReadUnclamped()</code>, <code>Read()</code> is best use for reading
 Graph m_Graph = Graph.SmoothStep;
 m_Graph.Cycle = GraphCycle.Continuous;
 float fResult = m_Graph.Read(4.5f);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphreadraw">ReadRaw</a></h4>
+
+<i><b>Description</i></b><br>
+<code>ReadRaw()</code> is a better alternative to <code>Read()</code> where it returns the output of the graph, bypassing GraphCycle and possible future implementations of exception handling (not Unity's exception handling).<br>
+
+<i><b>Public Functions</i></b><br>
+<code>public float ReadRaw(float _x)</code>
+
+<i><b>Example</i></b><br>
+```csharp
+Graph m_graph = Graph.InverseLinear;
+float fResult = m_Graph.ReadRaw(3f);
 ```
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
@@ -136,8 +151,7 @@ float fGradient = m_graph.ReadGradient(-4f);
 
 ---
 <h2>Static Functions</h2>
-There are several static functions that uses multiple graphs to combine and result in a new f(x).<br>
-<i><b>Note: These functions do not create new graphs</b></i>
+These statics functions can help to change how a graph...<br>
 
 ---
 <h4><a name="graphmix">Mix</a></h4>
