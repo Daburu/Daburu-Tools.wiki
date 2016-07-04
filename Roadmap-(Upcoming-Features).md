@@ -57,16 +57,14 @@ Here's a sneak peak:
 
 ##Version x.x - Features with undetermined timeline
 * Actions - Named actions, search by names, etc.
-* Actions - Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
 * Actions - 4 new Special Actions that involves idling.
   * Idle - Random movement around a specified sphere of space.
   * Idle2D - Random movement around a specified circle of space.
   * IdleRotate - Random rotation in all directions.
   * IdleRotate2D - Random rotation in z axis.
 * Actions - Pictorial diagram for more complex actions (orbit)
-* Actions - FadeAlpha & Colours
+* Actions - Colours
 * Actions - OrthoGraphic Zoom in and Out
-* Action documentation tags
 * Effects - Sprite Images effects like a gradient colour overlay feature, etc.
 * Effects - Negative/Inverse sprites.
 * Tutorials - Video Tutorials on how to use the various features of DaburuTools. Will start with DaburuTools.Action
