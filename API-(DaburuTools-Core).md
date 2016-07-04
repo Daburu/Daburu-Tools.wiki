@@ -5,8 +5,7 @@
 
 
 #DaburuTools Core
-
-(UNDER DEVELOPMENT)
+<p align="justify">
 DaburuTools Core contains high level classes/structs such as Graph.cs than can be used anywhere. Some of which are literally the core to the logic of other features. Things as high level and usable as Unity's Vector3 and Mathf classes/structs.
 
 <h1>Graph.cs</h1>
@@ -17,6 +16,7 @@ Do note that Graph.cs is designed to be used for the values of x to be within 0.
 Graph.cs is also used in [DaburuTools.Action][Link to DaburuTools.Action], an animation handler that improve implementation of animations.
 
 <strong>NOTE: There are many changes (mainly static functions) between DaburuTools v4.2 and DaburuTools v4.0. (Your project should be fine if you are initialising and using Graph.Read() function only). This changing of class functions will be final and future updates to DaburuTools' Graph will be compactible with its previous versions of Graph.cs</strong>
+</p>
 
 <h2><a name="graphlistoffunctions">List of Graph.cs Functions</a></h2>
 The following list shows all the functions that is available within Graph.cs. Click on the links for more details.
