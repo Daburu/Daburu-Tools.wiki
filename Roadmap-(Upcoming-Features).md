@@ -33,12 +33,13 @@ The current **latest** published version is v0.4.2 which has the following new c
 
 ##Version 0.4.3 - Action-packed Update!
 * DaburuTools.Action Updates:
-  * Guide for creating new Actions. (Base requirements checklist)
   * Detailed Changes:
     * VolumeToAction to have override constructor with specified Graph.
   * Documentation Tags.
 * New DaburuTools.Action Features:
   * New OnActionUpdate delegates (on top of OnActionStart and OnActionFinish). Is called every internal Action update.
+  * Guide for creating new Actions. (Base requirements checklist)
+    * New menu item to create a new Action script from template.
   * AlphaToActions for each of the main image types.
     * CanvasGroupAlphaToAction
     * TextAlphaToAction
