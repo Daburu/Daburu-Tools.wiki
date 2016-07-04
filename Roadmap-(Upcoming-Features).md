@@ -33,7 +33,7 @@ The current **latest** published version is v0.4.2 which has the following new c
 
 ##Version 0.4.3 - Action-packed Update!
 * DaburuTools.Action Updates:
-  * Structural update (Change in core Action class to have stricter guidelines so that it will be easier in the future to add new Actions, basically relying more on Abstract to enforce rules).
+  * Guide for creating new Actions. (Base requirements checklist)
   * Detailed Changes:
     * VolumeToAction to have override constructor with specified Graph.
   * Documentation Tags.
