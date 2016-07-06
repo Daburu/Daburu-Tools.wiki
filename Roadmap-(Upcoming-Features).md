@@ -35,7 +35,7 @@ The current **latest** published version is v0.4.2 which has the following new c
 * DaburuTools.Action Updates:
   * Detailed Changes:
     * VolumeToAction to have override constructor with specified Graph.
-    * Most Actions had their action end when the action duration >= not just >. Actions affected are: All common Actions, VolumeToAction, DelayAction, & subsequent Actions using the elaspedDuration technique for tracking an Action's progress.
+    * Most Actions had their action changed to end when the action duration >= not just >. Actions affected are: All common Actions, VolumeToAction, DelayAction, & subsequent Actions using the elasped duration technique for tracking an Action's progress.
 * New DaburuTools.Action Features:
   * New OnActionUpdate delegates (on top of OnActionStart and OnActionFinish). Is called every internal Action update.
   * Guide for creating new Actions. (Base requirements checklist)
