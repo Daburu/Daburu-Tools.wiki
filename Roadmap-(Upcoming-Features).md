@@ -45,7 +45,7 @@ The current **latest** published version is v0.4.2 which has the following new c
     * TextAlphaToAction
     * ImageAlphaToAction
     * RawImageAlphaToAction
-    * SpriteAlphaToAction
+    * SpriteRendererAlphaToAction
   * Quaternion (axis and angle) support for Rotate Actions on top of specifying euler angles for rotation.
 
 ##Version 0.5 - The Start of GameJam Toolsets!
