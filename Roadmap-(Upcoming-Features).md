@@ -35,7 +35,6 @@ The current **latest** published version is v0.4.2 which has the following new c
 * DaburuTools.Action Updates:
   * Detailed Changes:
     * VolumeToAction to have override constructor with specified Graph.
-  * Documentation Tags.
 * New DaburuTools.Action Features:
   * New OnActionUpdate delegates (on top of OnActionStart and OnActionFinish). Is called every internal Action update.
   * Guide for creating new Actions. (Base requirements checklist)
