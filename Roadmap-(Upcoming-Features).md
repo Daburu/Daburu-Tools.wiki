@@ -47,8 +47,6 @@ The current **latest** published version is v0.4.2 which has the following new c
     * RawImageAlphaToAction
     * SpriteRendererAlphaToAction
   * Axis and angle rotation variants of Rotate Actions rather than euler angles for rotation.
-    * AxisRotateToAction
-    * AxisLocalRotateToAction
     * AxisRotateByAction
     * AxisLocalRotateByAction
 
