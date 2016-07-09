@@ -168,8 +168,8 @@ If you want the parent Action (if any) such as an `ActionSequence` or `ActionPar
 
 ##Creating Custom Actions
 If you want, you can also script your own custom Actions. Simply create script from our template by clicking on the "Create New Action Script From Template" menu item found at `DaburuTools>Action>Create New Action Script From Template` as seen in the images below. Alternatively you can also use the create menu (Refer to images below).
-<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateMenuItem.png" width="256">  
-<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateCreateMenu.png" width="256">
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateMenuItem.png" width="512">  
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateCreateMenu.png" width="512">
 
 Once you have done so, a dialogue box will pop up (see image below). Simply name your custom Action, double check the preview name below, and then click on "Create Action Script".
-<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateDialougeBox" width="256">
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateDialougeBox" width="512">
