@@ -172,4 +172,4 @@ If you want, you can also script your own custom Actions. Simply create script f
 <img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateCreateMenu.png" width="512">
 
 Once you have done so, a dialogue box will pop up (see image below). Simply name your custom Action, double check the preview name below, and then click on "Create Action Script".
-<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateDialougeBox" width="512">
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateDialougeBox.png" width="256">
