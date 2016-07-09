@@ -130,7 +130,7 @@ void Start() {
     }
 
     // Assign foo() to run when the action updates.
-    myAction.OnActionUpdate += updateMiniMap;
+    myAction.OnActionUpdate = updateMiniMap;
 }
 
 // For example, you can update the minimap on a cameraMoveToAction.
