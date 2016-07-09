@@ -173,3 +173,5 @@ If you want, you can also script your own custom Actions. Simply create script f
 
 Once you have done so, a dialogue box will pop up (see image below). Simply name your custom Action, double check the preview name below, and then click on "Create Action Script".
 <img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateDialougeBox.png" width="256">
+
+Once created, edit your script by filling up each of the numbered sections (1-6). Note that section 6 needs to be duplicated and filled in at two portions. Then test your Action to make sure that it works in your project!
