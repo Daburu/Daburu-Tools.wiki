@@ -165,3 +165,11 @@ By default, all Actions are calculated based on Time.deltaTime. So all Actions b
 You can stop and end Actions prematurely. Simply call `Action.StopAction()` on the Action to end it. If you want the Action to snap to its targetted end value, call `Action.StopAction(true)` on the Action to end and snap it to the targeted end value.
 
 If you want the parent Action (if any) such as an `ActionSequence` or `ActionParallel` to end as well, call `Action.StopActionRecursive()` or `Action.StopActionRecursive(true)`. **Note**: for `ActionRepeat` and `ActionRepeatForever` to stop the Action from repeating and truly end, you have to call `StopActionRecursive()` as `StopAction()` will only end the current repeat cycle.
+
+##Creating Custom Actions
+If you want, you can also script your own custom Actions. Simply create script from our template by clicking on the "Create New Action Script From Template" menu item found at `DaburuTools>Action>Create New Action Script From Template` as seen in the images below. Alternatively you can also use the create menu (Refer to images below).
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateMenuItem.png" width="256">  
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateCreateMenu.png" width="256">
+
+Once you have done so, a dialogue box will pop up (see image below). Simply name your custom Action, double check the preview name below, and then click on "Create Action Script".
+<img src="https://github.com/Daburu/Daburu-Tools/blob/master/wiki-resources/Action/wiki-CreateActionScriptFromTemplateDialougeBox" width="256">
