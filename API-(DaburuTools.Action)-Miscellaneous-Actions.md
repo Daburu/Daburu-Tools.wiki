@@ -12,6 +12,9 @@ List of all Miscellaneous Actions. For full list of actions, please visit [here]
 Volume Action changes an AudioSource component from the current volume to the specified volume, over the specified span of time, following a specified Graph (if any).
 
 **_Constructors_**  
+`public VolumeToAction(AudioSource _audioSource, Graph _graph, float _desiredVolume, float _actionDuration)`  
+Creates a `VolumeToAction` that changes the specified AudioSource component's volume from the current volume to the specified desiredVolume over the specified duration of the Action, with the volume change speed determined by the Graph parameter.
+
 `public VolumeToAction(AudioSource _audioSource, float _desiredVolume, float _actionDuration)`  
 Creates a `VolumeToAction` that changes the specified AudioSource component's volume from the current volume to the specified desiredVolume over the specified duration of the Action.
 
