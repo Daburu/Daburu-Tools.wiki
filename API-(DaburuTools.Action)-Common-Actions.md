@@ -517,3 +517,40 @@ ActionHandler.RunAction(axisRotateByAction);
 [Back to List of Actions][Link to List of Actions]
 
 ---
+<br/>
+
+####<a name="axislocalrotatebyaction">AxisLocalRotateByAction</a>
+
+**_Description_**  
+AxisLocalRotateByAction takes in a Vector3 axis and rotates the given transform by the specified angle along the given axis over the specified time in Local space. The passed in Graph determines the animation curve. AxisLocalRotateByAction is stackable and can be run in parallel.
+
+**_Constructors_**  
+`public AxisLocalRotateByAction(Transform _transform, Graph _graph, Vector3 _axis, float _desiredAngleDelta, float _actionDuration)`  
+Creates an `AxisLocalRotateByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the axis to rotate by, the desired rotation delta angle, and the duration of the Action.
+
+`public AxisLocalRotateByAction(Transform _transform, Vector3 _axis, float _desiredAngleDelta, float _actionDuration)`  
+Creates an `AxisLocalRotateByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the axis to rotate by, the desired rotation delta angle, and the duration of the Action.
+
+**_Public Functions_**  
+`public void SetGraph(Graph _newGraph)`  
+Can re-define the desired Graph to determine the animation curve.
+
+`public void SetAxis(Vector3 _newAxis)`  
+Can re-define the axis to rotate by for the `AxisLocalRotateByAction`.
+
+`public void SetDesiredAngleDelta(float _newDesiredAngleDelta)`  
+Can re-define the desired rotation delta angle of the `AxisLocalRotateByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `AxisLocalRotateByAction`.
+
+**_Example_**
+```csharp
+AxisLocalRotateByAction axisLocalRotateByAction = new AxisLocalRotateByAction(this.transform, Graph.SmoothStep, Vector3.up, 360.0f, 3.0f);
+ActionHandler.RunAction(axisLocalRotateByAction);
+```
+**Remember to include the `DaburuTools` namespace on top of `DaburuTools.Action` as the Graph struct is in `DaburuTools`.**
+
+[Back to List of Actions][Link to List of Actions]
+
+---
