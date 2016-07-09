@@ -480,3 +480,40 @@ ActionHandler.RunAction(localRotateByAction);
 [Back to List of Actions][Link to List of Actions]
 
 ---
+<br/>
+
+####<a name="axisrotatebyaction">AxisRotateByAction</a>
+
+**_Description_**  
+AxisRotateByAction takes in a Vector3 axis and rotates the given transform by the specified angle along the given axis over the specified time. The passed in Graph determines the animation curve. AxisRotateByAction is stackable and can be run in parallel.
+
+**_Constructors_**  
+`public AxisRotateByAction(Transform _transform, Graph _graph, Vector3 _axis, float _desiredAngleDelta, float _actionDuration)`  
+Creates an `AxisRotateByAction` with the transform to manipulate, the animation curve determined via the Graph parameter, the axis to rotate by, the desired rotation delta angle, and the duration of the Action.
+
+`public AxisRotateByAction(Transform _transform, Vector3 _axis, float _desiredAngleDelta, float _actionDuration)`  
+Creates an `AxisRotateByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the axis to rotate by, the desired rotation delta angle, and the duration of the Action.
+
+**_Public Functions_**  
+`public void SetGraph(Graph _newGraph)`  
+Can re-define the desired Graph to determine the animation curve.
+
+`public void SetAxis(Vector3 _newAxis)`  
+Can re-define the axis to rotate by for the `AxisRotateByAction`.
+
+`public void SetDesiredAngleDelta(float _newDesiredAngleDelta)`  
+Can re-define the desired rotation delta angle of the `AxisRotateByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `AxisRotateByAction`.
+
+**_Example_**
+```csharp
+AxisRotateByAction axisRotateByAction = new AxisRotateByAction(this.transform, Graph.SmoothStep, Vector3.up, 360.0f, 3.0f);
+ActionHandler.RunAction(axisRotateByAction);
+```
+**Remember to include the `DaburuTools` namespace on top of `DaburuTools.Action` as the Graph struct is in `DaburuTools`.**
+
+[Back to List of Actions][Link to List of Actions]
+
+---
