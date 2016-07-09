@@ -5,6 +5,28 @@
 #Version History
 Version updates are noted here for archive purposes. For a sneak peak at upcoming features, please refer to our [Roadmap][Link to Roadmap]
 
+##Version 0.4.3 - Action-packed Update!
+**UPGRADE NOTICE: If you are updating from pre 0.4.3 do note that there are no long any SetAction() functions. All parameters have been split up to their individual respective functions.**
+* DaburuTools.Action Updates:
+  * VolumeToAction now has new constructor with a specified Graph as parameter.
+  * Most Actions had their action changed to end when the action duration >= not just >. Actions affected are: All common Actions, VolumeToAction, DelayAction, & subsequent Actions using the elapsed duration technique for tracking an Action's progress.
+  * Fixed spelling mistake. Elapsed was misspelled as Elasped everywhere.
+  * Standardisation to Setter functions (removal of SetAction() funds).
+  * Fixed bug where some Actions were not running SetupAction() during OnActionBegin() internal call.
+* New DaburuTools.Action Features:
+  * New OnActionUpdate delegates (on top of OnActionStart and OnActionFinish). Is called every internal Action update.
+  * Guide for creating new Actions. (Base requirements checklist)
+    * New menu item to create a new Action script from template.
+  * New AlphaToActions for each of the main image types.
+    * CanvasGroupAlphaToAction
+    * TextAlphaToAction
+    * ImageAlphaToAction
+    * RawImageAlphaToAction
+    * SpriteRendererAlphaToAction
+  * New Axis and angle rotation variants of Rotate Actions rather than euler angles for rotation.
+    * AxisRotateByAction
+    * AxisLocalRotateByAction
+
 ##Version 0.4.2 - HD Graph-Fix Update!
 **UPGRADE NOTICE: If you are updating from pre 0.4.2 do note that Graph.Mix(), Graph.Average(), and Graph.Multiply no longer returns a float but returns a Graph instead.**
 * CREATED Graph.ReadRaw() for faster reading. Ignores all GraphCycle checks.
