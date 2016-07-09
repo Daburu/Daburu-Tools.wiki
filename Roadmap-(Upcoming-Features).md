@@ -36,7 +36,8 @@ The current **latest** published version is v0.4.2 which has the following new c
   * VolumeToAction to have override constructor with specified Graph.
   * Most Actions had their action changed to end when the action duration >= not just >. Actions affected are: All common Actions, VolumeToAction, DelayAction, & subsequent Actions using the elapsed duration technique for tracking an Action's progress.
   * Fixed spelling mistake. Elapsed was misspelled as Elasped everywhere.
-  * Standardisation to Setter functions (removal of SetAction() funcs).
+  * Standardisation to Setter functions (removal of SetAction() funds).
+  * Fixed bug where some Actions were not running SetupAction() during OnActionBegin() internal call.
 * New DaburuTools.Action Features:
   * New OnActionUpdate delegates (on top of OnActionStart and OnActionFinish). Is called every internal Action update.
   * Guide for creating new Actions. (Base requirements checklist)
