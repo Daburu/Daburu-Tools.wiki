@@ -19,11 +19,14 @@ Creates a `ScaleToAction` with the transform to manipulate, the animation curve 
 Creates a `ScaleToAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired scale to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredScale, float _actionDuration)`  
-Can re-define the desired Vector3 scale and the duration of the `ScaleToAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredScale(Vector3 _newDesiredScale)`  
+Can re-define the desired Vector3 scale of the `ScaleToAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `ScaleToAction`.
 
 **_Example_**
 ```csharp
@@ -50,11 +53,14 @@ Creates a `ScaleByAction` with the transform to manipulate, the animation curve 
 Creates a `ScaleByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired scale multiplier, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
-Can re-define the desired Vector3 scale multiplier and the duration of the `ScaleByAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredDelta(Vector3 _newDesiredDelta)`  
+Can re-define the desired Vector3 scale multiplier of the `ScaleByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `ScaleByAction`.
 
 **_Example_**
 ```csharp
@@ -81,11 +87,14 @@ Creates a `MoveToAction` with the transform to manipulate, the animation curve d
 Creates a `MoveToAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired position to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredPosition, float _actionDuration)`  
-Can re-define the desired Vector3 position and the duration of the `MoveToAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredPosition(Vector3 _newDesiredPosition)`  
+Can re-define the desired Vector3 position of the `MoveToAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `MoveToAction`.
 
 **_Example_**
 ```csharp
@@ -112,11 +121,14 @@ Creates a `LocalMoveToAction` with the transform to manipulate, the animation cu
 Creates a `LocalMoveToAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired local position to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalPosition, float _actionDuration)`  
-Can re-define the desired Vector3 local position and the duration of the `LocalMoveToAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredLocalPosition(Vector3 _newDesiredLocalPosition)`  
+Can re-define the desired Vector3 local position of the `LocalMoveToAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `LocalMoveToAction`.
 
 **_Example_**
 ```csharp
@@ -143,11 +155,14 @@ Creates a `MoveByAction` with the transform to manipulate, the animation curve d
 Creates a `MoveByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired position delta, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
-Can re-define the desired Vector3 position delta and the duration of the `MoveByAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredDelta(Vector3 _newDesiredDelta)`  
+Can re-define the desired Vector3 position delta of the `MoveByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `MoveByAction`.
 
 **_Example_**
 ```csharp
@@ -174,11 +189,14 @@ Creates a `LocalMoveByAction` with the transform to manipulate, the animation cu
 Creates a `LocalMoveByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired local position delta, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalDelta, float _actionDuration)`  
-Can re-define the desired Vector3 local position delta and the duration of the `LocalMoveByAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredDelta(Vector3 _newDesiredDelta)`  
+Can re-define the desired Vector3 local position delta of the `LocalMoveByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `LocalMoveByAction`.
 
 **_Example_**
 ```csharp
@@ -205,11 +223,14 @@ Creates a `RotateToAction` with the transform to manipulate, the animation curve
 Creates a `RotateToAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired rotation in euler angles to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredRotation, float _actionDuration)`  
-Can re-define the desired Vector3 rotation in euler angles and the duration of the `RotateToAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredRotation(Vector3 _newDesiredRotation)`  
+Can re-define the desired Vector3 rotation in euler angles of the `RotateToAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `RotateToAction`.
 
 **_Example_**
 ```csharp
@@ -236,11 +257,14 @@ Creates a `LocalRotateToAction` with the transform to manipulate, the animation 
 Creates a `LocalRotateToAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired local rotation in euler angles to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredLocalRotation, float _actionDuration)`  
-Can re-define the desired Vector3 local rotation in euler angles and the duration of the `LocalRotateToAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredLocalRotation(Vector3 _newDesiredLocalRotation)`  
+Can re-define the desired Vector3 local rotation in euler angles of the `LocalRotateToAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `LocalRotateToAction`.
 
 **_Example_**
 ```csharp
@@ -254,7 +278,7 @@ ActionHandler.RunAction(localRotateToAction);
 ---
 <br/>
 
-####<a name="rotateByaction">RotateByAction</a>
+####<a name="rotatebyaction">RotateByAction</a>
 
 **_Description_**  
 RotateByAction takes in a Vector3 of euler angles and rotates the given transform over the specified time. The passed in Graph determines the animation curve. RotateByAction is stackable and can be run in parallel.
@@ -267,11 +291,14 @@ Creates a `RotateByAction` with the transform to manipulate, the animation curve
 Creates a `RotateByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired rotation delta in euler angles, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
-Can re-define the desired Vector3 rotation delta in euler angles and the duration of the `RotateByAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredDelta(Vector3 _newDesiredDelta)`  
+Can re-define the desired Vector3 rotation delta in euler angles of the `RotateByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `RotateByAction`.
 
 **_Example_**
 ```csharp
@@ -298,11 +325,14 @@ Creates a `LocalRotateByAction` with the transform to manipulate, the animation 
 Creates a `LocalRotateByAction` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired local rotation delta in euler angles, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(Vector3 _desiredDelta, float _actionDuration)`  
-Can re-define the desired Vector3 local rotation delta in euler angles and the duration of the `LocalRotateByAction`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredDelta(Vector3 _newDesiredDelta)`  
+Can re-define the desired Vector3 local rotation delta in euler angles of the `LocalRotateByAction`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `LocalRotateByAction`.
 
 **_Example_**
 ```csharp
@@ -329,11 +359,14 @@ Creates a `RotateToAction2D` with the transform to manipulate, the animation cur
 Creates a `RotateToAction2D` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired z rotation in euler angles to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
-Can re-define the desired z rotation in euler angles and the duration of the `RotateToAction2D`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredZEulerAngle(float _newDesiredZEulerAngle)`  
+Can re-define the desired z rotation in euler angles of the `RotateToAction2D`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `RotateToAction2D`.
 
 **_Example_**
 ```csharp
@@ -360,11 +393,14 @@ Creates a `LocalRotateToAction2D` with the transform to manipulate, the animatio
 Creates a `LocalRotateToAction2D` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired z local rotation in euler angles to interpolate to, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredLocalZEulerAngle, float _actionDuration)`  
-Can re-define the desired z local rotation in euler angles and the duration of the `LocalRotateToAction2D`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredLocalZEulerAngle(float _newDesiredLocalZEulerAngle)`  
+Can re-define the desired z local rotation in euler angles of the `LocalRotateToAction2D`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `LocalRotateToAction2D`.
 
 **_Example_**
 ```csharp
@@ -391,11 +427,14 @@ Creates a `RotateByAction2D` with the transform to manipulate, the animation cur
 Creates a `RotateByAction2D` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired z rotation in euler angles to rotate by, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
-Can re-define the desired change in z rotation in euler angles and the duration of the `RotateByAction2D`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredZEulerAngle(float _newDesiredZEulerAngle)`  
+Can re-define the desired change in z rotation in euler angles of the `RotateByAction2D`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `RotateByAction2D`.
 
 **_Example_**
 ```csharp
@@ -422,11 +461,14 @@ Creates a `LocalRotateByAction2D` with the transform to manipulate, the animatio
 Creates a `LocalRotateByAction2D` with the transform to manipulate, the animation curve defaulted to Graph.Linear, the desired z local rotation in euler angles to rotate by, and the duration of the Action.
 
 **_Public Functions_**  
-`public void SetAction(float _desiredZEulerAngle, float _actionDuration)`  
-Can re-define the desired change in z local rotation in euler angles and the duration of the `LocalRotateByAction2D`.
-
 `public void SetGraph(Graph _newGraph)`  
 Can re-define the desired Graph to determine the animation curve.
+
+`public void SetDesiredZEulerAngle(float _newDesiredZEulerAngle)`  
+Can re-define the desired change in z local rotation in euler angles of the `LocalRotateByAction2D`.
+
+`public void SetActionDuration(float _newActionDuration)`  
+Can re-define the duration of the `LocalRotateByAction2D`.
 
 **_Example_**
 ```csharp
