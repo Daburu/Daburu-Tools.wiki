@@ -30,6 +30,8 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [LocalRotateToAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localrotatetoaction2d)
  * [RotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#rotatebyaction2d)
  * [LocalRotateByAction2D](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#localrotatebyaction2d)
+ * [AxisRotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#axisrotatebyaction)
+ * [AxisLocalRotateByAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Common-Actions#axislocalrotatebyaction)
 
 ####Composite Actions
  * [ActionParallel](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Composite-Actions#actionparallel)
