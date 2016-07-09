@@ -116,6 +116,33 @@ myAction.OnActionFinish += () = { /*Do stuff number 1*/ }
 myAction.OnActionFinish += () = { /*Do stuff number 2*/ }
 ```
 
+##Running Functions When Actions are Running
+You can attach functions or function blocks (lambda) to Actions that you create. Attaching functions to `OnActionUpdate` will cause them to be executed when an Action runs, basically getting the Action to run a function every time it ticks/updates.
+
+Examples:
+```csharp
+void Start() {
+    MoveToAction myAction = new MoveToAction(this.transform, new Vector3(1.0f, 1.0f, 1.0f), 2.0f);
+
+    // Assign foo() to run when the action updates.
+    myAction.OnActionUpdate = updateMiniMap;
+
+    // Assign a lambda to run when the action updates.
+    myAction.OnActionUpdate = () => {
+        // Do some other thing
+    }
+}
+
+// For example, you can update the minimap on a cameraMoveToAction.
+void updateMiniMap() {
+    // Do some things here.
+}
+```
+For those familiar with delegates, `OnActionUpdate` is also a delegate, so you can add multiple functions to it to be run when the Action runs every Unity Update callback.
+```csharp
+myAction.OnActionUpdate += () = { /*Update stuff*/ }
+```
+
 ##'To' Actions vs 'By' Actions
 Under Common Actions, you may notice slight variations of actions such as `MoveToAction` and `MoveByAction`. The difference is that 'To' Actions should never be executed in parallel. They override the transform and literally change **TO** the specified transform. Whereas 'By' Actions add on changes to the transform over the specified time and work very well together in parallel, never overriding changes made by other 'By' Actions. We recommend **NOT** using 'To' Actions in `ActionParallel`.
 
