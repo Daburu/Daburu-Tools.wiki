@@ -70,31 +70,31 @@ ActionHandler.RunAction(fadeAway);
 
 ---
 <br/>
-####<a name="rawimagealphatoaction">TextAlphaToAction</a>
+####<a name="rawimagealphatoaction">RawImageAlphaToAction</a>
 
 **_Description_**  
-TextAlphaToAction changes the current alpha of a Text component to the specified alpha, over the specified span of time, following a specified Graph (if any).
+RawImageAlphaToAction changes the current alpha of a RawImage component to the specified alpha, over the specified span of time, following a specified Graph (if any).
 
 **_Constructors_**  
-`public TextAlphaToAction(Text _rawImage, Graph _graph, float _desiredAlpha, float _actionDuration)`  
-Creates a `TextAlphaToAction` with a specified Graph for the change in alpha.
+`public RawImageAlphaToAction(RawImage _rawImage, Graph _graph, float _desiredAlpha, float _actionDuration)`  
+Creates a `RawImageAlphaToAction` with a specified Graph for the change in alpha.
 
-`public TextAlphaToAction(Text _rawImage, float _desiredAlpha, float _actionDuration)`  
-Creates a `TextAlphaToAction` defaulted to Graph.Linear for the change in alpha.
+`public RawImageAlphaToAction(RawImage _rawImage, float _desiredAlpha, float _actionDuration)`  
+Creates a `RawImageAlphaToAction` defaulted to Graph.Linear for the change in alpha.
 
 **_Public Functions_**  
 `public void SetGraph(Graph _newGraph)`  
 Can set the desired Graph for which the alpha change will adhere to.
 
 `public void SetDesiredAlpha(float _newDesiredAlpha)`  
-Can re-define the desired desired alpha of the `TextAlphaToAction`.
+Can re-define the desired desired alpha of the `RawImageAlphaToAction`.
 
 `public void SetActionDuration(float _newActionDuration)`  
-Can re-define the desired action duration of the `TextAlphaToAction`.
+Can re-define the desired action duration of the `RawImageAlphaToAction`.
 
 **_Example_**
 ```csharp
-TextAlphaToAction fadeAway = new TextAlphaToAction(gameObject.GetComponent<Text>(), 0.0f, 2.0f);
+RawImageAlphaToAction fadeAway = new RawImageAlphaToAction(gameObject.GetComponent<RawImage>(), 0.0f, 2.0f);
 fadeAway.SetGraph(Graph.InverseExponential);
 ActionHandler.RunAction(fadeAway);
 ```
@@ -166,7 +166,7 @@ ActionHandler.RunAction(fadeAway);
 
 ---
 <br/>
-####<a name="canvasgroupalphatoaction">SpriteRendererAlphaToAction</a>
+####<a name="spriterendereralphatoaction">SpriteRendererAlphaToAction</a>
 
 **_Description_**  
 SpriteRendererAlphaToAction changes the current alpha of a SpriteRenderer component to the specified alpha, over the specified span of time, following a specified Graph (if any).
