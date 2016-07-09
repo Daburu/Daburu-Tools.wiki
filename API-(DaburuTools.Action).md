@@ -124,13 +124,13 @@ Examples:
 void Start() {
     MoveToAction myAction = new MoveToAction(this.transform, new Vector3(1.0f, 1.0f, 1.0f), 2.0f);
 
-    // Assign foo() to run when the action updates.
-    myAction.OnActionUpdate = updateMiniMap;
-
     // Assign a lambda to run when the action updates.
     myAction.OnActionUpdate = () => {
         // Do some other thing
     }
+
+    // Assign foo() to run when the action updates.
+    myAction.OnActionUpdate += updateMiniMap;
 }
 
 // For example, you can update the minimap on a cameraMoveToAction.
