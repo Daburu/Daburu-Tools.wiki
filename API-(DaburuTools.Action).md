@@ -53,7 +53,7 @@ Here is a list of Actions that we have implemented. Click on the links for more 
  * [ImageAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#imagealphatoaction)
  * [RawImageAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#rawimagealphatoaction)
  * [TextAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#textalphatoaction)
- * [CanvasGroupdAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#canvasgroupalphatoaction)
+ * [CanvasGroupAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#canvasgroupalphatoaction)
  * [SpriteRendererAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#spriterendereralphatoaction)
 
 ##How To Use
