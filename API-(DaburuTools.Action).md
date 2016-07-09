@@ -50,6 +50,11 @@ Here is a list of Actions that we have implemented. Click on the links for more 
 
 ####Miscellaneous Actions
  * [VolumeToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#volumetoaction)
+ * [ImageAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#imagealphatoaction)
+ * [RawImageAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#rawimagealphatoaction)
+ * [TextAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#textalphatoaction)
+ * [CanvasGroupdAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#canvasgroupalphatoaction)
+ * [SpriteRendererAlphaToAction](https://github.com/Daburu/Daburu-Tools/wiki/API-(DaburuTools.Action)-Miscellaneous-Actions#spriterendereralphatoaction)
 
 ##How To Use
  1. If you haven't already, first, import the DaburuTools Unity Asset Package. Instructions can be found in our [How To Use Guide][Link to How To Use Guide].
