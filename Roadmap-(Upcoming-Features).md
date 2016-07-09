@@ -6,7 +6,7 @@
 Roadmap of features currently planned for DaburuTools. This list will mainly touch on bugs that we are going to be fixing for the respective versions and features that we are adding. If you wish to see change logs of past version, you can take a look at our [Version History][Link to Version History].
 
 The current **latest** published version is v0.4.3 which has the following new changes:  
-**UPGRADE NOTICE: If you are updating from pre 0.4.3 do note that there are no long any SetAction() functions. All parameters have been split up to their individual respective functions.**
+**UPGRADE NOTICE: If you are updating from pre 0.4.3 do note that there are no longer any SetAction() functions. All parameters have been split up to their individual respective functions.**
 * DaburuTools.Action Updates:
   * VolumeToAction now has new constructor with a specified Graph as parameter.
   * Most Actions had their action changed to end when the action duration >= not just >. Actions affected are: All common Actions, VolumeToAction, DelayAction, & subsequent Actions using the elapsed duration technique for tracking an Action's progress.
