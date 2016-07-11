@@ -154,6 +154,41 @@ float fGradient = m_graph.ReadGradient(-4f);
 These statics functions can help to change how a graph...<br>
 
 ---
+<h4><a name="graphaverage">Average</a></h4>
+
+<i><b>Description</b></i><br>
+Returns a graph that averages between two graphs.
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph Average(Graph _graphA, Graph _graphB)</code>
+<code>public static Graph Average(Graph _graphA, Graph _graphB, GraphCycle _enumGraphCycle)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.InverseLinear;
+Graph m_graph2 = Graph.SmoothStep;
+Graph gResult = Graph.Average(m_graph1, m_graph2);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphaverageasfloat">Average As Float</a></h4>
+
+<i><b>Description</b></i><br>
+Returns the f(x) value of the average between the two graphs.
+
+<i><b>Public Functions</b></i><br>
+<code>public static float AverageAsFloat(Graph _graphA, Graph _graphB, float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.InverseLinear;
+Graph m_graph2 = Graph.SmoothStep;
+float fResult = Graph.AverageAsFloat(m_graph1, m_graph2, 0.25f);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
 <h4><a name="graphmix">Mix</a></h4>
 
 <i><b>Description</b></i><br>
@@ -167,23 +202,6 @@ Influence the first graph by a percentage of the second graph and returns a f(x)
 Graph m_graph1 = Graph.Exponential;
 Graph m_graph2 = Graph.InverseExponential;
 float fResult = Graph.Mix(m_graph1, m_graph2, 0.3f, 0.7f);
-```
-<a href="#graphlistoffunctions">Back to List of Functions</a>
-
----
-<h4><a name="graphaverage">Average</a></h4>
-
-<i><b>Description</b></i><br>
-Determines the average value of f(x) between the multiple graphs.
-
-<i><b>Public Functions</b></i><br>
-<code>public static float Average(Graph _graphA, Graph _graphB, float _x)</code>
-
-<i><b>Example</b></i><br>
-```csharp
-Graph m_graph1 = Graph.InverseLinear;
-Graph m_graph2 = Graph.SmoothStep;
-float fResult = Graph.Average(m_graph1, m_graph2, 0.25f);
 ```
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
