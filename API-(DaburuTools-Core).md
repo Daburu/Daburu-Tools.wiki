@@ -41,18 +41,18 @@ The following list shows all the functions that is available within Graph.cs. Cl
     <li><a href="#graphmixasfloat">MixAsFloat</a></li>
     <li><a href="#graphmultiply">Multiply</a></li>
     <li><a href="#graphmultiplyasfloat">MultiplyAsFloat</a></li>
-    <li><a href="#horizontalflip">HorizontalFlip</a></li>
-    <li><a href="#horizontalflipasfloat">HorizontalFlipAsFloat</a></li>
-    <li><a href="#verticalflip">VerticalFlip</a></li>
-    <li><a href="#verticalflipasfloat">VerticalFlipAsFloat</a></li>
+    <li><a href="#graphhorizontalflip">HorizontalFlip</a></li>
+    <li><a href="#graphhorizontalflipasfloat">HorizontalFlipAsFloat</a></li>
+    <li><a href="#graphverticalflip">VerticalFlip</a></li>
+    <li><a href="#graphverticalflipasfloat">VerticalFlipAsFloat</a></li>
 </ul>
 
 <h4>Graph Operands</h4>
 <ul>
-    <li><a href="#operatorplus">operator+</a></li>
-    <li><a href="#operatorminus">operator-</a></li>
-    <li><a href="#operatorasterisk">operator*</a></li>
-    <li><a href="#operatorforwardslash">operator/</a></li>
+    <li><a href="#graphoperatorplus">operator+</a></li>
+    <li><a href="#graphoperatorminus">operator-</a></li>
+    <li><a href="#graphoperatorasterisk">operator*</a></li>
+    <li><a href="#graphoperatorforwardslash">operator/</a></li>
 </ul>
 
 <h4>Getter-Setter Functions</h4>
@@ -160,22 +160,22 @@ These statics functions can help to change how a graph...<br>
 Returns a graph that averages between two graphs.
 
 <i><b>Public Functions</b></i><br>
-<code>public static Graph Average(Graph _graphA, Graph _graphB)</code>
+<code>public static Graph Average(Graph _graphA, Graph _graphB)</code><br>
 <code>public static Graph Average(Graph _graphA, Graph _graphB, GraphCycle _enumGraphCycle)</code>
 
 <i><b>Example</b></i><br>
 ```csharp
 Graph m_graph1 = Graph.InverseLinear;
 Graph m_graph2 = Graph.SmoothStep;
-Graph gResult = Graph.Average(m_graph1, m_graph2);
+Graph newAverageGraph = Graph.Average(m_graph1, m_graph2);
 ```
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
 ---
-<h4><a name="graphaverageasfloat">Average As Float</a></h4>
+<h4><a name="graphaverageasfloat">AverageAsFloat</a></h4>
 
 <i><b>Description</b></i><br>
-Returns the f(x) value of the average between the two graphs.
+Returns the f(x) value of the average of the two graphs.
 
 <i><b>Public Functions</b></i><br>
 <code>public static float AverageAsFloat(Graph _graphA, Graph _graphB, float _x)</code>
@@ -184,7 +184,7 @@ Returns the f(x) value of the average between the two graphs.
 ```csharp
 Graph m_graph1 = Graph.InverseLinear;
 Graph m_graph2 = Graph.SmoothStep;
-float fResult = Graph.AverageAsFloat(m_graph1, m_graph2, 0.25f);
+float fAverage = Graph.AverageAsFloat(m_graph1, m_graph2, 0.25f);
 ```
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
@@ -192,7 +192,27 @@ float fResult = Graph.AverageAsFloat(m_graph1, m_graph2, 0.25f);
 <h4><a name="graphmix">Mix</a></h4>
 
 <i><b>Description</b></i><br>
-Influence the first graph by a percentage of the second graph and returns a f(x) value of the mixed graphs.
+Creates a new graph using an existing graph A that will be influenced by graph B by a certain percentage.<br>
+<i>For example, if _fBInfluence is 0.3, it will create a new graph with 30% of graph B and 70% of graph A.</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph Mix(Graph _graphA, Graph _graphB, float _fBInfluence)</code><br>
+<code>public static Graph Mix(Graph _graphA, Graph _graphB, float _fBInfluence, GraphCycle _enumGraphCycle)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Exponential;
+Graph m_graph2 = Graph.InverseExponential;
+Graph newMixGraph = Graph.Mix(m_graph1, m_graph2, 0.3f);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphmixasfloat">MixAsFloat</a></h4>
+
+<i><b>Description</b></i><br>
+Returns the value of f(x) from an existing graph A that will be influenced by graph B with a certain percentage.<br>
+<i>For example, if _fBInfluence is 0.3, it will return the f(x) value with 30% of graph B and 70% of graph A.</i>
 
 <i><b>Public Functions</b></i><br>
 <code>public static float Mix(Graph _graphA, Graph _graphB, float _fBInfluence, float _x)</code>
@@ -201,7 +221,7 @@ Influence the first graph by a percentage of the second graph and returns a f(x)
 ```csharp
 Graph m_graph1 = Graph.Exponential;
 Graph m_graph2 = Graph.InverseExponential;
-float fResult = Graph.Mix(m_graph1, m_graph2, 0.3f, 0.7f);
+float fMix = Graph.MixAsFloat(m_graph1, m_graph2, 0.3f, 0.5f);
 ```
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
@@ -209,17 +229,193 @@ float fResult = Graph.Mix(m_graph1, m_graph2, 0.3f, 0.7f);
 <h4><a name="graphmultiply">Multiply</a></h4>
 
 <i><b>Description</i></b><br>
-Multiplies all the values of f(x) of multiple graphs.<br>
+Creates a new graph based on the product of two graphs.<br>
 <i>Tip: If the values of all the f(x) does not exceed 1f, the result of the multiplication will not exceed 1f.</i>
 
 <i><b>Public Functions</b></i><br>
-<code>public static float Multiply(Graph _graphA, Graph _graphB, float _x)</code>
+<code>public static Graph Multiply(Graph _graphA, Graph _graphB)</code><br>
+<code>public static Graph Multiply(Graph _graphA, Graph _graphB, GraphCycle _enumGraphCycle)</code>
 
 <i><b>Example</b></i><br>
 ```csharp
 Graph m_graph1 = Graph.Linear;
 Graph m_graph2 = Graph.InverseLinear;
-float fResult = Graph.Multiply(m_graph1, m_graph2, 0.6f);
+Graph newMultiplyGraph = Graph.Multiply(m_graph1, m_graph2);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphmultiplyasfloat">MultiplyAsFloat</a></h4>
+
+<i><b>Description</i></b><br>
+Returns the f(x) value based on the product of two graphs.<br>
+<i>Tip: If the values of all the f(x) does not exceed 1f, the result of the multiplication will not exceed 1f.</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static float MultiplyAsFloat(Graph _graphA, Graph _graphB, float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Linear;
+Graph m_graph2 = Graph.InverseLinear;
+float fMultiply = Graph.Multiply(m_graph1, m_graph2, 0.3f);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphhorizontalflip">HorizontalFlip</a></h4>
+
+<i><b>Description</i></b><br>
+Returns a graph that is flipped along the f(x)-axis.<br>
+<i>Note: By default the graph will flip along x = 0.5f, or the graph will be flipped along x = _fFlip</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph HorizontalFlip(Graph _graph)</code><br>
+<code>public static Graph HorizontalFlip(Graph _graph, float _fFlip)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph = Graph.Linear;
+Graph inverseLinearGraph = Graph.HorizontalFlip(m_graph);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphhorizontalflipasfloat">HorizontalFlipAsFloat</a></h4>
+
+<i><b>Description</i></b><br>
+Returns the value of f(x) of a graph that is flipped along the f(x)-axis.<br>
+<i>Note: By default the graph will flip along x = 0.5f, or the graph will be flipped along x = _fFlip</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static float HorizontalFlipAsFloat(Graph _graph, float _x)</code><br>
+<code>public static float HorizontalFlipAsFloat(Graph _graph, float _fFlip, float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph = Graph.Linear;
+float fFlipResult = Graph.HorizontalFlipAsFloat(m_graph, 0.3f, 0.1f);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphverticalflip">VerticalFlip</a></h4>
+
+<i><b>Description</i></b><br>
+Returns a graph that is flipped along the x-axis.<br>
+<i>Note: By default the graph will flip along f(x) = 0.5f, or the graph will be flipped along f(x) = _fFlip</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph VerticalFlip(Graph _graph)</code><br>
+<code>public static Graph VerticalFlip(Graph _graph, float _fFlip)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph = Graph.Linear;
+Graph inverseLinearGraph = Graph.VerticalFlip(m_graph);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphverticalflipasfloat">VerticalFlipAsFloat</a></h4>
+
+<i><b>Description</i></b><br>
+Returns the value of f(x) of a graph that is flipped along the x-axis.<br>
+<i>Note: By default the graph will flip along f(x) = 0.5f, or the graph will be flipped along f(x) = _fFlip</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static float VerticalFlipAsFloat(Graph _graph, float _x)</code><br>
+<code>public static float VerticalFlipAsFloat(Graph _graph, float _fFlip, float _x)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph = Graph.Linear;
+float fFlipResult = Graph.VerticalFlipAsFloat(m_graph, 0.2f, 0.6f);
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h2>Graph Operands</h2>
+
+Graph operands are simpler implmentation to do basic mathematics within Graph structs. Operators within graph will only return a new graph. Use Graph.Read() to return float values instead. All graph operators have two different types of input: A graph and a float or a graph with another graph.
+
+---
+<h4><a name="graphoperatorplus">operator+</a></h4>
+
+<i><b>Description</i></b><br>
+Returns a new graph based on addition of a graph with a float (or another graph). This offsets the graph in the f(x)-direction.<br>
+<i>Note: The graph will have a default GraphCycle of GraphCycle.None</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph operator +(Graph _graph, float _x)</code><br>
+<code>public static Graph operator +(Graph _graphA, Graph _graphB)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Linear;
+Graph m_graph2 = Graph.Quadratic;
+Graph graphAddition = m_graph1 + m_graph2;
+Graph graphAdd = m_graph1 + 0.45f;
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphoperatorminus">operator-</a></h4>
+
+<i><b>Description</i></b><br>
+Returns a new graph based on subtraction of a graph with a float (or another graph). This offsets the graph in the f(x)-direction.<br>
+<i>Note: The graph will have a default GraphCycle of GraphCycle.None</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph operator -(Graph _graph, float _x)</code><br>
+<code>public static Graph operator -(Graph _graphA, Graph _graphB)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Linear;
+Graph m_graph2 = Graph.Quadratic;
+Graph graphSubtraction = m_graph1 - m_graph2;
+Graph graphSubtract = m_graph1 - 0.7f;
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphoperatorasterisk">operator*</a></h4>
+
+<i><b>Description</i></b><br>
+Returns a new graph based on multiplication of a graph with a float (or another graph). This scales the graph in the f(x)-direction. Alternatively, Graph.Multiply() does the same function.<br>
+<i>Note: The graph will have a default GraphCycle of GraphCycle.None</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph operator *(Graph _graph, float _x)</code><br>
+<code>public static Graph operator *(Graph _graphA, Graph _graphB)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Linear;
+Graph m_graph2 = Graph.Quadratic;
+Graph graphMultiplication = m_graph1 * m_graph2;
+Graph graphProduct = m_graph1 * 2f;
+```
+<a href="#graphlistoffunctions">Back to List of Functions</a>
+
+---
+<h4><a name="graphoperatorforwardslash">operator/</a></h4>
+
+<i><b>Description</i></b><br>
+Returns a new graph based on division of a graph with a float (or another graph). This scales the graph in the f(x)-direction.<br>
+<i>Note: The graph will have a default GraphCycle of GraphCycle.None</i>
+
+<i><b>Public Functions</b></i><br>
+<code>public static Graph operator /(Graph _graph, float _x)</code><br>
+<code>public static Graph operator /(Graph _graphA, Graph _graphB)</code>
+
+<i><b>Example</b></i><br>
+```csharp
+Graph m_graph1 = Graph.Linear;
+Graph m_graph2 = Graph.Quadratic;
+Graph graphDivision = m_graph1 / m_graph2;
+Graph graphDivide = m_graph1 / 3f;
 ```
 <a href="#graphlistoffunctions">Back to List of Functions</a>
 
